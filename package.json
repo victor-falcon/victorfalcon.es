@@ -1,4 +1,8 @@
 {
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/css/index.css -o ./public/index.css --minify",
+    "watch:css": "tailwindcss -i ./src/css/index.css -o ./public/index.css --watch"
+  },
   "devDependencies": {
     "tailwindcss": "^3.3.3"
   }
