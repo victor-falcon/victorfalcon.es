@@ -107,15 +107,18 @@
     </section>
 
     <section>
-      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> curl -O dose-1.0.0.apk</h2>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> curl -LO dose.apk</h2>
       <div class="block">
         <ul class="rows">
-          <li><span class="k">version</span><span class="leader" aria-hidden="true"></span><span class="v">1.0.0</span></li>
-          <li><span class="k">size</span><span class="leader" aria-hidden="true"></span><span class="v">4.4 MB</span></li>
           <li><span class="k">requires</span><span class="leader" aria-hidden="true"></span><span class="v">Android 12 or newer</span></li>
+          <li><span class="k">source</span><span class="leader" aria-hidden="true"></span><span class="v"><a href="https://github.com/victor-falcon/dose">github.com/victor-falcon/dose</a></span></li>
         </ul>
-        <p class="hash">sha-256 &#183; <code>1ccb222770cb03129515458fef7714870c77c004bc7960cbe350d87d8adb0a5b</code></p>
-        <a class="dl" href="/dose/dose-1.0.0.apk" download>download dose-1.0.0.apk</a>
+        <a class="dl" href="https://github.com/victor-falcon/dose/releases/latest/download/dose.apk">download the latest release</a>
+        <p class="prose">
+          Each release carries its version number and the SHA-256 of the APK in its
+          <a href="https://github.com/victor-falcon/dose/releases/latest">release notes</a>, so you
+          can check the file you downloaded is the file that was built.
+        </p>
       </div>
     </section>
 
@@ -139,10 +142,15 @@
       <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat updates.txt</h2>
       <div class="block">
         <p class="prose">
-          Installing an APK by hand means no automatic updates. If you want them, use
-          <a href="https://github.com/ImranR98/Obtainium">Obtainium</a>: add an app, pick the
-          <strong>HTML</strong> source and paste <code>https://victorfalcon.es/dose/</code>. It
-          watches this page and notifies you when a new version appears here.
+          Installing an APK by hand means no automatic updates.
+          <a href="https://github.com/ImranR98/Obtainium">Obtainium</a> fixes that: it watches the
+          releases and tells you when a new one is out, without an account and without a store.
+        </p>
+        <a class="dl alt" href="obtainium://add?url=https%3A%2F%2Fgithub.com%2Fvictor-falcon%2Fdose">add dose to obtainium</a>
+        <p class="prose">
+          That link only does something on a phone that already has Obtainium. From inside the app
+          it is the same thing by hand: add an app, pick the <strong>GitHub</strong> source and paste
+          <code>https://github.com/victor-falcon/dose</code>.
         </p>
       </div>
     </section>
