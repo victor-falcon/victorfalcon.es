@@ -68,7 +68,7 @@ strong { font-weight: 700; }
 .shots { display: flex; gap: 1rem; }
 .shots figure { margin: 0; flex: 1 1 0; min-width: 0; max-width: 240px; }
 .shots a { display: block; border-bottom: 0; }
-.shots img { width: 100%; border: 1px solid var(--rule); border-radius: 3px; }
+.shots img { width: 100%; height: auto; border: 1px solid var(--rule); border-radius: 3px; }
 .shots figcaption { color: var(--dim); margin-top: 0.6rem; }
 
 .dl {
