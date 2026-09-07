@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Privacy Policy — Dose</title>
+  <meta name="description" content="Privacy policy for Dose, the Android medication and supplement reminder app: no accounts, no analytics, no data ever leaves your device.">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Víctor Falcón Ruíz">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+  <link rel="manifest" href="/favicon/site.webmanifest">
+
+  <link rel="stylesheet" href="/index.css">
+</head>
+<body>
+  <header class="container max-w-[600px] px-4 sm:px-8 mx-auto flex flex-col gap-2 my-8 pt-8">
+    <a class="underline text-blue-500 hover:text-blue-700 transition-all duration-300 w-fit"
+       href="/">← Víctor Falcón Ruíz</a>
+    <h1 class="font-mono font-bold text-2xl -tracking-wide mt-4">Privacy Policy — Dose</h1>
+    <p class="opacity-50 dark:opacity-40">Last updated: 7 September 2026</p>
+  </header>
+
+  <main class="container max-w-[600px] px-4 mx-auto">
+    <section class="pb-24 flex flex-col gap-8">
+      <p class="leading-relaxed">
+        Dose is a medication and supplement reminder app for Android, developed by V. Falcón Ruiz.
+      </p>
+
+      <div>
+        <h2 class="font-bold font-mono -tracking-wide text-lg mb-2">The short version</h2>
+        <p class="leading-relaxed opacity-80">
+          Dose has no backend, no account and no network code. Everything you enter stays on your
+          device. We cannot see your medications, your schedules or your adherence history, because
+          they are never sent anywhere.
+        </p>
+      </div>
+
+      <div>
+        <h2 class="font-bold font-mono -tracking-wide text-lg mb-2">What data Dose stores, and where</h2>
+        <p class="leading-relaxed opacity-80 mb-2">
+          Dose stores the following <strong class="font-semibold">on your device only</strong>, in the app's private storage:
+        </p>
+        <ul class="list-disc pl-5 space-y-1 leading-relaxed opacity-80">
+          <li>The medications you add: name, dosage, notes and the pill shape you pick.</li>
+          <li>Their schedules: times, days, intervals or cycles, and the start date.</li>
+          <li>Each dose: when it was due and whether you took it, skipped it or missed it.</li>
+          <li>Your app settings: theme, dynamic colour and default snooze.</li>
+        </ul>
+        <p class="leading-relaxed opacity-80 mt-2">
+          This data is never transmitted off the device. Dose declares no internet permission and
+          makes no network requests.
+        </p>
+      </div>
+
+      <div>
+        <h2 class="font-bold font-mono -tracking-wide text-lg mb-2">What Dose does not do</h2>
+        <ul class="list-disc pl-5 space-y-1 leading-relaxed opacity-80">
+          <li>No account, no sign-in, no cloud sync.</li>
+          <li>No analytics, crash reporting or telemetry of any kind.</li>
+          <li>No advertising and no advertising identifier.</li>
+          <li>No data shared with or sold to third parties.</li>
+          <li>No location, contacts, camera, microphone, photos or health-platform data.</li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="font-bold font-mono -tracking-wide text-lg mb-2">Permissions and why they are needed</h2>
+        <ul class="list-disc pl-5 space-y-2 leading-relaxed opacity-80">
+          <li>
+            <strong class="font-semibold">Notifications</strong>
+            (<code class="bg-zinc-100 dark:bg-zinc-800 rounded px-1 py-0.5 text-sm font-mono">POST_NOTIFICATIONS</code>):
+            to show a reminder when a dose is due.
+          </li>
+          <li>
+            <strong class="font-semibold">Exact alarms</strong>
+            (<code class="bg-zinc-100 dark:bg-zinc-800 rounded px-1 py-0.5 text-sm font-mono">SCHEDULE_EXACT_ALARM</code> /
+            <code class="bg-zinc-100 dark:bg-zinc-800 rounded px-1 py-0.5 text-sm font-mono">USE_EXACT_ALARM</code>):
+            a medication reminder has to fire at the scheduled minute, not whenever the system finds it convenient.
+          </li>
+          <li>
+            <strong class="font-semibold">Run at startup</strong>
+            (<code class="bg-zinc-100 dark:bg-zinc-800 rounded px-1 py-0.5 text-sm font-mono">RECEIVE_BOOT_COMPLETED</code>):
+            to re-arm your pending reminders after the device restarts, so a reboot does not silently cancel them.
+          </li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="font-bold font-mono -tracking-wide text-lg mb-2">Backups you create yourself</h2>
+        <p class="leading-relaxed opacity-80">
+          Settings lets you export your data to a JSON file and import it back. The file is written
+          wherever you choose with the Android file picker, and Dose has no further involvement with
+          it. If you save it to a cloud folder, that copy is governed by that service's terms, not by
+          this policy.
+        </p>
+      </div>
+
+      <div>
+        <h2 class="font-bold font-mono -tracking-wide text-lg mb-2">Deleting your data</h2>
+        <p class="leading-relaxed opacity-80">
+          Uninstalling Dose deletes everything it stored. You can also clear it from
+          Android Settings › Apps › Dose › Storage › Clear storage. Any JSON backup you exported
+          yourself has to be deleted by you, wherever you put it.
+        </p>
+      </div>
+
+      <div>
+        <h2 class="font-bold font-mono -tracking-wide text-lg mb-2">Children</h2>
+        <p class="leading-relaxed opacity-80">
+          Dose is not directed at children. It is a personal medication tracker intended for adults.
+        </p>
+      </div>
+
+      <div>
+        <h2 class="font-bold font-mono -tracking-wide text-lg mb-2">Medical disclaimer</h2>
+        <p class="leading-relaxed opacity-80">
+          Dose is a reminder and record-keeping tool. It does not provide medical advice, diagnosis or
+          treatment, and it does not check interactions or dosages. Always follow the instructions of
+          your doctor or pharmacist.
+        </p>
+      </div>
+
+      <div>
+        <h2 class="font-bold font-mono -tracking-wide text-lg mb-2">Changes to this policy</h2>
+        <p class="leading-relaxed opacity-80">
+          If this policy changes, the new version will be published at this address with an updated
+          date above.
+        </p>
+      </div>
+
+      <div>
+        <h2 class="font-bold font-mono -tracking-wide text-lg mb-2">Contact</h2>
+        <p class="leading-relaxed opacity-80">
+          Questions about this policy:
+          <a class="underline text-blue-500 hover:text-blue-700 transition-all duration-300"
+             href="mailto:victorfalcon@duck.com">victorfalcon@duck.com</a>
+        </p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
