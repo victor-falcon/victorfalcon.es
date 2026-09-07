@@ -7,28 +7,36 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="author" content="Víctor Falcón Ruíz">
   <meta name="description" content="I'm a Senior Developer and Indie Maker that likes to build in public, share my experiences, and create new projects.">
-  <meta name="theme-color" content="#0e0f11">
+  <meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e0f11" media="(prefers-color-scheme: dark)">
 
   <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
   <link rel="manifest" href="/favicon/site.webmanifest">
 
+  <script src="/theme.js"></script>
+
   <style>
     :root {
-      --bg: #0e0f11;
-      --fg: #d7d9dc;
-      --dim: #82888f;
-      --faint: #4b5057;
-      --rule: #33383e;
-      --green: #52b389;
-      --amber: #d09b60;
-      --link: #6f9fe0;
-      --link-hover: #8fb6ea;
+      color-scheme: light dark;
+      --bg: light-dark(#f7f6f2, #0e0f11);
+      --fg: light-dark(#21252b, #d7d9dc);
+      --dim: light-dark(#5b6068, #82888f);
+      --faint: light-dark(#9aa0a7, #4b5057);
+      --rule: light-dark(#cfd2d7, #33383e);
+      --green: light-dark(#1a7f5a, #52b389);
+      --amber: light-dark(#92600d, #d09b60);
+      --link: light-dark(#2557b8, #6f9fe0);
+      --link-hover: light-dark(#16398a, #8fb6ea);
+      --past-fg: light-dark(#5f656c, #a0a5ab);
+      --past-dim: light-dark(#666d74, #7b8187);
     }
 
+    :root[data-theme="light"] { color-scheme: light; }
+    :root[data-theme="dark"] { color-scheme: dark; }
+
     *, *::before, *::after { box-sizing: border-box; }
-    html { color-scheme: dark; }
 
     body {
       margin: 0 auto;
@@ -41,8 +49,8 @@
       text-wrap: pretty;
     }
 
-    a { color: var(--link); text-decoration: none; border-bottom: 1px solid rgba(111, 159, 224, 0.3); }
-    a:hover { color: var(--link-hover); border-bottom-color: rgba(143, 182, 234, 0.7); }
+    a { color: var(--link); text-decoration: none; border-bottom: 1px solid color-mix(in srgb, var(--link) 35%, transparent); }
+    a:hover { color: var(--link-hover); border-bottom-color: color-mix(in srgb, var(--link-hover) 70%, transparent); }
     a:focus-visible { outline: 1px solid var(--link); outline-offset: 3px; border-bottom-color: transparent; }
 
     h1, h2, p { margin: 0; }
@@ -74,8 +82,8 @@
     .status.on { color: var(--green); }
     .status.wip { color: var(--amber); }
     .about { color: var(--dim); max-width: 76ch; padding-left: 1.85rem; margin-top: 0.35rem; }
-    .past .name-link, .past .title { color: #a0a5ab; }
-    .past .about { color: #7b8187; }
+    .past .name-link, .past .title { color: var(--past-fg); }
+    .past .about { color: var(--past-dim); }
 
     .caret {
       display: inline-block;
