@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dose — medication reminders that stay on your phone</title>
+  <meta name="description" content="Dose is an Android app for medication and supplement reminders. No account, no server, no internet permission: everything stays on your device. Download the APK directly.">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Víctor Falcón Ruíz">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+  <link rel="manifest" href="/favicon/site.webmanifest">
+
+  <link rel="stylesheet" href="/index.css">
+</head>
+<body>
+  <header class="container max-w-[600px] px-4 sm:px-8 mx-auto flex flex-col gap-2 my-8 pt-8">
+    <a class="underline text-blue-500 hover:text-blue-700 transition-all duration-300 w-fit"
+       href="/">← Víctor Falcón Ruíz</a>
+    <h1 class="font-mono font-bold text-2xl -tracking-wide mt-4">Dose</h1>
+    <p class="opacity-50 dark:opacity-40">Medication reminders that never leave your phone</p>
+  </header>
+
+  <main class="container max-w-[600px] px-4 mx-auto">
+    <section class="pb-24 flex flex-col gap-8">
+      <p class="leading-relaxed">
+        Dose reminds you of your medications and supplements, and keeps track of what you actually
+        took. It is built for the awkward case: three different things at 8:00 and two more at
+        18:00, and wanting to know whether yesterday you took all three or only two.
+      </p>
+
+      <div>
+        <h2 class="font-bold font-mono -tracking-wide text-lg mb-2">What it does</h2>
+        <ul class="list-disc pl-5 space-y-1 leading-relaxed opacity-80">
+          <li>A Today screen with the dose due now and the rest of the day grouped by hour.</li>
+          <li>One mark per dose, not per day, so "2 of 3 taken" is visible at a glance.</li>
+          <li>A two-week adherence grid for each medication.</li>
+          <li>A focus screen for taking several medications scheduled at the same hour.</li>
+          <li>A home screen widget.</li>
+          <li>Reminders with snooze and skip.</li>
+          <li>JSON export and import, so your history is yours to move.</li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="font-bold font-mono -tracking-wide text-lg mb-2">No account, no server</h2>
+        <p class="leading-relaxed opacity-80">
+          Dose declares no internet permission at all. There is no backend, no sign-in and no
+          analytics, so your medications and your adherence history cannot leave your device even
+          in principle. See the
+          <a class="underline text-blue-500 hover:text-blue-700 transition-all duration-300"
+             href="/dose/privacy">privacy policy</a>.
+        </p>
+      </div>
+
+      <div>
+        <h2 class="font-bold font-mono -tracking-wide text-lg mb-2">Download</h2>
+        <p class="leading-relaxed opacity-80 mb-4">
+          Android 12 or newer.
+        </p>
+        <a class="inline-block rounded-lg bg-blue-500 hover:bg-blue-700 transition-all duration-300 text-white font-mono font-bold px-5 py-3 w-fit"
+           href="/dose/dose-1.0.0.apk" download>Download Dose 1.0.0 (APK, 4.4 MB)</a>
+        <p class="leading-relaxed opacity-50 dark:opacity-40 text-sm mt-3">
+          SHA-256:
+          <code class="break-all">1ccb222770cb03129515458fef7714870c77c004bc7960cbe350d87d8adb0a5b</code>
+        </p>
+      </div>
+
+      <div>
+        <h2 class="font-bold font-mono -tracking-wide text-lg mb-2">Installing it</h2>
+        <ol class="list-decimal pl-5 space-y-1 leading-relaxed opacity-80">
+          <li>Open the link above on your phone and tap the downloaded file.</li>
+          <li>Android will ask whether to allow installs from your browser. Allow it.</li>
+          <li>Open Dose. It will ask for notification permission — that is how reminders arrive.</li>
+          <li>
+            Tap the "Reminders may arrive late" card on the Today screen and turn on alarms and
+            reminders. Without that, Android decides when to wake the app and a dose due at 8:00
+            can arrive much later.
+          </li>
+        </ol>
+      </div>
+
+      <div>
+        <h2 class="font-bold font-mono -tracking-wide text-lg mb-2">Getting updates</h2>
+        <p class="leading-relaxed opacity-80">
+          Installing an APK by hand means no automatic updates. If you want them, use
+          <a class="underline text-blue-500 hover:text-blue-700 transition-all duration-300"
+             href="https://github.com/ImranR98/Obtainium">Obtainium</a>: add an app, pick the
+          <strong class="font-semibold">HTML</strong> source and paste
+          <code class="break-all">https://victorfalcon.es/dose</code>. It watches this page and
+          notifies you when a new version appears here.
+        </p>
+      </div>
+
+      <div>
+        <h2 class="font-bold font-mono -tracking-wide text-lg mb-2">Why not on Google Play?</h2>
+        <p class="leading-relaxed opacity-80">
+          Since August 2024, Google Play requires an organization developer account for anything it
+          classifies as a medical app, and medication reminders fall in that bucket. Dose is a side
+          project, not a company, so for now it lives here.
+        </p>
+        <p class="leading-relaxed opacity-80 mt-2">
+          One consequence worth knowing: if Dose ever does reach Google Play, the Play version will
+          be signed with a different key, so it will not install over this one. You would need to
+          export your data from Settings, uninstall, install from Play and import it back.
+        </p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
