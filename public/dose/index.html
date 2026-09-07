@@ -19,7 +19,11 @@
   <header class="container max-w-[600px] px-4 sm:px-8 mx-auto flex flex-col gap-2 my-8 pt-8">
     <a class="underline text-blue-500 hover:text-blue-700 transition-all duration-300 w-fit"
        href="/">← Víctor Falcón Ruíz</a>
-    <h1 class="font-mono font-bold text-2xl -tracking-wide mt-4">Dose</h1>
+    <div class="flex items-center gap-3 mt-4">
+      <img src="/dose/logo-128.png" alt="Dose app icon, a white capsule pill on a green background"
+           width="48" height="48" class="rounded-xl">
+      <h1 class="font-mono font-bold text-2xl -tracking-wide">Dose</h1>
+    </div>
     <p class="opacity-50 dark:opacity-40">Medication reminders that never leave your phone</p>
   </header>
 
@@ -42,6 +46,27 @@
           <li>Reminders with snooze and skip.</li>
           <li>JSON export and import, so your history is yours to move.</li>
         </ul>
+      </div>
+
+      <div class="flex flex-col sm:flex-row gap-4">
+        <figure class="m-0 flex-1 min-w-0">
+          <img src="/dose/screenshot-today.png"
+               alt="Today screen showing the Omeprazol dose due right now marked as taken, and the rest of the day's doses grouped under 8:00 AM and 6:00 PM"
+               width="240" height="540" class="w-full rounded-lg border border-zinc-200 dark:border-zinc-700">
+          <figcaption class="text-xs text-center opacity-50 dark:opacity-40 mt-2">Today, grouped by hour</figcaption>
+        </figure>
+        <figure class="m-0 flex-1 min-w-0">
+          <img src="/dose/screenshot-medications.png"
+               alt="Medications list with a per-dose week strip for each medication: 7 of 7, 5 of 7 and 18 of 21 doses taken this week"
+               width="240" height="540" class="w-full rounded-lg border border-zinc-200 dark:border-zinc-700">
+          <figcaption class="text-xs text-center opacity-50 dark:opacity-40 mt-2">One mark per dose, not per day</figcaption>
+        </figure>
+        <figure class="m-0 flex-1 min-w-0">
+          <img src="/dose/screenshot-adherence.png"
+               alt="Metformina detail screen with its schedule, notes, a two-week adherence grid and a list of recent doses"
+               width="240" height="540" class="w-full rounded-lg border border-zinc-200 dark:border-zinc-700">
+          <figcaption class="text-xs text-center opacity-50 dark:opacity-40 mt-2">A two-week adherence grid</figcaption>
+        </figure>
       </div>
 
       <div>
