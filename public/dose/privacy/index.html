@@ -3,61 +3,83 @@
 <head>
   <meta charset="UTF-8">
   <title>Privacy Policy — Dose</title>
-  <meta name="description" content="Privacy policy for Dose, the Android medication and supplement reminder app: no accounts, no analytics, no data ever leaves your device.">
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="author" content="Víctor Falcón Ruíz">
+  <meta name="description" content="Privacy policy for Dose, the Android medication and supplement reminder app: no accounts, no analytics, no data ever leaves your device.">
+  <meta name="theme-color" content="#0e0f11">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://victorfalcon.es/dose/privacy/">
+  <meta property="og:title" content="Privacy Policy — Dose">
+  <meta property="og:description" content="No accounts, no analytics, no network code: nothing you enter in Dose ever leaves your device.">
+  <meta property="og:image" content="https://victorfalcon.es/dose/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
 
   <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
   <link rel="manifest" href="/favicon/site.webmanifest">
 
-  <link rel="stylesheet" href="/index.css">
+  <link rel="stylesheet" href="/dose/dose.css">
 </head>
 <body>
-  <header class="container max-w-[600px] px-4 sm:px-8 mx-auto flex flex-col gap-2 my-8 pt-8">
-    <a class="underline text-blue-500 hover:text-blue-700 transition-all duration-300 w-fit"
-       href="/">← Víctor Falcón Ruíz</a>
-    <h1 class="font-mono font-bold text-2xl -tracking-wide mt-4">Privacy Policy — Dose</h1>
-    <p class="opacity-50 dark:opacity-40">Last updated: 7 September 2026</p>
-  </header>
+  <div class="session">
 
-  <main class="container max-w-[600px] px-4 mx-auto">
-    <section class="pb-24 flex flex-col gap-8">
-      <p class="leading-relaxed">
-        Dose is a medication and supplement reminder app for Android, developed by V. Falcón Ruiz.
-      </p>
+    <p class="prompt">
+      <span class="sigil" aria-hidden="true">$</span>
+      <a href="/dose/">cd ..</a>
+      <span class="comment">&#35; back to dose</span>
+    </p>
 
-      <div>
-        <h2 class="font-bold font-mono -tracking-wide text-lg mb-2">The short version</h2>
-        <p class="leading-relaxed opacity-80">
+    <section>
+      <p class="prompt"><span class="sigil" aria-hidden="true">$</span> cat dose/PRIVACY</p>
+      <div class="block">
+        <h1 class="name">privacy policy</h1>
+        <p class="role">Last updated: 7 September 2026</p>
+        <p class="prose">
+          Dose is a medication and supplement reminder app for Android, developed by V. Falcón Ruiz.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat short-version.txt</h2>
+      <div class="block">
+        <p class="prose">
           Dose has no backend, no account and no network code. Everything you enter stays on your
           device. We cannot see your medications, your schedules or your adherence history, because
           they are never sent anywhere.
         </p>
       </div>
+    </section>
 
-      <div>
-        <h2 class="font-bold font-mono -tracking-wide text-lg mb-2">What data Dose stores, and where</h2>
-        <p class="leading-relaxed opacity-80 mb-2">
-          Dose stores the following <strong class="font-semibold">on your device only</strong>, in the app's private storage:
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat stored-data.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Dose stores the following <strong>on your device only</strong>, in the app's private
+          storage:
         </p>
-        <ul class="list-disc pl-5 space-y-1 leading-relaxed opacity-80">
+        <ul class="list prose">
           <li>The medications you add: name, dosage, notes and the pill shape you pick.</li>
           <li>Their schedules: times, days, intervals or cycles, and the start date.</li>
           <li>Each dose: when it was due and whether you took it, skipped it or missed it.</li>
           <li>Your app settings: theme, dynamic colour and default snooze.</li>
         </ul>
-        <p class="leading-relaxed opacity-80 mt-2">
+        <p class="prose">
           This data is never transmitted off the device. Dose declares no internet permission and
           makes no network requests.
         </p>
       </div>
+    </section>
 
-      <div>
-        <h2 class="font-bold font-mono -tracking-wide text-lg mb-2">What Dose does not do</h2>
-        <ul class="list-disc pl-5 space-y-1 leading-relaxed opacity-80">
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat not-doing.txt</h2>
+      <div class="block">
+        <ul class="list prose">
           <li>No account, no sign-in, no cloud sync.</li>
           <li>No analytics, crash reporting or telemetry of any kind.</li>
           <li>No advertising and no advertising identifier.</li>
@@ -65,81 +87,112 @@
           <li>No location, contacts, camera, microphone, photos or health-platform data.</li>
         </ul>
       </div>
+    </section>
 
-      <div>
-        <h2 class="font-bold font-mono -tracking-wide text-lg mb-2">Permissions and why they are needed</h2>
-        <ul class="list-disc pl-5 space-y-2 leading-relaxed opacity-80">
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat permissions.txt</h2>
+      <div class="block">
+        <p class="prose">Dose asks for these, and only these:</p>
+        <ul class="list loose prose">
           <li>
-            <strong class="font-semibold">Notifications</strong>
-            (<code class="bg-zinc-100 dark:bg-zinc-800 rounded px-1 py-0.5 text-sm font-mono">POST_NOTIFICATIONS</code>):
-            to show a reminder when a dose is due.
+            <strong>Notifications</strong> (<code>POST_NOTIFICATIONS</code>): to show a reminder
+            when a dose is due.
           </li>
           <li>
-            <strong class="font-semibold">Exact alarms</strong>
-            (<code class="bg-zinc-100 dark:bg-zinc-800 rounded px-1 py-0.5 text-sm font-mono">SCHEDULE_EXACT_ALARM</code> /
-            <code class="bg-zinc-100 dark:bg-zinc-800 rounded px-1 py-0.5 text-sm font-mono">USE_EXACT_ALARM</code>):
-            a medication reminder has to fire at the scheduled minute, not whenever the system finds it convenient.
+            <strong>Exact alarms</strong> (<code>SCHEDULE_EXACT_ALARM</code>): a medication
+            reminder has to fire at the scheduled minute, not whenever the system finds it
+            convenient.
           </li>
           <li>
-            <strong class="font-semibold">Run at startup</strong>
-            (<code class="bg-zinc-100 dark:bg-zinc-800 rounded px-1 py-0.5 text-sm font-mono">RECEIVE_BOOT_COMPLETED</code>):
-            to re-arm your pending reminders after the device restarts, so a reboot does not silently cancel them.
+            <strong>Run at startup</strong> (<code>RECEIVE_BOOT_COMPLETED</code>): to re-arm your
+            pending reminders after the device restarts, so a reboot does not silently cancel them.
+          </li>
+          <li>
+            <strong>Vibration</strong> (<code>VIBRATE</code>): so a reminder can vibrate and not
+            only make a sound.
           </li>
         </ul>
+        <p class="prose">
+          The manifest declares three more that come from AndroidX WorkManager, the library that
+          re-arms your reminders in the background: <code>WAKE_LOCK</code>,
+          <code>FOREGROUND_SERVICE</code> and <code>ACCESS_NETWORK_STATE</code>. That last one only
+          reports whether a network exists; without the <code>INTERNET</code> permission, which Dose
+          does not declare, nothing can be sent or received. There is also
+          <code>DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>, which AndroidX defines for itself so
+          that its own components stay private to the app.
+        </p>
+        <p class="prose">
+          You do not have to take any of this on trust. Run
+          <code>aapt2 dump permissions dose-1.0.0.apk</code> on the file you downloaded and compare.
+        </p>
       </div>
+    </section>
 
-      <div>
-        <h2 class="font-bold font-mono -tracking-wide text-lg mb-2">Backups you create yourself</h2>
-        <p class="leading-relaxed opacity-80">
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat backups.txt</h2>
+      <div class="block">
+        <p class="prose">
           Settings lets you export your data to a JSON file and import it back. The file is written
           wherever you choose with the Android file picker, and Dose has no further involvement with
           it. If you save it to a cloud folder, that copy is governed by that service's terms, not by
           this policy.
         </p>
       </div>
+    </section>
 
-      <div>
-        <h2 class="font-bold font-mono -tracking-wide text-lg mb-2">Deleting your data</h2>
-        <p class="leading-relaxed opacity-80">
-          Uninstalling Dose deletes everything it stored. You can also clear it from
-          Android Settings › Apps › Dose › Storage › Clear storage. Any JSON backup you exported
-          yourself has to be deleted by you, wherever you put it.
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat deleting-data.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Uninstalling Dose deletes everything it stored. You can also clear it from Android
+          Settings &#8250; Apps &#8250; Dose &#8250; Storage &#8250; Clear storage. Any JSON backup
+          you exported yourself has to be deleted by you, wherever you put it.
         </p>
       </div>
+    </section>
 
-      <div>
-        <h2 class="font-bold font-mono -tracking-wide text-lg mb-2">Children</h2>
-        <p class="leading-relaxed opacity-80">
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat children.txt</h2>
+      <div class="block">
+        <p class="prose">
           Dose is not directed at children. It is a personal medication tracker intended for adults.
         </p>
       </div>
+    </section>
 
-      <div>
-        <h2 class="font-bold font-mono -tracking-wide text-lg mb-2">Medical disclaimer</h2>
-        <p class="leading-relaxed opacity-80">
-          Dose is a reminder and record-keeping tool. It does not provide medical advice, diagnosis or
-          treatment, and it does not check interactions or dosages. Always follow the instructions of
-          your doctor or pharmacist.
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat medical-disclaimer.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Dose is a reminder and record-keeping tool. It does not provide medical advice, diagnosis
+          or treatment, and it does not check interactions or dosages. Always follow the instructions
+          of your doctor or pharmacist.
         </p>
       </div>
+    </section>
 
-      <div>
-        <h2 class="font-bold font-mono -tracking-wide text-lg mb-2">Changes to this policy</h2>
-        <p class="leading-relaxed opacity-80">
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat changes.txt</h2>
+      <div class="block">
+        <p class="prose">
           If this policy changes, the new version will be published at this address with an updated
           date above.
         </p>
       </div>
+    </section>
 
-      <div>
-        <h2 class="font-bold font-mono -tracking-wide text-lg mb-2">Contact</h2>
-        <p class="leading-relaxed opacity-80">
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat contact.txt</h2>
+      <div class="block">
+        <p class="prose">
           Questions about this policy:
-          <a class="underline text-blue-500 hover:text-blue-700 transition-all duration-300"
-             href="mailto:victorfalcon@duck.com">victorfalcon@duck.com</a>
+          <a href="mailto:victorfalcon@duck.com">victorfalcon@duck.com</a>
         </p>
       </div>
     </section>
-  </main>
+
+    <p class="prompt"><span class="sigil" aria-hidden="true">$</span> <span class="caret" aria-hidden="true"></span></p>
+
+  </div>
 </body>
 </html>
