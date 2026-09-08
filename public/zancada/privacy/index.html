@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Privacy Policy — Zancada</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Víctor Falcón Ruíz">
+  <meta name="description" content="Privacy policy for Zancada, the Android walking pad app: no accounts, no analytics, no internet permission, nothing leaves your phone.">
+  <meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e0f11" media="(prefers-color-scheme: dark)">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://victorfalcon.es/zancada/privacy/">
+  <meta property="og:title" content="Privacy Policy — Zancada">
+  <meta property="og:description" content="No accounts, no analytics, no internet permission: your walks stay on your phone.">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+  <link rel="manifest" href="/favicon/site.webmanifest">
+
+  <script src="/theme.js"></script>
+  <link rel="stylesheet" href="/terminal.css">
+</head>
+<body>
+  <div class="session">
+
+    <p class="prompt">
+      <span class="sigil" aria-hidden="true">$</span>
+      <a href="/">cd ..</a>
+      <span class="comment">&#35; back to victorfalcon.es</span>
+    </p>
+
+    <section>
+      <p class="prompt"><span class="sigil" aria-hidden="true">$</span> cat zancada/PRIVACY</p>
+      <div class="block">
+        <h1 class="name">privacy policy</h1>
+        <p class="role">Last updated: 8 September 2026</p>
+        <p class="prose">
+          Zancada is an Android app that connects to a walking pad over Bluetooth and records your
+          walks. This policy explains what it does with your information.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat short-version.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Zancada does not collect, transmit or sell any personal data. The app has no internet
+          permission at all, so nothing it stores can leave your phone.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat stored-data.txt</h2>
+      <div class="block">
+        <p class="prose">What stays <strong>on your device only</strong>:</p>
+        <ul class="list loose prose">
+          <li>
+            <strong>Walk history</strong>: duration, distance, steps and the estimated calories of
+            each session, saved in a local database on your phone.
+          </li>
+          <li>
+            <strong>Body weight</strong>: the figure you enter in Settings. It is used only to
+            estimate calories and is never sent anywhere.
+          </li>
+          <li>
+            <strong>Your treadmill's Bluetooth address</strong>: so the app can reconnect to the
+            same pad.
+          </li>
+          <li><strong>App preferences</strong>: such as whether dynamic colour is enabled.</li>
+        </ul>
+        <p class="prose">
+          All of it lives in the app's private storage. Uninstalling Zancada deletes it.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat bluetooth.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Zancada requests <code>BLUETOOTH_SCAN</code> and <code>BLUETOOTH_CONNECT</code> to find
+          and control your walking pad. The scan permission is declared
+          <code>neverForLocation</code>: the app does not request or derive your location, and does
+          not hold any location permission.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat health-connect.txt</h2>
+      <div class="block">
+        <p class="prose">
+          If you turn it on and grant permission, Zancada writes finished sessions to Health
+          Connect: exercise, distance, steps and active calories. This is a write-only integration —
+          the app requests no read permission and never reads your health data.
+        </p>
+        <p class="prose">
+          Health Connect is part of Android and stores those records on your device, under your
+          control. You can review or revoke Zancada's access, and delete the records it wrote, from
+          Health Connect's own settings at any time.
+        </p>
+        <p class="prose">
+          Calorie figures are an estimate calculated from your pace and the body weight you entered,
+          because treadmills do not measure calories. They are labelled as an estimate in the app.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat not-doing.txt</h2>
+      <div class="block">
+        <ul class="list prose">
+          <li>No accounts, no sign-up, no login.</li>
+          <li>No analytics, crash reporting, advertising or tracking SDKs.</li>
+          <li>No advertising identifier.</li>
+          <li>No servers: the app cannot reach the internet.</li>
+          <li>No data shared with any third party.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat children.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Zancada is intended for adults (18+) and is not directed at children.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat changes.txt</h2>
+      <div class="block">
+        <p class="prose">
+          If this policy changes, the updated version will be published at this same address with a
+          new date.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat contact.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Questions about privacy: <a href="mailto:hi@victorfalcon.es">hi@victorfalcon.es</a>
+        </p>
+        <p class="prose">
+          Zancada is an independent app. It is not made by, affiliated with or endorsed by KingSmith
+          or Xiaomi. WalkingPad and Xiaomi are trademarks of their respective owners.
+        </p>
+      </div>
+    </section>
+
+    <p class="prompt"><span class="sigil" aria-hidden="true">$</span> <span class="caret" aria-hidden="true"></span></p>
+
+  </div>
+</body>
+</html>
