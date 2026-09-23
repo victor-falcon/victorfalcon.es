@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Privacy Policy — Alder</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Víctor Falcón Ruíz">
+  <meta name="description" content="Privacy policy for Alder, the Android biological age app: read-only Health Connect access, no accounts, no analytics, no internet permission, nothing leaves your phone.">
+  <meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e0f11" media="(prefers-color-scheme: dark)">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://victorfalcon.es/alder/privacy/">
+  <meta property="og:title" content="Privacy Policy — Alder">
+  <meta property="og:description" content="Read-only Health Connect access, no accounts, no internet permission: your health data stays on your phone.">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+  <link rel="manifest" href="/favicon/site.webmanifest">
+
+  <script src="/theme.js"></script>
+  <link rel="stylesheet" href="/terminal.css">
+</head>
+<body>
+  <div class="session">
+
+    <p class="prompt">
+      <span class="sigil" aria-hidden="true">$</span>
+      <a href="/">cd ..</a>
+      <span class="comment">&#35; back to victorfalcon.es</span>
+    </p>
+
+    <section>
+      <p class="prompt"><span class="sigil" aria-hidden="true">$</span> cat alder/PRIVACY</p>
+      <div class="block">
+        <h1 class="name">privacy policy</h1>
+        <p class="role">Last updated: 23 September 2026</p>
+        <p class="prose">
+          Alder is an Android app that reads your health data from Health Connect, estimates a
+          biological age and explains which habits add or take years off it. This policy explains
+          what it does with your information.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat short-version.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Alder does not collect, transmit or sell any personal data. The app has no internet
+          permission at all, so nothing it reads or stores can leave your phone.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat health-connect.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Only after you grant access, Alder <strong>reads</strong> these records from Health
+          Connect:
+        </p>
+        <ul class="list prose">
+          <li>Sleep sessions</li>
+          <li>Steps</li>
+          <li>Exercise sessions</li>
+          <li>Body fat</li>
+          <li>Resting heart rate</li>
+          <li>VO₂ max</li>
+          <li>Blood pressure</li>
+        </ul>
+        <p class="prose">
+          It also requests <code>READ_HEALTH_DATA_HISTORY</code>, so readings older than 30 days
+          (such as a monthly weigh-in or a VO₂ max test) can be included.
+        </p>
+        <p class="prose">
+          The data is used for one purpose only: calculating and showing your biological age and
+          the factors behind it, on your device. It is read each time you open the app and is not
+          copied into Alder's own storage. Alder never writes to Health Connect.
+        </p>
+        <p class="prose">
+          You can review or revoke Alder's access from Health Connect's own settings at any time.
+          Revoking it stops all reads.
+        </p>
+        <p class="prose">
+          Alder's use of information received from Health Connect adheres to the
+          <a href="https://support.google.com/googleplay/android-developer/answer/12991134">Health Connect Permissions policy</a>,
+          including the Limited Use requirements.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat stored-data.txt</h2>
+      <div class="block">
+        <p class="prose">What Alder stores, <strong>on your device only</strong>:</p>
+        <ul class="list loose prose">
+          <li><strong>Date of birth and sex</strong>: entered by you, used to compare each factor with a reference for your age and sex.</li>
+          <li><strong>App preferences</strong>: colour palette and light/dark theme.</li>
+        </ul>
+        <p class="prose">
+          All of it lives in the app's private storage. Uninstalling Alder deletes it.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat not-doing.txt</h2>
+      <div class="block">
+        <ul class="list prose">
+          <li>No accounts, no sign-up, no login.</li>
+          <li>No analytics, crash reporting, advertising or tracking SDKs.</li>
+          <li>No advertising identifier.</li>
+          <li>No servers: the app cannot reach the internet.</li>
+          <li>No data shared with, or sold to, any third party.</li>
+          <li>No health data used for advertising or credit decisions.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat estimate.txt</h2>
+      <div class="block">
+        <p class="prose">
+          The biological age Alder shows is a lifestyle estimate for guidance. It is not a
+          diagnosis and not medical advice.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat children.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Alder is intended for adults (18+) and is not directed at children.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat changes.txt</h2>
+      <div class="block">
+        <p class="prose">
+          If this policy changes, the updated version will be published at this same address with a
+          new date.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat contact.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Questions about privacy: <a href="mailto:hi@victorfalcon.es">hi@victorfalcon.es</a>
+        </p>
+      </div>
+    </section>
+
+    <p class="prompt"><span class="sigil" aria-hidden="true">$</span> <span class="caret" aria-hidden="true"></span></p>
+
+  </div>
+</body>
+</html>
