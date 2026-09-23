@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Zancada — control your WalkingPad, keep every walk</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Víctor Falcón Ruíz">
+  <meta name="description" content="Zancada is an Android app to control a KingSmith WalkingPad over Bluetooth and save every walk to Health Connect. No account, no internet permission: your walks stay on your phone.">
+  <meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e0f11" media="(prefers-color-scheme: dark)">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://victorfalcon.es/zancada/">
+  <meta property="og:title" content="Zancada — control your WalkingPad, keep every walk">
+  <meta property="og:description" content="An Android app to control a KingSmith WalkingPad over Bluetooth and save every walk to Health Connect. No account, no internet permission.">
+  <meta property="og:image" content="https://victorfalcon.es/zancada/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+  <link rel="manifest" href="/favicon/site.webmanifest">
+
+  <script src="/theme.js"></script>
+  <link rel="stylesheet" href="/terminal.css">
+</head>
+<body>
+  <div class="session">
+
+    <p class="prompt">
+      <span class="sigil" aria-hidden="true">$</span>
+      <a href="/">cd ..</a>
+      <span class="comment">&#35; back to victorfalcon.es</span>
+    </p>
+
+    <section>
+      <p class="prompt"><span class="sigil" aria-hidden="true">$</span> cat zancada/README</p>
+      <div class="block">
+        <div class="head">
+          <img class="logo" src="/zancada/logo-128.png" alt="" width="128" height="128">
+          <h1 class="name">zancada</h1>
+        </div>
+        <p class="role">Control your walking pad, keep every walk</p>
+        <p class="prose">
+          Zancada connects to a KingSmith WalkingPad over Bluetooth and turns it into a proper
+          fitness tracker. Start walking, and when you finish the session lands in Health Connect
+          &#8212; duration, distance, steps and an active-calorie estimate &#8212; next to the rest
+          of your activity.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat features.txt</h2>
+      <div class="block">
+        <ul class="rows">
+          <li><span class="k">bluetooth le</span><span class="leader" aria-hidden="true"></span><span class="v">no account, nothing to configure</span></li>
+          <li><span class="k">controls</span><span class="leader" aria-hidden="true"></span><span class="v">start, stop and speed from your phone</span></li>
+          <li><span class="k">live session</span><span class="leader" aria-hidden="true"></span><span class="v">speed, distance, steps and time</span></li>
+          <li><span class="k">auto save</span><span class="leader" aria-hidden="true"></span><span class="v">even when you stop with the remote</span></li>
+          <li><span class="k">history</span><span class="leader" aria-hidden="true"></span><span class="v">every walk, kept on your device</span></li>
+          <li><span class="k">health connect</span><span class="leader" aria-hidden="true"></span><span class="v">exercise, distance, steps, calories</span></li>
+          <li><span class="k">material you</span><span class="leader" aria-hidden="true"></span><span class="v">english and spanish</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat works-with.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Zancada speaks KingSmith's standard Bluetooth protocol &#8212; the same walking pads sold
+          through Xiaomi's ecosystem. It should work with the models that use it: WalkingPad A1,
+          A1 Pro, C1, C2, P1, R1 Pro, R2, X21 and similar.
+        </p>
+        <p class="prose">
+          A good rule of thumb: if your pad pairs with KingSmith's own app over Bluetooth, Zancada
+          should talk to it too.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> ls screenshots/</h2>
+      <div class="block">
+        <div class="shots">
+          <figure>
+            <a href="/zancada/phone-1.png">
+              <img src="/zancada/phone-1.png"
+                 alt="Session screen connected to a WalkingPad in manual mode: a large speed dial at 0.0 km/h, cards for time, distance and steps, and minus, start and plus buttons"
+                 width="1008" height="2244" loading="lazy"></a>
+            <figcaption>live session and controls</figcaption>
+          </figure>
+          <figure>
+            <a href="/zancada/phone-2.png">
+              <img src="/zancada/phone-2.png"
+                 alt="History screen: September, 7 sessions, 6.79 km, with each walk listed by day and time along with its duration, distance and steps"
+                 width="1008" height="2244" loading="lazy"></a>
+            <figcaption>every walk, on your device</figcaption>
+          </figure>
+          <figure>
+            <a href="/zancada/phone-3.png">
+              <img src="/zancada/phone-3.png"
+                 alt="Settings screen with Write to Health Connect enabled, body weight used for calorie estimates, the paired WalkingPad, auto reconnect and dynamic colour"
+                 width="1008" height="2244" loading="lazy"></a>
+            <figcaption>health connect, one switch</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat privacy.txt</h2>
+      <div class="block">
+        <p class="prose">
+          No account, no ads, no analytics. Zancada declares no internet permission at all, so your
+          walks cannot leave your phone. History lives in local storage, and Health Connect records
+          only go where you allow them. The Bluetooth scan permission is declared "never for
+          location": the app has no location access of any kind. The
+          <a href="/zancada/privacy/">privacy policy</a> has the details.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> open play-store</h2>
+      <div class="block">
+        <ul class="rows">
+          <li><span class="k">requires</span><span class="leader" aria-hidden="true"></span><span class="v">Android 15 or newer</span></li>
+        </ul>
+        <a class="dl" href="https://play.google.com/store/apps/details?id=com.victorfalcon.zancada">get it on google play</a>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat NOTICE</h2>
+      <div class="block">
+        <p class="prose">
+          Zancada is an independent app. It is not made by, affiliated with or endorsed by KingSmith
+          or Xiaomi. WalkingPad and Xiaomi are trademarks of their respective owners.
+        </p>
+      </div>
+    </section>
+
+    <p class="prompt"><span class="sigil" aria-hidden="true">$</span> <span class="caret" aria-hidden="true"></span></p>
+
+  </div>
+</body>
+</html>
