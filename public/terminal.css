@@ -15,6 +15,8 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 
+html { overflow-x: clip; }
+
 body {
   margin: 0 auto;
   max-width: 84ch;
@@ -45,7 +47,7 @@ strong { font-weight: 700; }
 .prompt > .sigil { color: var(--faint); }
 .prompt .comment { color: var(--dim); }
 
-.block { padding-left: 1.85rem; margin-top: 1rem; }
+.block { --indent: 1.85rem; padding-left: var(--indent); margin-top: 1rem; }
 
 .head { display: flex; align-items: center; gap: 0.9rem; }
 .logo { width: 44px; height: 44px; border-radius: 8px; }
@@ -68,8 +70,16 @@ strong { font-weight: 700; }
 .rows .v { color: var(--dim); }
 .leader { flex: 1 1 2rem; border-bottom: 1px dotted var(--rule); transform: translateY(-0.25rem); }
 
-.shots { display: flex; gap: 1rem; }
-.shots figure { margin: 0; flex: 1 1 0; min-width: 0; max-width: 240px; }
+/* Bleeds to the viewport's right edge; the end padding stops the scroll with the last shot on the text margin. */
+.shots {
+  --bleed: calc(50vw - (100% + var(--indent)) / 2);
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  margin-right: calc(-1 * var(--bleed));
+  padding: 0 var(--bleed) 0.5rem 0;
+}
+.shots figure { margin: 0; flex: 0 0 min(240px, (100% - 2rem) / 3); }
 .shots a { display: block; border-bottom: 0; }
 .shots img { width: 100%; height: auto; border: 1px solid var(--rule); border-radius: 3px; }
 .shots figcaption { color: var(--dim); margin-top: 0.6rem; }
@@ -101,9 +111,9 @@ strong { font-weight: 700; }
 @media (prefers-reduced-motion: reduce) { .caret { animation: none; } }
 
 @media (max-width: 34rem) {
-  .block { padding-left: 1.25rem; }
+  .block { --indent: 1.25rem; }
   .rows li { flex-direction: column; align-items: flex-start; gap: 0; }
   .leader { display: none; }
-  .shots { overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 0.5rem; }
+  .shots { scroll-snap-type: x mandatory; }
   .shots figure { flex: 0 0 240px; scroll-snap-align: start; }
 }
