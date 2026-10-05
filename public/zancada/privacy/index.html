@@ -36,7 +36,7 @@
       <p class="prompt"><span class="sigil" aria-hidden="true">$</span> cat zancada/PRIVACY</p>
       <div class="block">
         <h1 class="name">privacy policy</h1>
-        <p class="role">Last updated: 30 September 2026</p>
+        <p class="role">Last updated: 5 October 2026</p>
         <p class="prose">
           Zancada is an Android app that connects to a walking pad over Bluetooth and records your
           walks. This policy explains what it does with your information.
@@ -101,8 +101,9 @@
       <div class="block">
         <p class="prose">
           If you turn it on and grant permission, Zancada writes finished sessions to Health
-          Connect: exercise, distance, steps and active calories. This is a write-only integration —
-          the app requests no read permission and never reads your health data.
+          Connect: exercise, distance, steps and active calories, plus the speed you walked at if you
+          also allow speed. This is a write-only integration — the app requests no read permission
+          and never reads your health data.
         </p>
         <p class="prose">
           Health Connect is part of Android and stores those records on your device, under your
@@ -120,16 +121,21 @@
       <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat purchases.txt</h2>
       <div class="block">
         <p class="prose">
-          Your first walk is free. After that, Zancada offers a one-off purchase and a weekly
-          subscription, both sold through Google Play Billing. You pay Google Play, not Zancada: your
-          payment details and the record of the purchase are handled by Google under the Google Play
-          Terms of Service and Google's Privacy Policy.
+          Your first three walks are free. After that, Zancada offers a one-off purchase and a
+          weekly subscription, both sold through Google Play Billing. You pay Google Play, not
+          Zancada: your payment details and the record of the purchase are handled by Google under the
+          Google Play Terms of Service and Google's Privacy Policy.
         </p>
         <p class="prose">
           Zancada only asks Google Play whether you have an active purchase, to unlock the app. It
           never sees your payment details and does not send your purchase anywhere. The app holds the
           <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> permissions because the Google
           Play Billing Library requires them; nothing else in the app uses the network.
+        </p>
+        <p class="prose">
+          Now and then, after a walk, Zancada asks Google Play to show its rating card, and Google
+          Play decides whether it appears. A rating or review you leave there goes to Google Play like
+          any other, under Google's terms; the app itself never sees it.
         </p>
       </div>
     </section>
