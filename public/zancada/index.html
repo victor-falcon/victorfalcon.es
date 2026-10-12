@@ -2,18 +2,18 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Zancada — control your WalkingPad, keep every walk</title>
+  <title>Zancada — your walking pad steps, in Fitbit and Health Connect</title>
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="author" content="Víctor Falcón Ruíz">
-  <meta name="description" content="Zancada is an Android app to control a KingSmith WalkingPad over Bluetooth and save every walk to Health Connect. No account, no servers of its own: your walks stay on your phone.">
+  <meta name="description" content="Your watch barely counts steps under the desk. Zancada takes the walk from your walking pad and saves it to Health Connect, so it shows up in Fitbit and Google Health.">
   <meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0e0f11" media="(prefers-color-scheme: dark)">
 
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://victorfalcon.es/zancada/">
-  <meta property="og:title" content="Zancada — control your WalkingPad, keep every walk">
-  <meta property="og:description" content="An Android app to control a KingSmith WalkingPad over Bluetooth and save every walk to Health Connect. No account, no servers of its own.">
+  <meta property="og:title" content="Zancada — your walking pad steps, in Fitbit and Health Connect">
+  <meta property="og:description" content="Your watch barely counts steps on a walking pad. Zancada takes the walk from the treadmill itself and saves it to Health Connect, so it shows up in Fitbit and Google Health. Works with KingSmith WalkingPad, FitShow and FTMS treadmills.">
   <meta property="og:image" content="https://victorfalcon.es/zancada/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -43,12 +43,17 @@
           <img class="logo" src="/zancada/logo-128.png" alt="" width="128" height="128">
           <h1 class="name">zancada</h1>
         </div>
-        <p class="role">Control your walking pad, keep every walk</p>
+        <p class="role">Your walking pad steps, in Fitbit and Health Connect</p>
         <p class="prose">
-          Zancada connects to a KingSmith WalkingPad over Bluetooth and turns it into a proper
-          fitness tracker. Start walking, and when you finish the session lands in Health Connect
-          &#8212; duration, distance, steps and an active-calorie estimate &#8212; next to the rest
-          of your activity.
+          Walking on a pad under your desk, but your watch barely counts a step because your hands
+          are on the keyboard? Zancada takes the walk from the treadmill itself. It connects to your
+          walking pad over Bluetooth, lets you control the belt from your phone, and saves every walk
+          to Health Connect &#8212; steps, distance, time, speed and active calories &#8212; so it
+          shows up in Fitbit, Google Health and the other apps that read Health Connect.
+        </p>
+        <p class="prose">
+          Works with KingSmith WalkingPad, the WalkingPad N1 Pro and other treadmills that speak
+          FitShow or FTMS. Try it with yours first: your first three walks are free.
         </p>
       </div>
     </section>
@@ -57,12 +62,14 @@
       <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat features.txt</h2>
       <div class="block">
         <ul class="rows">
-          <li><span class="k">bluetooth le</span><span class="leader" aria-hidden="true"></span><span class="v">no account, nothing to configure</span></li>
+          <li><span class="k">bluetooth le</span><span class="leader" aria-hidden="true"></span><span class="v">connects in seconds, no account</span></li>
+          <li><span class="k">three protocols</span><span class="leader" aria-hidden="true"></span><span class="v">kingsmith, fitshow and ftms</span></li>
           <li><span class="k">controls</span><span class="leader" aria-hidden="true"></span><span class="v">start, stop and speed from your phone</span></li>
           <li><span class="k">live session</span><span class="leader" aria-hidden="true"></span><span class="v">speed, distance, steps and time</span></li>
-          <li><span class="k">auto save</span><span class="leader" aria-hidden="true"></span><span class="v">even when you stop with the remote</span></li>
+          <li><span class="k">screen on</span><span class="leader" aria-hidden="true"></span><span class="v">while you walk, or off in settings</span></li>
+          <li><span class="k">auto save</span><span class="leader" aria-hidden="true"></span><span class="v">saved as you walk, even if you stop with the remote</span></li>
           <li><span class="k">history</span><span class="leader" aria-hidden="true"></span><span class="v">every walk, kept on your device</span></li>
-          <li><span class="k">health connect</span><span class="leader" aria-hidden="true"></span><span class="v">exercise, distance, steps, calories</span></li>
+          <li><span class="k">health connect</span><span class="leader" aria-hidden="true"></span><span class="v">exercise, distance, steps, speed, calories</span></li>
           <li><span class="k">material you</span><span class="leader" aria-hidden="true"></span><span class="v">english and spanish</span></li>
         </ul>
       </div>
@@ -72,13 +79,43 @@
       <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat works-with.txt</h2>
       <div class="block">
         <p class="prose">
-          Zancada speaks KingSmith's standard Bluetooth protocol &#8212; the same walking pads sold
-          through Xiaomi's ecosystem. It should work with the models that use it: WalkingPad A1,
-          A1 Pro, C1, C2, P1, R1 Pro, R2, X21 and similar.
+          Zancada speaks three Bluetooth treadmill protocols and picks the right one when it connects:
+        </p>
+        <ul class="list prose">
+          <li>
+            <strong>KingSmith WalkingPad</strong>: A1, A1 Pro, C1, C2, P1, R1 Pro, R2, X21 and similar,
+            the pads sold through Xiaomi's ecosystem that many people know as the "Xiaomi WalkingPad".
+            If your pad pairs with KingSmith's KS Fit app over Bluetooth, it should work.
+          </li>
+          <li>
+            <strong>FitShow</strong>: the WalkingPad N1 Pro and many other walking pads and treadmills
+            that work with the FitShow app.
+          </li>
+          <li>
+            <strong>FTMS</strong> (Bluetooth Fitness Machine Service): the open standard that many smart
+            treadmills and under-desk pads from other brands use.
+          </li>
+        </ul>
+        <p class="prose">
+          If your treadmill works with the FitShow app, or with apps like Zwift or Kinomap over
+          Bluetooth, it will most likely work with Zancada. If yours connects, or doesn't, write to
+          <a href="mailto:hi@victorfalcon.es">hi@victorfalcon.es</a> and I'll help you get it working.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat estimates.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Treadmills don't measure calories, so Zancada estimates them from your pace and the body
+          weight you enter in Settings. The figure is labelled as an estimate everywhere, and it counts
+          active calories only, with resting metabolism taken out.
         </p>
         <p class="prose">
-          A good rule of thumb: if your pad pairs with KingSmith's own app over Bluetooth, Zancada
-          should talk to it too.
+          Some treadmills don't count steps either &#8212; FTMS ones don't report them. On those,
+          Zancada estimates steps from your speed, using published walking cadence data, and labels
+          them as estimated.
         </p>
       </div>
     </section>
@@ -141,12 +178,23 @@
     </section>
 
     <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat price.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Your first three walks are free, and the app tells you how many you have left. After that,
+          pay once and keep it for good, or subscribe weekly. There are no ads and no servers, so this
+          is how the app pays for itself.
+        </p>
+      </div>
+    </section>
+
+    <section>
       <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> open play-store</h2>
       <div class="block">
         <ul class="rows">
           <li><span class="k">requires</span><span class="leader" aria-hidden="true"></span><span class="v">Android 15 or newer</span></li>
         </ul>
-        <a class="dl" href="https://play.google.com/store/apps/details?id=com.victorfalcon.zancada">get it on google play</a>
+        <a class="dl" href="https://play.google.com/store/apps/details?id=com.victorfalcon.zancada&amp;utm_source=victorfalcon.es&amp;utm_campaign=landing">get it on google play</a>
       </div>
     </section>
 
@@ -154,8 +202,9 @@
       <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat NOTICE</h2>
       <div class="block">
         <p class="prose">
-          Zancada is an independent app. It is not made by, affiliated with or endorsed by KingSmith
-          or Xiaomi. WalkingPad and Xiaomi are trademarks of their respective owners.
+          Zancada is an independent app. It is not made by, affiliated with or endorsed by KingSmith,
+          Xiaomi, FitShow, Zwift or Kinomap. WalkingPad, KS Fit, Xiaomi, FitShow, Zwift and Kinomap
+          are trademarks of their respective owners.
         </p>
       </div>
     </section>
