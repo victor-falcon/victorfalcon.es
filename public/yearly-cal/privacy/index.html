@@ -51,7 +51,8 @@
         <p class="prose">
           Big Year does not collect, transmit or sell any personal data. It has no servers of its
           own and no account: your plans never leave your phone unless you export or share them
-          yourself, and the only thing that goes online is a purchase, handled by Google Play.
+          yourself, and the only things that go online are a purchase and a request to rate the app,
+          both handled by Google Play.
         </p>
       </div>
     </section>
@@ -66,8 +67,8 @@
             you create, and whether it repeats every year, saved in a local database on your phone.
           </li>
           <li>
-            <strong>App preferences</strong>: such as the theme, whether dynamic colour is enabled
-            and which view you last used.
+            <strong>App preferences</strong>: such as the theme, whether dynamic colour is enabled,
+            which view you last used and whether the app has already asked you for a review.
           </li>
           <li>
             <strong>Whether you have paid</strong>: a copy of what Google Play reports, so the app
@@ -112,7 +113,21 @@
           Big Year only asks Google Play whether you have an active purchase, to unlock the app. It
           never sees your payment details and does not send your purchase anywhere. The app holds the
           <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> permissions because the Google
-          Play Billing Library requires them; nothing else in the app uses the network.
+          Play Billing Library requires them; apart from the review request below, nothing else in
+          the app uses the network.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat rating.txt</h2>
+      <div class="block">
+        <p class="prose">
+          After you create your first plan, Big Year asks Google Play, once, to show its in-app rating
+          dialog (the Google Play In-App Review API). Google Play decides whether the dialog appears;
+          any rating or review you leave goes to Google Play under your Google account and its terms,
+          and Big Year never sees it. The app sends nothing about your plans, and the request needs no
+          permission beyond the ones above.
         </p>
       </div>
     </section>
@@ -124,7 +139,7 @@
           <li>No accounts, no sign-up, no login.</li>
           <li>No analytics, crash reporting, advertising or tracking SDKs.</li>
           <li>No advertising identifier.</li>
-          <li>No servers of its own: apart from Google Play Billing, the app does not use the network.</li>
+          <li>No servers of its own: apart from Google Play Billing and the one-time Google Play review request, the app does not use the network.</li>
           <li>No access to your contacts, your location or your other calendars.</li>
           <li>No data shared with any third party.</li>
         </ul>
@@ -169,8 +184,8 @@
         <p class="prose">
           <strong>En resumen:</strong> Big Year no recoge, envía ni vende ningún dato personal. No
           tiene servidores propios ni cuenta: tus planes no salen de tu móvil salvo que tú los
-          exportes o compartas, y lo único que pasa por internet es una compra, gestionada por Google
-          Play.
+          exportes o compartas, y lo único que pasa por internet es una compra y una petición para
+          valorar la app, ambas gestionadas por Google Play.
         </p>
         <p class="prose"><strong>Lo que se queda en tu dispositivo:</strong></p>
         <ul class="list loose prose">
@@ -180,8 +195,8 @@
             móvil.
           </li>
           <li>
-            <strong>Las preferencias de la app</strong>: el tema, si el color dinámico está activado
-            y la última vista que usaste.
+            <strong>Las preferencias de la app</strong>: el tema, si el color dinámico está activado,
+            la última vista que usaste y si la app ya te ha pedido una valoración.
           </li>
           <li>
             <strong>Si has pagado</strong>: una copia de lo que informa Google Play, para que la app
@@ -214,14 +229,22 @@
           de Google. Big Year solo pregunta a Google Play si tienes una compra activa, para
           desbloquear la app. Nunca ve tus datos de pago y no envía tu compra a ningún sitio. La app
           tiene los permisos <code>INTERNET</code> y <code>ACCESS_NETWORK_STATE</code> porque los
-          exige la biblioteca de Google Play Billing; nada más en la app usa la red.
+          exige la biblioteca de Google Play Billing; aparte de la petición de valoración de más
+          abajo, nada más en la app usa la red.
+        </p>
+        <p class="prose">
+          <strong>Valorar la app:</strong> cuando creas tu primer plan, Big Year pide a Google Play, una
+          sola vez, que muestre su diálogo de valoración (la API In-App Review de Google Play). Google
+          Play decide si el diálogo aparece; la valoración o reseña que dejes va a Google Play con tu
+          cuenta de Google y según sus condiciones, y Big Year nunca la ve. La app no envía nada de tus
+          planes, y la petición no necesita más permisos que los de arriba.
         </p>
         <p class="prose"><strong>Lo que Big Year no hace:</strong></p>
         <ul class="list prose">
           <li>Sin cuentas, sin registro, sin inicio de sesión.</li>
           <li>Sin analíticas, informes de errores, publicidad ni SDK de seguimiento.</li>
           <li>Sin identificador de publicidad.</li>
-          <li>Sin servidores propios: aparte de Google Play Billing, la app no usa la red.</li>
+          <li>Sin servidores propios: aparte de Google Play Billing y la petición única de valoración a Google Play, la app no usa la red.</li>
           <li>Sin acceso a tus contactos, tu ubicación ni tus otros calendarios.</li>
           <li>Sin datos compartidos con terceros.</li>
         </ul>
