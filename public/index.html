@@ -31,6 +31,11 @@
       --link-hover: light-dark(#16398a, #8fb6ea);
       --past-fg: light-dark(#5f656c, #a0a5ab);
       --past-dim: light-dark(#666d74, #7b8187);
+      --l0: light-dark(#e7e6e0, #1b1e22);
+      --l1: light-dark(#bfdfcf, #1e3d30);
+      --l2: light-dark(#83c3a3, #2b6449);
+      --l3: light-dark(#3f9a72, #3e8c68);
+      --l4: light-dark(#1a7f5a, #52b389);
     }
 
     :root[data-theme="light"] { color-scheme: light; }
@@ -58,7 +63,7 @@
 
     .session { display: flex; flex-direction: column; gap: 2.5rem; }
 
-    .prompt { display: flex; gap: 0.5rem; margin: 0; font-size: inherit; font-weight: 400; }
+    .prompt { display: flex; flex-wrap: wrap; gap: 0 0.5rem; margin: 0; font-size: inherit; font-weight: 400; }
     .prompt::before { content: "~"; color: var(--green); }
     .prompt > .sigil { color: var(--faint); }
 
@@ -73,18 +78,81 @@
     .links li { display: flex; gap: 1.25rem; }
     .links .label { flex: 0 0 8.5rem; color: var(--dim); }
 
-    .projects { display: flex; flex-direction: column; gap: 1.6rem; }
-    .project-head { display: flex; align-items: baseline; gap: 0.75rem; }
-    .bullet { color: var(--faint); }
-    .bullet.on { color: var(--green); }
-    .bullet.wip { color: var(--amber); }
-    .leader { flex: 1 1 2rem; border-bottom: 1px dotted var(--rule); transform: translateY(-0.25rem); }
+    .projects { display: flex; flex-direction: column; gap: 1.4rem; }
+    .project-head { display: flex; align-items: center; gap: 0.75rem; }
+    .icon {
+      flex: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 22px;
+      height: 22px;
+      border-radius: 5px;
+      border: 1px solid var(--rule);
+      color: var(--fg);
+      font-size: 12px;
+      font-weight: 700;
+      line-height: 1;
+    }
+    img.icon { border: 0; }
+    .icon.bird { border-color: color-mix(in srgb, var(--rule) 60%, #fff); background: #fff; color: #000; }
+    .leader { flex: 1 1 2rem; border-bottom: 1px dotted var(--rule); transform: translateY(0.1rem); }
     .status { flex-shrink: 0; color: var(--dim); }
     .status.on { color: var(--green); }
     .status.wip { color: var(--amber); }
-    .about { color: var(--dim); max-width: 76ch; padding-left: 1.85rem; margin-top: 0.35rem; }
-    .past .name-link, .past .title { color: var(--past-fg); }
-    .past .about { color: var(--past-dim); }
+    .about { color: var(--dim); max-width: 76ch; padding-left: calc(22px + 0.75rem); margin-top: 0.35rem; }
+
+    .archive { margin-top: 1.1rem; }
+    .archive summary {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      min-height: 44px;
+      cursor: pointer;
+      list-style: none;
+      color: var(--faint);
+    }
+    .archive summary::-webkit-details-marker { display: none; }
+    .archive summary:focus-visible { outline: 1px solid var(--link); outline-offset: 3px; }
+    .archive .toggle { width: 22px; text-align: center; }
+    .archive .toggle::before { content: "+"; }
+    .archive[open] .toggle::before { content: "\2212"; }
+    .archive .command { color: var(--link); border-bottom: 1px solid color-mix(in srgb, var(--link) 35%, transparent); }
+    .archive summary:hover .command { color: var(--link-hover); }
+    .archive[open] .when-closed, .archive:not([open]) .when-open { display: none; }
+    .past-list { display: flex; flex-direction: column; gap: 0.4rem; margin-top: 0.4rem; }
+    .past-list li { display: flex; align-items: center; gap: 0.75rem; }
+    .past-list .icon { color: var(--past-fg); }
+    .past-list a { color: var(--past-fg); border-bottom-color: color-mix(in srgb, var(--past-fg) 35%, transparent); }
+    .past-list .short { flex: 1 1 0; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--past-dim); }
+    .past-list .status { color: var(--faint); }
+
+    .prompt .comment { color: var(--dim); }
+    .gh-summary { color: var(--dim); margin-bottom: 0.9rem; }
+    .gh-summary strong { color: var(--fg); }
+    .gh-scroll { overflow-x: auto; padding-bottom: 0.4rem; }
+    /* 53 fluid week columns that fill the text column; below ~34rem the graph keeps a minimum width and scrolls. */
+    .gh-grid {
+      display: grid;
+      grid-template-columns: 2.4em repeat(53, minmax(0, 1fr));
+      grid-template-rows: 14px;
+      gap: 3px;
+      min-width: 540px;
+      font-size: 10px;
+      line-height: 1;
+      color: var(--faint);
+    }
+    .gh-month { grid-row: 1; white-space: nowrap; line-height: 14px; }
+    .gh-day { grid-column: 1; align-self: center; }
+    .gh-grid .gh-cell { aspect-ratio: 1; }
+    .gh-cell { border-radius: 1px; background: var(--l0); }
+    .gh-cell[data-l="1"] { background: var(--l1); }
+    .gh-cell[data-l="2"] { background: var(--l2); }
+    .gh-cell[data-l="3"] { background: var(--l3); }
+    .gh-cell[data-l="4"] { background: var(--l4); }
+    .gh-foot { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; margin-top: 0.6rem; font-size: 12px; color: var(--faint); }
+    .gh-legend { display: flex; align-items: center; gap: 4px; }
+    .gh-legend .gh-cell { width: 9px; height: 9px; }
 
     .caret {
       display: inline-block;
@@ -105,6 +173,8 @@
       .leader { display: none; }
       .status { margin-left: auto; }
       .about { padding-left: 0; }
+      .past-list .short { display: none; }
+      .past-list .status { margin-left: auto; }
     }
   </style>
 </head>
@@ -126,20 +196,39 @@
       <div class="block">
         <ul class="links">
           <li><span class="label">blog</span><a href="https://blog.victorfalcon.es">blog.victorfalcon.es</a></li>
+          <li><span class="label">github</span><a href="https://github.com/victor-falcon" target="_blank" rel="noopener">github.com/victor-falcon</a></li>
           <li><span class="label">work with me</span><a href="https://developerjoy.co" target="_blank" rel="noopener">developerjoy.co</a></li>
           <li><span class="label">email</span><a href="mailto:hola@victorfalcon.es">hola@victorfalcon.es</a></li>
         </ul>
       </div>
     </section>
 
+    <section id="github" hidden>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> gh contributions --last 1y <span class="comment"># commits and pull requests</span></h2>
+      <div class="block">
+        <p class="gh-summary"><strong data-gh="total"></strong> contributions in the last year &#183; longest streak <strong data-gh="streak"></strong> days</p>
+        <div class="gh-scroll">
+          <div class="gh-grid" role="img" data-gh="grid">
+            <span class="gh-day" style="grid-row: 3" aria-hidden="true">mon</span>
+            <span class="gh-day" style="grid-row: 5" aria-hidden="true">wed</span>
+            <span class="gh-day" style="grid-row: 7" aria-hidden="true">fri</span>
+          </div>
+        </div>
+        <div class="gh-foot">
+          <span>updated daily</span>
+          <span class="gh-legend" aria-hidden="true">less <span class="gh-cell"></span><span class="gh-cell" data-l="1"></span><span class="gh-cell" data-l="2"></span><span class="gh-cell" data-l="3"></span><span class="gh-cell" data-l="4"></span> more</span>
+        </div>
+      </div>
+    </section>
+
     <section>
-      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> ls projects/</h2>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> ls -l projects/</h2>
       <div class="block">
         <ul class="projects">
 
           <li>
             <div class="project-head">
-              <span class="bullet on" aria-hidden="true">&#9679;</span>
+              <span class="icon bird" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 7h.01"/><path d="M3.4 18H12a8 8 0 0 0 8-8V7a4 4 0 0 0-7.28-2.3L2 20"/><path d="m20 7 2 .5-2 .5"/><path d="M10 18v3"/><path d="M14 17.75V21"/><path d="M7 18a6 6 0 0 0 3.84-10.61"/></svg></span>
               <a class="name-link" href="https://whisper.money" target="_blank" rel="noopener">whisper-money</a>
               <span class="leader" aria-hidden="true"></span>
               <span class="status on">active</span>
@@ -149,7 +238,7 @@
 
           <li>
             <div class="project-head">
-              <span class="bullet on" aria-hidden="true">&#9679;</span>
+              <img class="icon" src="/zancada/logo-128.png" alt="" width="22" height="22">
               <a class="name-link" href="/zancada/">zancada</a>
               <span class="leader" aria-hidden="true"></span>
               <span class="status on">active &#183; google play</span>
@@ -159,7 +248,7 @@
 
           <li>
             <div class="project-head">
-              <span class="bullet on" aria-hidden="true">&#9679;</span>
+              <img class="icon" src="/dose/logo-128.png" alt="" width="22" height="22">
               <a class="name-link" href="/dose/">dose</a>
               <span class="leader" aria-hidden="true"></span>
               <span class="status on">active &#183; direct download</span>
@@ -169,7 +258,7 @@
 
           <li>
             <div class="project-head">
-              <span class="bullet on" aria-hidden="true">&#9679;</span>
+              <span class="icon" aria-hidden="true">d</span>
               <a class="name-link" href="https://developerjoy.co" target="_blank" rel="noopener">developer-as-a-service</a>
               <span class="leader" aria-hidden="true"></span>
               <span class="status on">active</span>
@@ -177,42 +266,95 @@
             <p class="about">I'm a Senior Developer with more than a decade of experience working with large companies and creating products from scratch. If you have an idea, or a company, and need a Senior Developer, we can work together.</p>
           </li>
 
-          <li class="past">
-            <div class="project-head">
-              <span class="bullet" aria-hidden="true">&#9675;</span>
-              <a class="name-link" href="https://metricswave.com" target="_blank" rel="noopener">metricswave</a>
-              <span class="leader" aria-hidden="true"></span>
-              <span class="status">closed</span>
-            </div>
-            <p class="about">A privacy-friendly Google Analytics alternative, but powerful. Create your own dashboard, funnels, events, and more to measure your traffic and user behaviour. Fully GDPR-compliant, and without cookies.</p>
-          </li>
-
-          <li class="past">
-            <div class="project-head">
-              <span class="bullet" aria-hidden="true">&#9675;</span>
-              <a class="name-link" href="https://www.nexafin.com/" target="_blank" rel="noopener">nexafin</a>
-              <span class="leader" aria-hidden="true"></span>
-              <span class="status">closed &#183; partially acquired</span>
-            </div>
-            <p class="about">A privacy-friendly personal finance application that doesn't compromise your data. You can connect your bank accounts, and NexaFin will automatically categorize your transactions, and show you how much you spend in each category.</p>
-          </li>
-
-          <li class="past">
-            <div class="project-head">
-              <span class="bullet" aria-hidden="true">&#9675;</span>
-              <a class="name-link" href="https://kaiden.chat" target="_blank" rel="noopener">kaiden</a>
-              <span class="leader" aria-hidden="true"></span>
-              <span class="status">abandoned</span>
-            </div>
-            <p class="about">The most simple way to improve how you eat, train, and sleep. It's a personal coach that helps you lost weight, and get in shape, feel better, sleep better, have more energy, and be healthier.</p>
-          </li>
-
         </ul>
+
+        <details class="archive">
+          <summary>
+            <span class="toggle" aria-hidden="true"></span>
+            <span><span class="command">ls -la projects/</span> <span class="when-closed"># 3 more &#183; closed and abandoned</span><span class="when-open"># hide</span></span>
+          </summary>
+          <ul class="past-list">
+            <li>
+              <span class="icon" aria-hidden="true">m</span>
+              <a href="https://metricswave.com" target="_blank" rel="noopener">metricswave</a>
+              <span class="short">privacy-friendly analytics, without cookies</span>
+              <span class="status">closed</span>
+            </li>
+            <li>
+              <span class="icon" aria-hidden="true">n</span>
+              <a href="https://www.nexafin.com/" target="_blank" rel="noopener">nexafin</a>
+              <span class="short">privacy-friendly personal finance</span>
+              <span class="status">partially acquired</span>
+            </li>
+            <li>
+              <span class="icon" aria-hidden="true">k</span>
+              <a href="https://kaiden.chat" target="_blank" rel="noopener">kaiden</a>
+              <span class="short">a coach to eat, train and sleep better</span>
+              <span class="status">abandoned</span>
+            </li>
+          </ul>
+        </details>
       </div>
     </section>
 
     <p class="prompt"><span class="sigil" aria-hidden="true">$</span> <span class="caret" aria-hidden="true"></span></p>
 
   </div>
+
+  <script>
+    // Draws the contribution graph from the JSON a daily GitHub Action commits. Without the data the
+    // section stays hidden.
+    (function () {
+      var section = document.getElementById('github');
+      var months = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
+      var DAY = 86400000;
+
+      fetch('/data/github.json')
+        .then(function (response) { if (!response.ok) throw new Error(response.status); return response.json(); })
+        .then(function (data) {
+          var grid = section.querySelector('[data-gh="grid"]');
+          var start = Date.parse(data.start);
+          var columns = Math.ceil(data.counts.length / 7);
+          var lastMonth = -1;
+
+          for (var week = 0; week < columns; week++) {
+            var month = new Date(start + week * 7 * DAY).getUTCMonth();
+            // Skip a label in the last two columns: it would run past the graph.
+            if (month !== lastMonth && week < columns - 2) {
+              var label = document.createElement('span');
+              label.className = 'gh-month';
+              label.setAttribute('aria-hidden', 'true');
+              label.style.gridColumn = String(week + 2);
+              label.textContent = months[month];
+              grid.append(label);
+            }
+            lastMonth = month;
+          }
+
+          data.counts.forEach(function (count, index) {
+            var cell = document.createElement('span');
+            var date = new Date(start + index * DAY).toISOString().slice(0, 10);
+            cell.className = 'gh-cell';
+            cell.dataset.l = data.levels[index];
+            cell.setAttribute('aria-hidden', 'true');
+            cell.style.gridColumn = String(Math.floor(index / 7) + 2);
+            cell.style.gridRow = String((index % 7) + 2);
+            cell.title = count + (count === 1 ? ' contribution on ' : ' contributions on ') + date;
+            grid.append(cell);
+          });
+
+          var total = data.total.toLocaleString('en-US');
+          section.querySelector('[data-gh="total"]').textContent = total;
+          section.querySelector('[data-gh="streak"]').textContent = data.longestStreak;
+          grid.setAttribute('aria-label', total + ' GitHub contributions in the last year');
+          section.hidden = false;
+
+          // On narrow screens the graph scrolls: start at the most recent weeks.
+          var scroll = section.querySelector('.gh-scroll');
+          scroll.scrollLeft = scroll.scrollWidth;
+        })
+        .catch(function () { /* no data: keep the section hidden */ });
+    })();
+  </script>
 </body>
 </html>
