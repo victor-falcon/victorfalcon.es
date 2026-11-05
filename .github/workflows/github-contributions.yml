@@ -1,0 +1,43 @@
+name: GitHub contributions
+
+on:
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: github-contributions
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      # CONTRIBUTIONS_TOKEN should be able to read every repo worth counting (private ones too);
+      # the default token only sees public repos and this one.
+      - name: Build public/data/github.json
+        run: node scripts/github-contributions.mjs victor-falcon
+        env:
+          GITHUB_TOKEN: ${{ secrets.CONTRIBUTIONS_TOKEN || github.token }}
+
+      - name: Commit when it changed
+        run: |
+          if git diff --quiet -- public/data/github.json; then
+            echo "No changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/github.json
+          git commit -m "chore(data): update github contributions"
+          git push
