@@ -6,14 +6,14 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="author" content="Víctor Falcón Ruíz">
-  <meta name="description" content="Your watch barely counts steps under the desk. Zancada takes the walk from your walking pad and saves it to Apple Health on iPhone, or to Health Connect on Android, so it shows up in Fitbit and Google Health.">
+  <meta name="description" content="Your watch barely counts steps under the desk. Zancada takes the walk from your walking pad and saves it to Apple Health on iPhone, or to Health Connect on Android, where Fitbit and Google Health pick it up.">
   <meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0e0f11" media="(prefers-color-scheme: dark)">
 
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://victorfalcon.es/zancada/">
   <meta property="og:title" content="Zancada — your walking pad steps, in Apple Health, Health Connect and Fitbit">
-  <meta property="og:description" content="Your watch barely counts steps on a walking pad. Zancada takes the walk from the treadmill itself and saves it to Apple Health on iPhone, or to Health Connect on Android, so it shows up in Fitbit and Google Health. Works with KingSmith WalkingPad, LifeSpan Omni, FitShow and FTMS treadmills.">
+  <meta property="og:description" content="Your watch barely counts steps on a walking pad. Zancada takes the walk from the treadmill itself and saves it to Apple Health on iPhone, or to Health Connect on Android, where Fitbit and Google Health pick it up. Works with KingSmith WalkingPad, LifeSpan Omni, FitShow and FTMS treadmills.">
   <meta property="og:image" content="https://victorfalcon.es/zancada/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -65,12 +65,15 @@
       <div class="block">
         <ul class="rows">
           <li><span class="k">bluetooth le</span><span class="leader" aria-hidden="true"></span><span class="v">connects in seconds, no account</span></li>
-          <li><span class="k">five protocols</span><span class="leader" aria-hidden="true"></span><span class="v">kingsmith, lifespan omni, fitshow and ftms</span></li>
+          <li><span class="k">five protocols</span><span class="leader" aria-hidden="true"></span><span class="v">kingsmith, lifespan, fitshow and ftms</span></li>
           <li><span class="k">controls</span><span class="leader" aria-hidden="true"></span><span class="v">start, stop and speed from your phone</span></li>
           <li><span class="k">live session</span><span class="leader" aria-hidden="true"></span><span class="v">speed, distance, steps and time</span></li>
           <li><span class="k">screen</span><span class="leader" aria-hidden="true"></span><span class="v">stays on while you walk, or records with it off</span></li>
           <li><span class="k">auto save</span><span class="leader" aria-hidden="true"></span><span class="v">saved as you walk, even if you stop with the remote</span></li>
           <li><span class="k">history</span><span class="leader" aria-hidden="true"></span><span class="v">every walk, kept on your phone</span></li>
+          <li><span class="k">apple health</span><span class="leader" aria-hidden="true"></span><span class="v">iphone: workout, steps, distance, calories</span></li>
+          <li><span class="k">health connect</span><span class="leader" aria-hidden="true"></span><span class="v">android: exercise, steps, distance, calories</span></li>
+          <li><span class="k">live activity</span><span class="leader" aria-hidden="true"></span><span class="v">iphone: lock screen and dynamic island</span></li>
           <li><span class="k">languages</span><span class="leader" aria-hidden="true"></span><span class="v">english and spanish, plus german on android</span></li>
         </ul>
       </div>
@@ -79,13 +82,10 @@
     <section>
       <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat iphone.txt</h2>
       <div class="block">
-        <ul class="rows">
-          <li><span class="k">apple health</span><span class="leader" aria-hidden="true"></span><span class="v">workout, distance, steps, speed, calories</span></li>
-          <li><span class="k">live activity</span><span class="leader" aria-hidden="true"></span><span class="v">lock screen and dynamic island, with start, stop and speed</span></li>
-        </ul>
         <p class="prose">
-          Every walk goes to Apple Health as a workout, so it counts towards your rings. Zancada only
-          writes there and never reads your health data. The Live Activity keeps the walk in view with
+          Every walk goes to Apple Health as a workout, with its steps, distance, walking speed and
+          active calories, so it counts towards your rings. Zancada only writes there and never reads
+          your health data. The Live Activity keeps the walk in view with
           the phone locked, and you can stop the belt or change the speed from there.
         </p>
         <p class="prose">
@@ -100,13 +100,10 @@
     <section>
       <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat android.txt</h2>
       <div class="block">
-        <ul class="rows">
-          <li><span class="k">health connect</span><span class="leader" aria-hidden="true"></span><span class="v">exercise, distance, steps, speed, calories</span></li>
-          <li><span class="k">notification</span><span class="leader" aria-hidden="true"></span><span class="v">keeps recording with the screen off</span></li>
-        </ul>
         <p class="prose">
-          On Android, every walk goes to Health Connect, with its speed curve, so it shows up in
-          Fitbit, Google Health and the other apps that read Health Connect.
+          Every walk goes to Health Connect as an exercise, with its steps, distance, speed curve and
+          active calories, so it shows up in Fitbit, Google Health and the other apps that read Health
+          Connect. With the screen off, a notification keeps the walk recording.
         </p>
       </div>
     </section>
@@ -131,7 +128,8 @@
           <li>
             <strong>KingSmith WalkingPad Z1</strong> (Z1D, Z1E): Zancada opens the FTMS lock most apps
             can't get past, and saves the steps the belt counts. Other KingSmith FTMS pads, such as the
-            Z1F, Z1R, R3 Hybrid+, X218 and the FTMS versions of the X21, should work too.
+            Z1F, Z1R, R3 Hybrid+, X218 and the FTMS versions of the X21, should work too. Support is
+            new: if yours doesn't connect, write to me.
           </li>
           <li>
             <strong>LifeSpan</strong> desk treadmills with the Omni console (TR1200-DT3, TR5000).
@@ -169,7 +167,7 @@
           active calories only, with resting metabolism taken out.
         </p>
         <p class="prose">
-          Some treadmills don't count steps either &#8212; FTMS ones don't report them. On those,
+          Some treadmills don't count steps either &#8212; most FTMS ones don't report them. On those,
           Zancada estimates steps from your speed, using published walking cadence data, and labels
           them as estimated.
         </p>
@@ -197,14 +195,14 @@
           <figure>
             <a href="/zancada/iphone-3.png">
               <img src="/zancada/iphone-3.png"
-                 alt="Live Activity on the Lock Screen and in the Dynamic Island, walking at 4.5 km/h with 31:08 elapsed, 2.33 km and 3,374 steps, with minus, Stop and plus buttons"
+                 alt="Live Activity on the Lock Screen, walking at 4.5 km/h with 31:08 elapsed, 2.33 km and 3,374 steps, with minus, Stop and plus buttons, and the same controls in the Dynamic Island"
                  width="720" height="1565" loading="lazy"></a>
             <figcaption>keeps counting with the screen off</figcaption>
           </figure>
           <figure>
             <a href="/zancada/iphone-4.png">
               <img src="/zancada/iphone-4.png"
-                 alt="History of today's three walks and 7,868 steps this week, 102% more than this time last week, with a bar chart per day"
+                 alt="History with three walks and 7,868 steps this week, 102% more than this time last week, with a bar chart per day"
                  width="720" height="1565" loading="lazy"></a>
             <figcaption>every walk, kept on your iphone</figcaption>
           </figure>
@@ -263,8 +261,8 @@
           on your device unless you send them to Google Health yourself; the only other thing that
           goes online is a purchase, handled by Google Play or the App Store. History lives in local
           storage, and Health Connect, Apple Health and Google Health records only go where you
-          allow them. The Bluetooth scan permission is declared "never for
-          location": the app has no location access of any kind. The
+          allow them. On Android, the Bluetooth scan permission is declared
+          "never for location"; on both platforms the app has no location access of any kind. The
           <a href="/zancada/privacy/">privacy policy</a> has the details.
         </p>
       </div>
@@ -301,7 +299,8 @@
           Zancada is an independent app. It is not made by, affiliated with or endorsed by KingSmith,
           Xiaomi, FitShow, LifeSpan, Zwift, Kinomap or any other brand named here. WalkingPad, KS Fit,
           Xiaomi, FitShow, LifeSpan, Zwift, Kinomap and the other brands named here are trademarks of
-          their respective owners.
+          their respective owners. Apple Health is a trademark of Apple Inc. Health Connect, Fitbit and
+          Google Health are trademarks of Google LLC.
         </p>
       </div>
     </section>
