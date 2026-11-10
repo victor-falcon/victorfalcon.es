@@ -13,7 +13,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://victorfalcon.es/zancada/privacy/">
   <meta property="og:title" content="Privacy Policy — Zancada">
-  <meta property="og:description" content="No accounts, no analytics, no servers of its own: your walks stay on your phone.">
+  <meta property="og:description" content="No accounts, no analytics, no servers of its own: your walks stay on your device unless you send them to Google Health.">
 
   <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
@@ -36,10 +36,9 @@
       <p class="prompt"><span class="sigil" aria-hidden="true">$</span> cat zancada/PRIVACY</p>
       <div class="block">
         <h1 class="name">privacy policy</h1>
-        <p class="role">Last updated: 2 November 2026</p>
+        <p class="role">Last updated: 10 November 2026</p>
         <p class="prose">
-          Zancada is an app for Android and iPhone that connects to a walking pad over Bluetooth and
-          records your walks. This policy explains what it does with your information.
+          Zancada is an app for Android and iPhone that connects to a walking pad over Bluetooth and records your walks. This policy explains what it does with your information.
         </p>
       </div>
     </section>
@@ -48,9 +47,7 @@
       <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat short-version.txt</h2>
       <div class="block">
         <p class="prose">
-          Zancada does not collect, transmit or sell any personal data. It has no servers of its
-          own: your walks never leave your phone, and the only thing that goes online is a purchase,
-          handled by Google Play or the App Store.
+          Zancada does not collect, transmit or sell any personal data. It has no servers of its own: your walks stay on your device unless you choose to send them to Google Health, which the app then does directly, and the only other thing that goes online is a purchase, handled by Google Play or the App Store.
         </p>
       </div>
     </section>
@@ -58,25 +55,12 @@
     <section>
       <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat stored-data.txt</h2>
       <div class="block">
-        <p class="prose">What stays <strong>on your device only</strong>:</p>
         <ul class="list loose prose">
-          <li>
-            <strong>Walk history</strong>: duration, distance, steps and the estimated calories of
-            each session, saved in a local database on your phone.
-          </li>
-          <li>
-            <strong>Body weight</strong>: the figure you enter in Settings. It is used only to
-            estimate calories and is never sent anywhere.
-          </li>
-          <li>
-            <strong>Your treadmill's Bluetooth address</strong> (on iPhone, the identifier iOS
-            gives it): so the app can reconnect to the same pad.
-          </li>
-          <li><strong>App preferences</strong>: such as whether dynamic colour is enabled.</li>
-          <li>
-            <strong>Whether you have paid</strong>: a copy of what Google Play or the App Store
-            reports, so the app still opens without a connection.
-          </li>
+          <li><strong>Walk history</strong> — duration, distance, steps and the estimated calories of each session, saved in a local database on your phone.</li>
+          <li><strong>Body weight</strong> — the figure you enter in Settings. It is used only to estimate calories and is never sent anywhere.</li>
+          <li><strong>Your treadmill's Bluetooth address</strong> (on iPhone, the identifier iOS gives it) — so the app can reconnect to the same pad.</li>
+          <li><strong>App preferences</strong> — such as whether dynamic colour is enabled.</li>
+          <li><strong>Whether you have paid</strong> — a copy of what Google Play or the App Store reports, so the app still opens without a connection.</li>
         </ul>
         <p class="prose">
           All of it lives in the app's private storage. Uninstalling Zancada deletes it.
@@ -88,15 +72,10 @@
       <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat bluetooth.txt</h2>
       <div class="block">
         <p class="prose">
-          On Android, Zancada requests <code>BLUETOOTH_SCAN</code> and <code>BLUETOOTH_CONNECT</code>
-          to find and control your walking pad. The scan permission is declared
-          <code>neverForLocation</code>: the app does not request or derive your location, and does
-          not hold any location permission.
+          On Android, Zancada requests <code>BLUETOOTH_SCAN</code> and <code>BLUETOOTH_CONNECT</code> to find and control your walking pad. The scan permission is declared <code>neverForLocation</code>: the app does not request or derive your location, and does not hold any location permission.
         </p>
         <p class="prose">
-          On iPhone, Zancada asks for Bluetooth access for the same purpose, including in the
-          background, so a walk keeps recording with the screen locked. It does not use Location
-          Services.
+          On iPhone, Zancada asks for Bluetooth access for the same purpose, including in the background, so a walk keeps recording with the screen locked. It does not use Location Services.
         </p>
       </div>
     </section>
@@ -105,19 +84,13 @@
       <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat health-connect.txt</h2>
       <div class="block">
         <p class="prose">
-          If you turn it on and grant permission, Zancada writes finished sessions to Health
-          Connect: exercise, distance, steps and active calories, plus the speed you walked at if you
-          also allow speed. This is a write-only integration — the app requests no read permission
-          and never reads your health data.
+          If you turn it on and grant permission, Zancada writes finished sessions to Health Connect: exercise, distance, steps and active calories, plus the speed you walked at if you also allow speed. This is a write-only integration — the app requests no read permission and never reads your health data.
         </p>
         <p class="prose">
-          Health Connect is part of Android and stores those records on your device, under your
-          control. You can review or revoke Zancada's access, and delete the records it wrote, from
-          Health Connect's own settings at any time.
+          Health Connect is part of Android and stores those records on your device, under your control. You can review or revoke Zancada's access, and delete the records it wrote, from Health Connect's own settings at any time.
         </p>
         <p class="prose">
-          Calorie figures are an estimate calculated from your pace and the body weight you entered,
-          because treadmills do not measure calories. They are labelled as an estimate in the app.
+          Calorie figures are an estimate calculated from your pace and the body weight you entered, because treadmills do not measure calories. They are labelled as an estimate in the app.
         </p>
       </div>
     </section>
@@ -126,11 +99,25 @@
       <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat apple-health.txt</h2>
       <div class="block">
         <p class="prose">
-          On iPhone, the same applies to Apple Health. If you allow it, Zancada writes each finished
-          walk as a workout with its distance, steps and active calories, plus the walking speed if
-          you also allow speed. It asks to write only and never reads your health data. Apple Health
-          stores those records on your iPhone, under your control: you can review or revoke Zancada's
-          access, and delete what it wrote, in the Health app.
+          On iPhone, the same applies to Apple Health. If you allow it, Zancada writes each finished walk as a workout with its distance, steps and active calories, plus the walking speed if you also allow speed. It asks to write only and never reads your health data. Apple Health stores those records on your iPhone, under your control: you can review or revoke Zancada's access, and delete what it wrote, in the Health app.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat google-health.txt</h2>
+      <div class="block">
+        <p class="prose">
+          On iPhone and Mac, you can also send your walks to Google Health, Google's health service. It is off until you connect a Google account in Settings, under "Where walks go".
+        </p>
+        <ul class="list loose prose">
+          <li><strong>Signing in.</strong> Zancada opens Google's own sign-in page. It asks Google for one permission over your health data, to add activity and fitness data (<code>googlehealth.activity_and_fitness.writeonly</code>), plus your email address, which Settings shows so you know which account is connected. It cannot read anything in Google Health, not even the walks it added.</li>
+          <li><strong>What is sent.</strong> Each finished walk, straight from your device to Google: an exercise (a treadmill walk) with its start and end time, distance, steps and estimated active calories, and the name of the treadmill it was on. Nothing else, and nothing goes through a server of Zancada's.</li>
+          <li><strong>Where the sign-in lives.</strong> Google's sign-in tokens are kept in your device's keychain, on that device only, and are used for nothing but sending your walks.</li>
+          <li><strong>Turning it off.</strong> Sign out in Settings, or remove Zancada's access from your Google Account (<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>) at any time. Walks already sent stay in Google Health, where you can review and delete them; Google holds them under its own Privacy Policy.</li>
+        </ul>
+        <p class="prose">
+          Zancada's use of information received from the Google Health API adheres to the <a href="https://developers.google.com/health/policies/health-api-developer-user-data-policy">Google Health API Developer and User Data Policy</a>, including the Limited Use requirements. That data is used only to send your walks to Google Health, at your request: it is never used for advertising, never sold or shared with anyone else, and no person at Zancada reads it.
         </p>
       </div>
     </section>
@@ -139,44 +126,25 @@
       <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat purchases.txt</h2>
       <div class="block">
         <p class="prose">
-          Your first three walks are free. After that, Zancada offers a one-off purchase and a
-          weekly subscription, both sold through Google Play Billing. You pay Google Play, not
-          Zancada: your payment details and the record of the purchase are handled by Google under the
-          Google Play Terms of Service and Google's Privacy Policy.
+          Your first three walks are free. After that, Zancada offers a one-off purchase and a weekly subscription, both sold through Google Play Billing. You pay Google Play, not Zancada: your payment details and the record of the purchase are handled by Google under the Google Play Terms of Service and Google's Privacy Policy.
         </p>
         <p class="prose">
-          Zancada only asks Google Play whether you have an active purchase, to unlock the app. It
-          never sees your payment details and does not send your purchase anywhere. The app holds the
-          <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> permissions because the Google
-          Play Billing Library requires them; nothing else in the app uses the network.
+          Zancada only asks Google Play whether you have an active purchase, to unlock the app. It never sees your payment details and does not send your purchase anywhere. The app holds the <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> permissions because the Google Play Billing Library requires them; nothing else in the app uses the network.
         </p>
         <p class="prose">
-          On iPhone, the same purchases are sold by Apple through the App Store, under Apple's terms
-          and privacy policy. Zancada asks the App Store whether you have an active purchase, and
-          never sees your payment details.
+          On iPhone, the same purchases are sold by Apple through the App Store, under Apple's terms and privacy policy. Zancada asks the App Store whether you have an active purchase, and never sees your payment details.
         </p>
         <p class="prose">
-          Now and then, after a walk, Zancada asks Google Play or the App Store to show its rating
-          card, and the store decides whether it appears. A rating or review you leave there goes to
-          the store like any other, under its terms; the app itself never sees it.
+          Now and then, after a walk, Zancada asks Google Play or the App Store to show its rating card, and the store decides whether it appears. A rating or review you leave there goes to the store like any other, under its terms; the app itself never sees it.
         </p>
       </div>
     </section>
 
     <section>
-      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat feedback-email.txt</h2>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat feedback.txt</h2>
       <div class="block">
         <p class="prose">
-          If you decide not to pay, the paywall's "Not for me" button lets you say why. Nothing is
-          sent by the app: it opens an email in your own mail app, addressed to
-          <a href="mailto:victoor89@gmail.com">victoor89@gmail.com</a>, and you see every word before
-          you send it, or discard it.
-        </p>
-        <p class="prose">
-          Besides the reason you pick and anything you type, the email carries five lines: the reason
-          as a fixed key, how many walks you have recorded, the app version, the Android or iOS
-          version and the app's language. No walk data, no treadmill details, nothing that identifies
-          your phone. Nothing about the answer is stored in the app.
+          If you decide not to pay, the paywall's "Not for me" button lets you say why. Nothing is sent by the app: it opens an email in your own mail app, addressed to <a href="mailto:victoor89@gmail.com">victoor89@gmail.com</a>, and you see every word before you send it, or discard it. Besides the reason you pick and anything you type, the email carries five lines: the reason as a fixed key, how many walks you have recorded, the app version, the Android or iOS version and the app's language. No walk data, no treadmill details, nothing that identifies your phone. Nothing about the answer is stored in the app.
         </p>
       </div>
     </section>
@@ -184,12 +152,12 @@
     <section>
       <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat not-doing.txt</h2>
       <div class="block">
-        <ul class="list prose">
-          <li>No accounts, no sign-up, no login.</li>
+        <ul class="list loose prose">
+          <li>No accounts, no sign-up. The only sign-in is the optional Google one, and it exists only to send walks to Google Health.</li>
           <li>No analytics, crash reporting, advertising or tracking SDKs.</li>
           <li>No advertising identifier.</li>
-          <li>No servers of its own: apart from Google Play Billing and the App Store, the app does not use the network.</li>
-          <li>No data shared with any third party.</li>
+          <li>No servers of its own: apart from Google Play Billing, the App Store and, if you turn it on, Google Health, the app does not use the network.</li>
+          <li>No data shared with any third party, other than the walks you choose to send to Google Health.</li>
         </ul>
       </div>
     </section>
@@ -207,8 +175,7 @@
       <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat changes.txt</h2>
       <div class="block">
         <p class="prose">
-          If this policy changes, the updated version will be published at this same address with a
-          new date.
+          If this policy changes, the updated version will be published at this same address with a new date.
         </p>
       </div>
     </section>
@@ -220,9 +187,7 @@
           Questions about privacy: <a href="mailto:hi@victorfalcon.es">hi@victorfalcon.es</a>
         </p>
         <p class="prose">
-          Zancada is an independent app. It is not made by, affiliated with or endorsed by KingSmith
-          or Xiaomi. WalkingPad and Xiaomi are trademarks of their respective owners. Apple Health is a
-          trademark of Apple Inc.
+          Zancada is an independent app. It is not made by, affiliated with or endorsed by KingSmith, Xiaomi or Google. WalkingPad and Xiaomi are trademarks of their respective owners. Apple Health is a trademark of Apple Inc. Google Health is a trademark of Google LLC.
         </p>
       </div>
     </section>
