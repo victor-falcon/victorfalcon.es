@@ -126,14 +126,14 @@
       <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat data-protection.txt</h2>
       <div class="block">
         <p class="prose">
-          Your walks and your health data are sensitive, so Zancada keeps them in as few places as it can and protects them in each one:
+          Your walks and your health data are sensitive, so Zancada protects them wherever they are:
         </p>
         <ul class="list loose prose">
           <li><strong>No copy on our side.</strong> Zancada has no servers, accounts or databases of its own, so your walks, your health data and your Google sign-in never reach us, and nobody at Zancada can see them.</li>
           <li><strong>On your device.</strong> Your walk history and settings live in the app's private storage, which no other app can open, and which iOS and Android encrypt on the device.</li>
-          <li><strong>Your Google sign-in.</strong> You sign in on Google's own page, so Zancada never sees your Google password. The sign-in uses OAuth with PKCE, and the tokens it returns are stored in the iOS keychain, encrypted by the system, readable only by Zancada, on that device only: they are never synced to iCloud or included in backups to another device. Signing out in Settings deletes them and asks Google to revoke them.</li>
-          <li><strong>In transit.</strong> Every connection to Google, for signing in and for sending a walk, is encrypted with HTTPS (TLS). The app makes no unencrypted connections.</li>
-          <li><strong>Only what is needed.</strong> Zancada asks Google for write access only, so it cannot read your Google Health data, and it sends nothing but the walk itself. Its own logs, which stay on your device, never contain your tokens.</li>
+          <li><strong>Your Google sign-in.</strong> You sign in on Google's own page, so Zancada never sees your Google password. The sign-in uses OAuth with PKCE, and the tokens it returns are stored in the iOS keychain, encrypted by the system, readable only by Zancada, on that device only: they are never synced to iCloud or included in backups to another device. Signing out in Settings deletes them and asks Google to revoke them. If you are offline, that request can’t reach Google, so also remove Zancada at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+          <li><strong>In transit.</strong> Every internet connection Zancada makes, to Google for signing in and for sending a walk, uses HTTPS (TLS), with no exceptions.</li>
+          <li><strong>Only what is needed.</strong> Zancada asks Google only for permission to add activity and fitness data, plus your email address, so it cannot read your Google Health data, and it sends nothing but the walk itself. Its own logs, which stay on your device, never contain your tokens.</li>
         </ul>
       </div>
     </section>
