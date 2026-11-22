@@ -56,7 +56,7 @@ strong { font-weight: 700; }
 
 .prose { color: var(--dim); max-width: 76ch; }
 .prose + .prose { margin-top: 0.9rem; }
-.head + .prose, .role + .prose { margin-top: 0.9rem; }
+.head + .prose, .role + .prose, .rows + .prose { margin-top: 0.9rem; }
 
 .prose code, .prose strong { color: var(--fg); }
 
@@ -83,6 +83,8 @@ strong { font-weight: 700; }
 .shots a { display: block; border-bottom: 0; }
 .shots img { width: 100%; height: auto; border: 1px solid var(--rule); border-radius: 3px; }
 .shots figcaption { color: var(--dim); margin-top: 0.6rem; }
+/* Landscape screenshots (desktop apps, browser extensions) need about twice the width. */
+.shots.wide figure { flex-basis: min(480px, 100% - 2rem); }
 
 .stores { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; margin-top: 1.4rem; }
 .stores a { display: block; border-bottom: 0; line-height: 0; }
@@ -102,6 +104,8 @@ strong { font-weight: 700; }
 .dl.alt:hover { background: var(--link); border-color: var(--link); color: var(--bg); }
 .dl.alt:focus-visible { outline-color: var(--link); border-color: var(--link); }
 .dl + .prose { margin-top: 1.4rem; }
+/* Placeholder for a download that isn't live yet: same shape as .dl, but not a link. */
+.dl.soon, .dl.soon:hover { border-style: dashed; border-color: var(--rule); background: none; color: var(--dim); font-weight: 400; }
 .dl:focus-visible { outline: 1px solid var(--green); outline-offset: 3px; border-color: var(--green); }
 
 .caret {
