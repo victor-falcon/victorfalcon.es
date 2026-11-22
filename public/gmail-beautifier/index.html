@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Beautifier for Gmail — Gmail, without the noise</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Víctor Falcón Ruíz">
+  <meta name="description" content="Beautifier for Gmail is a Chrome extension that makes Gmail cleaner and calmer: a minimal inbox, a Liquid Glass or flat look, light and dark with your system. Free, with no ads, analytics or trackers.">
+  <meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e0f11" media="(prefers-color-scheme: dark)">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://victorfalcon.es/gmail-beautifier/">
+  <meta property="og:title" content="Beautifier for Gmail — Gmail, without the noise">
+  <meta property="og:description" content="A Chrome extension for a calm, focused Gmail: less clutter, a soft glass look, light and dark with your system. Free, with no ads, analytics or trackers.">
+  <meta property="og:image" content="https://victorfalcon.es/gmail-beautifier/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+  <link rel="manifest" href="/favicon/site.webmanifest">
+
+  <script src="/theme.js"></script>
+  <link rel="stylesheet" href="/terminal.css">
+</head>
+<body>
+  <div class="session">
+
+    <p class="prompt">
+      <span class="sigil" aria-hidden="true">$</span>
+      <a href="/">cd ..</a>
+      <span class="comment">&#35; back to victorfalcon.es</span>
+    </p>
+
+    <section>
+      <p class="prompt"><span class="sigil" aria-hidden="true">$</span> cat gmail-beautifier/README</p>
+      <div class="block">
+        <div class="head">
+          <img class="logo" src="/gmail-beautifier/logo-128.png" alt="" width="128" height="128">
+          <h1 class="name">beautifier for gmail</h1>
+        </div>
+        <p class="role">Gmail, without the noise</p>
+        <p class="prose">
+          Beautifier for Gmail is a Chrome extension that makes Gmail cleaner and calmer. It hides the
+          clutter around your inbox, adds a soft Liquid Glass look that follows your system's light or
+          dark mode, and brings back the simplicity of Google Inbox. It's the Gmail you know, with a
+          fraction of the distractions.
+        </p>
+        <!-- Install link: when the Chrome Web Store listing is live, replace this <p> with
+             <a class="dl" href="https://chromewebstore.google.com/detail/...">add to chrome</a> -->
+        <p class="dl soon" id="install">coming soon to the chrome web store</p>
+        <p class="requires">Google Chrome on desktop &#183; free, no account needed</p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat features.txt</h2>
+      <div class="block">
+        <ul class="rows">
+          <li><span class="k">minimal gmail</span><span class="leader" aria-hidden="true"></span><span class="v">no clutter around the inbox</span></li>
+          <li><span class="k">background</span><span class="leader" aria-hidden="true"></span><span class="v">liquid glass or flat</span></li>
+          <li><span class="k">density</span><span class="leader" aria-hidden="true"></span><span class="v">comfortable or compact</span></li>
+          <li><span class="k">light and dark</span><span class="leader" aria-hidden="true"></span><span class="v">follows your system theme</span></li>
+          <li><span class="k">search</span><span class="leader" aria-hidden="true"></span><span class="v">out of the way until you need it</span></li>
+          <li><span class="k">add-ons panel</span><span class="leader" aria-hidden="true"></span><span class="v">hide it if you don't use it</span></li>
+          <li><span class="k">shortcuts</span><span class="leader" aria-hidden="true"></span><span class="v">optional, see below</span></li>
+          <li><span class="k">beta</span><span class="leader" aria-hidden="true"></span><span class="v">group by date, hide unread counts, bundle by category</span></li>
+          <li><span class="k">toolbar icon</span><span class="leader" aria-hidden="true"></span><span class="v">one click turns it off, another turns it back on</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat shortcuts.txt</h2>
+      <div class="block">
+        <ul class="rows">
+          <li><span class="k">cmd/ctrl + s</span><span class="leader" aria-hidden="true"></span><span class="v">turn the extension on or off</span></li>
+          <li><span class="k">cmd/ctrl + m</span><span class="leader" aria-hidden="true"></span><span class="v">show or hide the navigation menu</span></li>
+          <li><span class="k">esc</span><span class="leader" aria-hidden="true"></span><span class="v">go back</span></li>
+        </ul>
+        <p class="prose">
+          Shortcuts are off until you turn them on in the options page. Settings live there and in
+          Gmail's quick settings panel.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> ls screenshots/</h2>
+      <div class="block">
+        <div class="shots wide">
+          <figure>
+            <a href="/gmail-beautifier/screenshot-1.jpg">
+              <img src="/gmail-beautifier/screenshot-1.jpg"
+                 alt="Gmail, without the noise: the inbox as a single floating list of nine emails on a soft glass background, with only a slim toolbar above it"
+                 width="1280" height="800" loading="lazy"></a>
+            <figcaption>a calm, focused inbox</figcaption>
+          </figure>
+          <figure>
+            <a href="/gmail-beautifier/screenshot-2.jpg">
+              <img src="/gmail-beautifier/screenshot-2.jpg"
+                 alt="Before and after: on the left, standard Gmail with its sidebar, labels and search bar; on the right, the same inbox with Beautifier for Gmail turned on"
+                 width="1280" height="800" loading="lazy"></a>
+            <figcaption>before and after</figcaption>
+          </figure>
+          <figure>
+            <a href="/gmail-beautifier/screenshot-3.jpg">
+              <img src="/gmail-beautifier/screenshot-3.jpg"
+                 alt="Beautiful in light and dark: the same inbox in a light window and a dark window, following the system theme"
+                 width="1280" height="800" loading="lazy"></a>
+            <figcaption>light and dark, with your system</figcaption>
+          </figure>
+          <figure>
+            <a href="/gmail-beautifier/screenshot-4.jpg">
+              <img src="/gmail-beautifier/screenshot-4.jpg"
+                 alt="Glass or flat, roomy or compact: a flat light inbox with comfortable rows next to a dark inbox with compact rows"
+                 width="1280" height="800" loading="lazy"></a>
+            <figcaption>glass or flat, roomy or compact</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat price.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Beautifier for Gmail is free. Every two days it shows a small reminder asking for a
+          donation. Donate <strong>5 € or more</strong> once and you get, forever:
+        </p>
+        <ul class="list prose">
+          <li>no more reminders, and</li>
+          <li>feedback and feature requests from the options page.</li>
+        </ul>
+        <p class="prose">
+          Smaller donations are welcome too, they just don't unlock those features. Payments go
+          through <a href="https://stripe.com">Stripe</a>; the extension never sees your card details.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat privacy.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Beautifier for Gmail doesn't read, collect or send your email. It's mostly CSS plus a little
+          JavaScript, with no ads, analytics or trackers. It only talks to its own server when you
+          donate, restore a donation, send feedback, or once a month to confirm a supporter donation is
+          still valid. The <a href="/gmail-beautifier/privacy/">privacy policy</a> has the details.
+        </p>
+      </div>
+    </section>
+
+    <section id="faq">
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat FAQ</h2>
+      <div class="block">
+        <ul class="list loose prose">
+          <li>
+            <strong>Is it safe? What data does it send?</strong> It changes how Gmail looks and never
+            reads, stores or sends the content of your email. The only permission it asks for is
+            storage, for your settings. It contacts its own server only when you donate, restore a
+            donation or send feedback, and once a month if you're a supporter. The
+            <a href="/gmail-beautifier/privacy/">privacy policy</a> lists exactly what is sent in each
+            case.
+          </li>
+          <li>
+            <strong>It isn't working.</strong> Reload Gmail first. If Gmail looks like it always did,
+            check the extension's icon in the toolbar: one click turns it off until you click it
+            again. Gmail changes its layout from time to time, so if something still looks
+            broken, write to <a href="mailto:hola@victorfalcon.es">hola@victorfalcon.es</a> with a
+            screenshot.
+          </li>
+          <li>
+            <strong>How do I donate, and what does it unlock?</strong> Click Donate in the reminder or
+            in the extension's options page and pick an amount. You pay once through Stripe. With
+            5 € or more the reminder goes away forever and feedback and feature requests open up in
+            the options page.
+          </li>
+          <li>
+            <strong>How do I restore my donation on another device?</strong> Your supporter status
+            syncs to every browser where you're signed in to Chrome. If it doesn't show up, open the
+            options page and ask for a magic link: it's sent to the email you paid with, and one click
+            restores your supporter status.
+          </li>
+          <li>
+            <strong>How do I send feedback or ask for a feature?</strong> Supporters can send both
+            from the options page. For anything else, write to
+            <a href="mailto:hola@victorfalcon.es">hola@victorfalcon.es</a>.
+          </li>
+          <li>
+            <strong>Who made it?</strong> Beautifier for Gmail is made by
+            <a href="/">Víctor Falcón Ruíz</a>, one developer, not a company. It started as a fork of
+            <a href="https://github.com/leggett/simplify">Simplify</a> by Michael Leggett, released
+            under the MIT license.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat NOTICE</h2>
+      <div class="block">
+        <p class="prose">
+          Beautifier for Gmail is not affiliated with or endorsed by Google. Gmail is a trademark of
+          Google LLC.
+        </p>
+      </div>
+    </section>
+
+    <p class="prompt"><span class="sigil" aria-hidden="true">$</span> <span class="caret" aria-hidden="true"></span></p>
+
+  </div>
+</body>
+</html>
