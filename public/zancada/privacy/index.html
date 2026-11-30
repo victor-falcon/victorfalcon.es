@@ -36,7 +36,7 @@
       <p class="prompt"><span class="sigil" aria-hidden="true">$</span> cat zancada/PRIVACY</p>
       <div class="block">
         <h1 class="name">privacy policy</h1>
-        <p class="role">Last updated: 29 November 2026</p>
+        <p class="role">Last updated: 30 November 2026</p>
         <p class="prose">
           Zancada is an app for Android and iPhone that connects to a walking pad over Bluetooth and records your walks. This policy explains what it does with your information.
         </p>
@@ -172,9 +172,15 @@
           <li>The platform (Android or iOS), the app version and the major version of the operating system (such as "Android 16", never the exact build).</li>
           <li>The day it happened (the UTC date, no time of day).</li>
           <li>Which of Zancada's Bluetooth protocols it used for the treadmill.</li>
-          <li>The treadmill's advertised name, and the manufacturer and model it reports over Bluetooth, each with anything that looks like a serial number or an address stripped out, and with words such as "Ana's" or an email address dropped, in case someone renamed the treadmill after themselves. This is done by rule, so it cannot catch every name someone could type into a treadmill.</li>
-          <li>If Zancada did not recognise or understand the treadmill, the list of Bluetooth services it offers, so we can add support for it.</li>
-          <li>How the connection went: whether it came up, or why not; how it ended; roughly how long the first data took to arrive and how long the connection lasted, in broad ranges (such as "under 10 minutes").</li>
+          <li>The treadmill's advertised name, and the manufacturer and model it reports over Bluetooth (and, as below, its firmware and hardware versions), each with anything that looks like a serial number or an address stripped out, and with words such as "Ana's" or an email address dropped, in case someone renamed the treadmill after themselves. This is done by rule, so it cannot catch every name someone could type into a treadmill.</li>
+          <li>If Zancada could not drive the treadmill (it did not recognise it, or did not understand what it said), what we need to add support for it without asking you for anything:
+            <ul class="list loose prose" style="margin-top: 0.9rem">
+              <li>the list of Bluetooth services it offers, and the list of its Bluetooth characteristics (the channels inside each service) with what each one allows (read, write, notify…), never what is in them;</li>
+              <li>what the treadmill publishes about itself over Bluetooth (its "Device Information"): manufacturer, model, firmware version and hardware version, cleaned up as the name is. Never its serial number or its system ID: Zancada does not read them. These are read only while "Share anonymous treadmill data" is on, without pairing with the treadmill, and take at most two seconds, during which the app is still connecting, before it tells you it cannot drive the treadmill;</li>
+              <li>the manufacturer IDs in the treadmill's Bluetooth advertisement: the first two bytes of each block of manufacturer data, which the Bluetooth standard reserves for a number from its public list of companies (the maker of the Bluetooth chip or firmware), though a cheap treadmill can put another value there. Never the rest of that data, which can hold the treadmill's address or serial number.</li>
+            </ul>
+          </li>
+          <li>How the connection went: whether it came up, or why not (including the connection dropping before it was ready); how it ended; roughly how long the first data took to arrive and how long the connection lasted, in broad ranges (such as "under 10 minutes").</li>
           <li>Counts of what the app asked the treadmill for (start, stop, speed changes), of the commands the treadmill refused and the codes it refused them with, of the messages from it the app did not understand, and of the times it had to wake the treadmill or a start was refused.</li>
           <li>How many walks that connection recorded and how each ended (for example, the treadmill said so, or the connection dropped), how many were shorter than a minute, how many had their steps estimated, and whether a walk was still under way as the connection ended.</li>
           <li>For each health store (Health Connect, Apple Health, Google Health), how many of those walks of a minute or more were written, were not written because it is turned off, lacked permission or was unavailable, failed, or had no answer yet. Only the outcome, never what was written.</li>
@@ -184,7 +190,7 @@
         </p>
         <ul class="list loose prose">
           <li>No identifier: no install, user, device or account id, and no advertising identifier.</li>
-          <li>Not your treadmill's Bluetooth address or iOS's identifier for it, and nothing that looks like its serial number.</li>
+          <li>Not your treadmill's Bluetooth address or iOS's identifier for it, and nothing that looks like its serial number: its serial number and system ID are never read, and the data in its advertisement is never sent, only the manufacturer IDs at its start.</li>
           <li>No walk's distance, duration, speed or steps (only how many walks), and no time of day.</li>
           <li>Nothing from Health Connect, Apple Health or Google Health.</li>
           <li>Nothing else. Any new item would mean a change to this policy first.</li>
