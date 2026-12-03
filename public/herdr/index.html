@@ -14,6 +14,9 @@
   <meta property="og:url" content="https://victorfalcon.es/herdr/">
   <meta property="og:title" content="Herdr Companion — your coding agents, in your pocket">
   <meta property="og:description" content="Watch, answer and start the coding agents herdr runs on your machines, from your Android phone. Straight over SSH: no server, no relay, no account.">
+  <meta property="og:image" content="https://victorfalcon.es/herdr/logo-128.png">
+  <meta property="og:image:width" content="128">
+  <meta property="og:image:height" content="128">
   <meta name="twitter:card" content="summary">
 
   <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
@@ -85,7 +88,7 @@
           Each machine needs herdr-core and an SSH server your phone can reach. On a home network that
           is enough; from anywhere else, a VPN such as Tailscale does the job. Then:
         </p>
-        <ol class="list loose prose">
+        <ol class="prose">
           <li>Install herdr-core on the machine:<br><code>curl -fsSL https://releases.herdr.dev/core/install.sh | sh</code></li>
           <li>Open the app. It makes an SSH key on your phone and shows you its public half.</li>
           <li>Add that line to <code>~/.ssh/authorized_keys</code> on the machine, or paste the
@@ -108,7 +111,8 @@
           changes, it refuses to connect until you decide to trust the new one. On each machine it
           runs <code>herdr-core connect</code> over that SSH connection, so your terminals travel
           only between your phone and your machines, and the app never logs what they show or your
-          keys. Its only Android permission is internet access.
+          keys. The only permission it asks for is internet access; Google Play
+          Billing adds its own two, to handle purchases.
         </p>
       </div>
     </section>
@@ -137,7 +141,7 @@
         </p>
         <p class="prose">
           It is made by one developer, me, with no company, investors, ads or servers behind it, so
-          this is how the app pays for itself.
+          Pro is how the app pays for itself.
         </p>
       </div>
     </section>
