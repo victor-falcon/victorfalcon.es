@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Herdr Companion — your coding agents, in your pocket</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Víctor Falcón Ruíz">
+  <meta name="description" content="See what Claude Code, Pi and your other coding agents are doing on your machines, answer them and start new ones from your Android phone. Straight over SSH: no server, no relay, no account.">
+  <meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e0f11" media="(prefers-color-scheme: dark)">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://victorfalcon.es/herdr/">
+  <meta property="og:title" content="Herdr Companion — your coding agents, in your pocket">
+  <meta property="og:description" content="Watch, answer and start the coding agents herdr runs on your machines, from your Android phone. Straight over SSH: no server, no relay, no account.">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+  <link rel="manifest" href="/favicon/site.webmanifest">
+
+  <script src="/theme.js"></script>
+  <link rel="stylesheet" href="/terminal.css">
+</head>
+<body>
+  <div class="session">
+
+    <p class="prompt">
+      <span class="sigil" aria-hidden="true">$</span>
+      <a href="/">cd ..</a>
+      <span class="comment">&#35; back to victorfalcon.es</span>
+    </p>
+
+    <section>
+      <p class="prompt"><span class="sigil" aria-hidden="true">$</span> cat herdr/README</p>
+      <div class="block">
+        <div class="head">
+          <img class="logo" src="/herdr/logo-128.png" alt="" width="128" height="128">
+          <h1 class="name">herdr companion</h1>
+        </div>
+        <p class="role">Your coding agents, in your pocket</p>
+        <p class="prose">
+          You left Claude Code refactoring on your desktop and Pi writing tests on the server, and
+          now you are away from the keyboard. Herdr Companion shows you what every agent is doing,
+          tells you which one needs you, and lets you answer it, type into its terminal or start a
+          new one, from your phone.
+        </p>
+        <p class="prose">
+          It works with <a href="https://github.com/herdrdev/herdr-core" target="_blank" rel="noopener">herdr-core</a>,
+          the terminal workspace that runs your agents. The app connects to each of your machines
+          over SSH and talks to herdr-core there, live. There is no server, no relay and no account in
+          between: just your phone and your machines.
+        </p>
+        <p class="requires">Coming soon to Google Play &#183; Android 15 or newer &#183; iPhone later</p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat features.txt</h2>
+      <div class="block">
+        <ul class="rows">
+          <li><span class="k">spaces</span><span class="leader" aria-hidden="true"></span><span class="v">every space, tab and pane, as herdr lays them out</span></li>
+          <li><span class="k">inbox</span><span class="leader" aria-hidden="true"></span><span class="v">the agents that need you, first</span></li>
+          <li><span class="k">live status</span><span class="leader" aria-hidden="true"></span><span class="v">needs you, working, done or idle</span></li>
+          <li><span class="k">sub-agents</span><span class="leader" aria-hidden="true"></span><span class="v">see what each agent has spun off</span></li>
+          <li><span class="k">terminal</span><span class="leader" aria-hidden="true"></span><span class="v">the real terminal, with colours and scrollback</span></li>
+          <li><span class="k">key bar</span><span class="leader" aria-hidden="true"></span><span class="v">esc, tab, ctrl, arrows and your own keys</span></li>
+          <li><span class="k">new sessions</span><span class="leader" aria-hidden="true"></span><span class="v">a new space or tab, to start any agent</span></li>
+          <li><span class="k">paste</span><span class="leader" aria-hidden="true"></span><span class="v">text or an image, straight into the agent</span></li>
+          <li><span class="k">many machines</span><span class="leader" aria-hidden="true"></span><span class="v">desktop, laptop and servers in one list</span></li>
+          <li><span class="k">ssh</span><span class="leader" aria-hidden="true"></span><span class="v">its own ed25519 key, host keys pinned</span></li>
+          <li><span class="k">large screens</span><span class="leader" aria-hidden="true"></span><span class="v">sidebar and two panes on tablets and foldables</span></li>
+          <li><span class="k">material 3</span><span class="leader" aria-hidden="true"></span><span class="v">native android, light and dark, dynamic colour</span></li>
+          <li><span class="k">languages</span><span class="leader" aria-hidden="true"></span><span class="v">english and spanish</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat setup.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Each machine needs herdr-core and an SSH server your phone can reach. On a home network that
+          is enough; from anywhere else, a VPN such as Tailscale does the job. Then:
+        </p>
+        <ol class="list loose prose">
+          <li>Install herdr-core on the machine:<br><code>curl -fsSL https://releases.herdr.dev/core/install.sh | sh</code></li>
+          <li>Open the app. It makes an SSH key on your phone and shows you its public half.</li>
+          <li>Add that line to <code>~/.ssh/authorized_keys</code> on the machine, or paste the
+            command the app gives you into a terminal there.</li>
+          <li>Type the machine's address and user name, and you are in.</li>
+        </ol>
+        <p class="prose">
+          The first connection takes about two minutes. If it doesn't work, write to
+          <a href="mailto:hi@victorfalcon.es">hi@victorfalcon.es</a> and I'll help you.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat security.txt</h2>
+      <div class="block">
+        <p class="prose">
+          The app makes its own Ed25519 key on your phone and never lets the private half leave it.
+          The first time a machine answers, the app remembers its host key; if that key ever
+          changes, it refuses to connect until you decide to trust the new one. On each machine it
+          runs <code>herdr-core connect</code> over that SSH connection, so your terminals travel
+          only between your phone and your machines, and the app never logs what they show or your
+          keys. Its only Android permission is internet access.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat privacy.txt</h2>
+      <div class="block">
+        <p class="prose">
+          No account, no ads, no analytics, no crash reporting. Herdr Companion has no servers of
+          its own: it connects only to the machines you add, and the only other thing that goes
+          online is a purchase, handled by Google Play. The app keeps your machine list, its SSH key, the pinned host keys
+          and your preferences on your phone, and nothing else. The
+          <a href="/herdr/privacy/">privacy policy</a> has the details.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat price.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Herdr Companion will be free to download. The free plan connects one machine and opens
+          its first three tabs; you still see every other tab and its status, so you know when one
+          needs you. Herdr Pro opens every tab on every machine you add. Subscribe weekly or
+          monthly, renewing until you cancel it in Google Play, or pay once and keep Pro for good.
+        </p>
+        <p class="prose">
+          It is made by one developer, me, with no company, investors, ads or servers behind it, so
+          this is how the app pays for itself.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat NOTICE</h2>
+      <div class="block">
+        <p class="prose">
+          Herdr Companion is an independent app. It is not an official herdr product, and it is not
+          made by, affiliated with or endorsed by the herdr project, whose
+          <a href="https://github.com/herdrdev/herdr-core" target="_blank" rel="noopener">herdr-core</a>
+          it connects to, or by Anthropic, Tailscale or any other company named here. Claude Code is a trademark of Anthropic PBC. Android and Google
+          Play are trademarks of Google LLC. Other names are trademarks of their respective
+          owners.
+        </p>
+      </div>
+    </section>
+
+    <p class="prompt"><span class="sigil" aria-hidden="true">$</span> <span class="caret" aria-hidden="true"></span></p>
+
+  </div>
+</body>
+</html>
