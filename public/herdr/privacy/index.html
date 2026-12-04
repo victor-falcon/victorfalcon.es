@@ -6,14 +6,14 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="author" content="Víctor Falcón Ruíz">
-  <meta name="description" content="Privacy policy for Herdr Companion, the Android app for your coding agents: no accounts, no servers, no analytics. Your phone talks straight to your own machines over SSH.">
+  <meta name="description" content="Privacy policy for Herdr Companion, the Android and iOS app for your coding agents: no accounts, no servers, no analytics. Your phone talks straight to your own machines over SSH.">
   <meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0e0f11" media="(prefers-color-scheme: dark)">
 
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://victorfalcon.es/herdr/privacy/">
   <meta property="og:title" content="Privacy Policy — Herdr Companion">
-  <meta property="og:description" content="No accounts, no servers, no analytics: Herdr Companion talks straight to your own machines over SSH, and the only other thing that goes online is a purchase, handled by Google Play.">
+  <meta property="og:description" content="No accounts, no servers, no analytics: Herdr Companion talks straight to your own machines over SSH, and the only other thing that goes online is a purchase, handled by Google Play or the App Store.">
 
   <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
@@ -36,9 +36,9 @@
       <p class="prompt"><span class="sigil" aria-hidden="true">$</span> cat herdr/PRIVACY</p>
       <div class="block">
         <h1 class="name">privacy policy</h1>
-        <p class="role">Last updated: 3 December 2026</p>
+        <p class="role">Last updated: 4 December 2026</p>
         <p class="prose">
-          Herdr Companion is an app for Android (and, later, iPhone) that connects to your own computers over SSH to watch, start and talk to the coding agents that herdr-core runs there. This policy explains what it does with your information.
+          Herdr Companion is an app for Android, iPhone and iPad that connects to your own computers over SSH to watch, start and talk to the coding agents that herdr-core runs there. This policy explains what it does with your information.
         </p>
       </div>
     </section>
@@ -47,7 +47,7 @@
       <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat short-version.txt</h2>
       <div class="block">
         <p class="prose">
-          Herdr Companion does not collect, transmit or sell any personal data. It has no servers of its own, no accounts and no relay: the phone talks straight to the machines you add, over SSH, and the only other thing that goes online is a purchase, handled by Google Play.
+          Herdr Companion does not collect, transmit or sell any personal data. It has no servers of its own, no accounts and no relay: the phone talks straight to the machines you add, over SSH, and the only other thing that goes online is a purchase, handled by Google Play on Android and by the App Store on iPhone and iPad.
         </p>
       </div>
     </section>
@@ -57,13 +57,16 @@
       <div class="block">
         <ul class="list loose prose">
           <li><strong>Your machines</strong> — the name, host, port and user name you enter for each.</li>
-          <li><strong>The phone's SSH key</strong> — an Ed25519 key the app makes on your phone. Its private half never leaves the device; you copy the public half to your machines yourself.</li>
+          <li><strong>The phone's SSH key</strong> — an Ed25519 key the app makes on your phone or tablet. Its private half never leaves the device; you copy the public half to your machines yourself.</li>
           <li><strong>Pinned host keys</strong> — the key each machine presented the first time, so the app can warn you if it ever changes.</li>
           <li><strong>App preferences</strong> — text size, the key bar, the order of your spaces, dynamic colour and similar settings.</li>
-          <li><strong>Whether you have paid</strong> — a copy of what Google Play reports, so the app still opens without a connection.</li>
+          <li><strong>Whether you have paid</strong> — a copy of what Google Play or the App Store reports, so the app still opens without a connection.</li>
         </ul>
         <p class="prose">
-          All of it lives in the app's private storage, which no other app can open. Uninstalling Herdr Companion deletes it.
+          All of it lives in the app's private storage, which no other app can open. On Android, uninstalling Herdr Companion deletes it.
+        </p>
+        <p class="prose">
+          On iPhone and iPad, your machines, pinned host keys and preferences live in the app's sandbox and are deleted with the app. The phone's private SSH key is kept in the iOS Keychain, on this device only. Keychain items can survive deleting an app, so the key may remain on the device until the device is erased; if you reinstall Herdr Companion, the app reuses it.
         </p>
       </div>
     </section>
@@ -87,13 +90,22 @@
       <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat purchases.txt</h2>
       <div class="block">
         <p class="prose">
-          The free plan connects one machine and opens its first three tabs. Herdr Pro is sold as a weekly or monthly subscription or a one-time purchase, through Google Play Billing. You pay Google Play, not the developer: your payment details and the record of the purchase are handled by Google under the Google Play Terms of Service and Google's Privacy Policy.
+          The free plan connects one machine and opens its first three tabs. Herdr Pro is sold as a weekly or monthly subscription or a one-time purchase, through Google Play Billing on Android and through the App Store (Apple's In-App Purchase) on iPhone and iPad, with the same products on both. You pay Google Play or Apple, not the developer: your payment details and the record of the purchase are handled by Google under the Google Play Terms of Service and Google's Privacy Policy, or by Apple under Apple's terms and Privacy Policy.
         </p>
         <p class="prose">
-          The app only asks Google Play whether you have an active purchase, and keeps the answer on your device. It never sees your payment details, and sends nothing about your purchase to the developer or anyone else; Google may process purchase and device data under its own policies.
+          The app only asks Google Play, or on iPhone and iPad the App Store, whether you have an active purchase (on iOS, which verified transactions your Apple Account has), and keeps the answer on your device. It never sees your payment details, and sends nothing about your purchase to the developer or anyone else; Google and Apple may process purchase and device data under their own policies. Restoring purchases and managing a subscription go through Google Play or Apple. Family Sharing is not offered.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat permissions.txt</h2>
+      <div class="block">
+        <p class="prose">
+          On Android, the only permission the app itself asks for is <code>INTERNET</code>, to reach your machines over SSH. The Google Play Billing Library adds <code>BILLING</code> and <code>ACCESS_NETWORK_STATE</code>, which it needs to talk to Google Play. The app has no access to your location, contacts, files, camera or microphone.
         </p>
         <p class="prose">
-          The only permission the app itself asks for is <code>INTERNET</code>, to reach your machines over SSH. The Google Play Billing Library adds <code>BILLING</code> and <code>ACCESS_NETWORK_STATE</code>, which it needs to talk to Google Play. The app has no access to your location, contacts, files, camera or microphone.
+          On iPhone and iPad, the app requests no permissions at install. It uses the network to reach your machines, and iOS may show a Local Network prompt when a machine is on your local network. The photo picker is used only when you attach an image to a message: the image is sent to your own machine, and the app gets no access to your photo library beyond the picture you pick. The app has no access to your location, contacts, camera or microphone.
         </p>
       </div>
     </section>
@@ -105,7 +117,7 @@
           <li>No accounts, no sign-up.</li>
           <li>No analytics, crash reporting, advertising or tracking SDKs.</li>
           <li>No advertising identifier, and no tracking.</li>
-          <li>No servers of its own: apart from Google Play Billing, the app connects only to the machines you add.</li>
+          <li>No servers of its own: apart from Google Play Billing and the App Store, the app connects only to the machines you add.</li>
           <li>No data shared with any third party.</li>
         </ul>
       </div>
@@ -136,7 +148,7 @@
           Questions about privacy: <a href="mailto:hi@victorfalcon.es">hi@victorfalcon.es</a>
         </p>
         <p class="prose">
-          Herdr Companion is made by one developer, Víctor Falcón. It is an independent app, not an official herdr product, and it is not made by, affiliated with or endorsed by the herdr project or Google. Google Play is a trademark of Google LLC.
+          Herdr Companion is made by one developer, Víctor Falcón. It is an independent app, not an official herdr product, and it is not made by, affiliated with or endorsed by the herdr project Google or Apple. Google Play is a trademark of Google LLC. App Store and iPhone are trademarks of Apple Inc.
         </p>
       </div>
     </section>
