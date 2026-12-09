@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Privacy Policy — Heartwood</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Víctor Falcón Ruíz">
+  <meta name="description" content="Privacy policy for Heartwood, the Android recovery score app: read-only Health Connect access, no accounts, no analytics, no internet permission, nothing leaves your phone.">
+  <meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e0f11" media="(prefers-color-scheme: dark)">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://victorfalcon.es/heartwood/privacy/">
+  <meta property="og:title" content="Privacy Policy — Heartwood">
+  <meta property="og:description" content="Read-only Health Connect access, no accounts, no internet permission: your health data stays on your phone.">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+  <link rel="manifest" href="/favicon/site.webmanifest">
+
+  <script src="/theme.js"></script>
+  <link rel="stylesheet" href="/terminal.css">
+</head>
+<body>
+  <div class="session">
+
+    <p class="prompt">
+      <span class="sigil" aria-hidden="true">$</span>
+      <a href="/">cd ..</a>
+      <span class="comment">&#35; back to victorfalcon.es</span>
+    </p>
+
+    <section>
+      <p class="prompt"><span class="sigil" aria-hidden="true">$</span> cat heartwood/PRIVACY</p>
+      <div class="block">
+        <h1 class="name">privacy policy</h1>
+        <p class="role">Last updated: 9 December 2026</p>
+        <p class="prose">
+          Heartwood is an Android app that reads your health data from Health Connect, compares
+          last night with your own baseline and shows a daily recovery score. This policy explains
+          what it does with your information.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat short-version.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Heartwood does not collect, transmit or sell any personal data. The app has no internet
+          permission at all, so nothing it reads or stores can leave your phone.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat health-connect.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Only after you grant access, Heartwood <strong>reads</strong> these records from Health
+          Connect:
+        </p>
+        <ul class="list prose">
+          <li>Heart rate variability</li>
+          <li>Resting heart rate</li>
+          <li>Sleep sessions</li>
+          <li>Heart rate</li>
+          <li>Exercise sessions</li>
+          <li>Steps</li>
+          <li>Active calories burned</li>
+        </ul>
+        <p class="prose">
+          It also requests <code>READ_HEALTH_DATA_HISTORY</code>, so readings older than 30 days can
+          be included and your baseline is built from the history you already have, and
+          <code>READ_HEALTH_DATA_IN_BACKGROUND</code>, so it can prepare the morning notification
+          and the home screen widget without the app being open.
+        </p>
+        <p class="prose">
+          The data is used for one purpose only: calculating and showing your recovery score and
+          the factors behind it, on your device. Heart rate variability, resting heart rate and
+          sleep are compared with your own baseline; heart rate, exercise sessions, steps and active
+          calories measure how hard you have trained. The data is read from Health Connect each
+          time it is needed, and no readings are copied into Heartwood's own storage. Heartwood
+          never writes to Health Connect.
+        </p>
+        <p class="prose">
+          You can review or revoke Heartwood's access from Health Connect's own settings at any
+          time. Revoking it stops all reads.
+        </p>
+        <p class="prose">
+          Heartwood's use of information received from Health Connect adheres to the
+          <a href="https://support.google.com/googleplay/android-developer/answer/12991134">Health Connect Permissions policy</a>,
+          including the Limited Use requirements.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat stored-data.txt</h2>
+      <div class="block">
+        <p class="prose">What Heartwood stores, <strong>on your device only</strong>:</p>
+        <ul class="list loose prose">
+          <li><strong>Year of birth</strong>: entered by you, used to work out your heart rate zones.</li>
+          <li><strong>Sleep need</strong>: how much sleep you aim for, used to measure last night against it.</li>
+          <li><strong>Appearance settings</strong>: how the app looks, such as its light/dark theme.</li>
+          <li><strong>Last score</strong>: the latest recovery score and its verdict, shown by the home screen widget and the morning notification.</li>
+        </ul>
+        <p class="prose">
+          All of it lives in the app's private storage. Uninstalling Heartwood deletes it.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat purchases.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Purchases are handled by Google Play. Heartwood never sees your payment details: Google
+          processes them under its own
+          <a href="https://policies.google.com/privacy">privacy policy</a>.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat not-doing.txt</h2>
+      <div class="block">
+        <ul class="list prose">
+          <li>No accounts, no sign-up, no login.</li>
+          <li>No analytics, crash reporting, advertising or tracking SDKs.</li>
+          <li>No ads and no advertising identifier.</li>
+          <li>No servers: the app cannot reach the internet.</li>
+          <li>No data shared with, or sold to, any third party.</li>
+          <li>No health data used for advertising or credit decisions.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat score.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Heartwood is not a medical device. The recovery score it shows is guidance for training
+          and rest. It is not a diagnosis and not medical advice: if you have concerns about your
+          health, talk to a doctor.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat children.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Heartwood is intended for adults (18+) and is not directed at children.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat changes.txt</h2>
+      <div class="block">
+        <p class="prose">
+          If this policy changes, the updated version will be published at this same address with a
+          new date.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat contact.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Questions about privacy: <a href="mailto:hi@victorfalcon.es">hi@victorfalcon.es</a>
+        </p>
+      </div>
+    </section>
+
+    <p class="prompt"><span class="sigil" aria-hidden="true">$</span> <span class="caret" aria-hidden="true"></span></p>
+
+  </div>
+</body>
+</html>
