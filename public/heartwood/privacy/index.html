@@ -36,7 +36,7 @@
       <p class="prompt"><span class="sigil" aria-hidden="true">$</span> cat heartwood/PRIVACY</p>
       <div class="block">
         <h1 class="name">privacy policy</h1>
-        <p class="role">Last updated: 9 December 2026</p>
+        <p class="role">Last updated: 10 December 2026</p>
         <p class="prose">
           Heartwood is an Android app that reads your health data from Health Connect, compares
           last night with your own baseline and shows a daily recovery score. This policy explains
@@ -82,8 +82,9 @@
           the factors behind it, on your device. Heart rate variability, resting heart rate and
           sleep are compared with your own baseline; heart rate, exercise sessions, steps and active
           calories measure how hard you have trained. The data is read from Health Connect each
-          time it is needed, and no readings are copied into Heartwood's own storage. Heartwood
-          never writes to Health Connect.
+          time it is needed, and no readings are copied into Heartwood's own storage: only the
+          daily heart rate zone totals described below are kept. Heartwood never writes to Health
+          Connect.
         </p>
         <p class="prose">
           You can review or revoke Heartwood's access from Health Connect's own settings at any
@@ -107,6 +108,7 @@
           <li><strong>Settings</strong>: how the app looks (light/dark theme, colours) and whether the morning notification is on.</li>
           <li><strong>Purchase status</strong>: whether you have the weekly plan or the one-time purchase, as Google Play confirmed it, kept so the premium features work offline. No payment details.</li>
           <li><strong>Last score</strong>: the latest recovery score and its verdict, shown by the home screen widget and the morning notification.</li>
+          <li><strong>Daily heart rate zone totals</strong>: for each day of the last four months, the minutes your heart rate spent in each of the five heart rate zones (five numbers a day, no individual readings), so opening the app doesn't read months of heart rate again. Kept out of device backups, and deleted the next time Heartwood runs after you revoke its access, stop sharing heart rate or remove your year of birth.</li>
         </ul>
         <p class="prose">
           All of it lives in the app's private storage. Uninstalling Heartwood deletes it.
