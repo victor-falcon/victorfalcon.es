@@ -6,7 +6,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="author" content="Víctor Falcón Ruíz">
-  <meta name="description" content="Privacy policy for Migraine Guard, the Android pressure-alert app for migraine: no accounts, no analytics, no ads. The app sends only an approximate 10 km area, for the forecast.">
+  <meta name="description" content="Privacy policy for Migraine Guard, the pressure-alert app for migraine on Android and iPhone: no accounts, no analytics, no ads. The app sends only an approximate 10 km area, for the forecast.">
   <meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0e0f11" media="(prefers-color-scheme: dark)">
 
@@ -38,9 +38,9 @@
         <h1 class="name">privacy policy</h1>
         <p class="role">Last updated: 10 December 2026</p>
         <p class="prose">
-          Migraine Guard is an Android app for people with migraine. It shows the air-pressure
-          forecast for your area, alerts you when the pressure is about to change and lets you log
-          an attack in one tap. This policy explains what it does with your information.
+          Migraine Guard is an app for Android and iPhone, for people with migraine. It shows the
+          air-pressure forecast for your area, alerts you when the pressure is about to change and
+          lets you log an attack in one tap. This policy explains what it does with your information.
         </p>
       </div>
     </section>
@@ -51,8 +51,9 @@
         <p class="prose">
           Migraine Guard has no accounts, no analytics and no ads. Your attack log, your pressure
           readings and your settings are kept on your phone, and the app never sends them to its
-          server or to anyone else. If you use Android's backup, Android can keep an encrypted copy
-          in your own Google account (see <a href="#backups">backups</a>).
+          server or to anyone else. If you use your phone's backup, Android can keep an encrypted
+          copy in your own Google account, and iOS in your own iCloud Backup (see
+          <a href="#backups">backups</a>). Purchases are handled by Google Play or the App Store.
         </p>
         <p class="prose">
           The only thing Migraine Guard sends from your phone is your approximate area. If you
@@ -67,9 +68,11 @@
       <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat location.txt</h2>
       <div class="block">
         <p class="prose">
-          Migraine Guard asks for approximate location only (<code>ACCESS_COARSE_LOCATION</code>).
-          It does not ask for precise location or for location in the background. Location is
-          optional: you can say no, and you can revoke it at any time in Android's settings.
+          Migraine Guard asks for approximate location only: on Android,
+          <code>ACCESS_COARSE_LOCATION</code>; on iPhone, Location Services with reduced accuracy
+          (the app never asks for Precise Location), and only while you use the app. It does not ask for precise location or
+          for location in the background. Location is optional: you can say no, and you can revoke
+          it at any time in Android's or iOS's settings.
         </p>
         <p class="prose">
           If you allow it, the app reads your approximate location <strong>only while it is
@@ -79,9 +82,10 @@
         </p>
         <p class="prose">
           The app keeps the last cell on the phone and uses it to refresh the forecast in the
-          background, so alerts stay up to date while the app is closed. To do that it sends the
-          stored cell again: it does not read your location in the background. The stored cell
-          changes only when the app reads your location again, while it is open.
+          background, so alerts stay up to date while the app is closed (on iPhone, when iOS lets
+          the app refresh in the background). To do that it sends the stored cell again: it does
+          not read your location in the background. The stored cell changes only when the app reads
+          your location again, while it is open.
         </p>
       </div>
     </section>
@@ -129,12 +133,12 @@
           <li><strong>Pressure history</strong>: past air-pressure values for your area.</li>
           <li><strong>Last location cell</strong>: the rounded cell described above, which the app sends again to refresh the forecast in the background. Never your exact location.</li>
           <li><strong>Settings</strong>: the alert threshold, when alerts arrive, units and theme.</li>
-          <li><strong>Purchase status</strong>: whether you have the weekly subscription or the lifetime unlock, as Google Play confirmed it. No payment details.</li>
+          <li><strong>Purchase status</strong>: whether you have the weekly subscription or the lifetime unlock, as Google Play or the App Store confirmed it. No payment details.</li>
         </ul>
         <p class="prose">
-          All of it lives in the app's private storage. Apart from the location cell, the app
-          never sends any of it anywhere. Android's backup can include it, as described in
-          <a href="#backups">backups</a>.
+          All of it lives in the app's private storage (on iPhone, the app's own container). Apart
+          from the location cell, the app never sends any of it anywhere. Your phone's backup can
+          include it, as described in <a href="#backups">backups</a>.
         </p>
       </div>
     </section>
@@ -143,14 +147,20 @@
       <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat backups.txt</h2>
       <div class="block">
         <p class="prose">
-          If you have Android's backup turned on, Android may include Migraine Guard's data, such as
+          On Android, if you have backup turned on, Android may include Migraine Guard's data, such as
           your attack log, your settings and the last location cell, in the device backup it keeps
           in your own Google account. The backup is encrypted, and Android restores it when you set
           up a new phone, so you keep your attack log. Migraine Guard's developer never has access
           to it.
         </p>
         <p class="prose">
-          You can turn backup off at any time in Android's settings.
+          On iPhone, the same applies to iCloud Backup, or to a backup of the iPhone on your
+          computer: iOS may include Migraine Guard's data in it, keeps it under your Apple Account
+          or on your computer, and restores it to a new iPhone. Migraine Guard's developer never
+          has access to it either.
+        </p>
+        <p class="prose">
+          You can turn backup off at any time in Android's or iOS's settings.
         </p>
       </div>
     </section>
@@ -160,8 +170,9 @@
       <div class="block">
         <p class="prose">
           Alerts are scheduled and shown by the app on your phone. There is no push server: no
-          notification goes through Migraine Guard's server or any other service. You can turn
-          notifications off at any time in Android's settings.
+          notification goes through Migraine Guard's server, Apple's or Google's push services, or
+          any other service. You can turn notifications off at any time in Android's or iOS's
+          settings.
         </p>
       </div>
     </section>
@@ -170,12 +181,18 @@
       <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat permissions.txt</h2>
       <div class="block">
         <p class="prose">
-          Besides approximate location (<code>ACCESS_COARSE_LOCATION</code>, see above), Migraine
-          Guard asks for <code>POST_NOTIFICATIONS</code>, to show alerts, and holds
+          On Android, besides approximate location (<code>ACCESS_COARSE_LOCATION</code>, see
+          above), Migraine Guard asks for <code>POST_NOTIFICATIONS</code>, to show alerts, and holds
           <code>INTERNET</code>, to reach its forecast server. Google Play Billing and Android's
           background-work library add the system permissions they need, such as
           <code>BILLING</code> and <code>ACCESS_NETWORK_STATE</code>. The app has no access to your
           precise location, contacts, files, photos, camera or microphone.
+        </p>
+        <p class="prose">
+          On iPhone, Migraine Guard asks for approximate location while you use the app (see above)
+          and for permission to send notifications, for alerts. Reading the barometer goes through
+          iOS's Core Motion, which may ask for Motion &amp; Fitness access. The app has no access to
+          your precise location, contacts, files, photos, camera or microphone.
         </p>
       </div>
     </section>
@@ -184,10 +201,12 @@
       <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat purchases.txt</h2>
       <div class="block">
         <p class="prose">
-          Migraine Guard offers a weekly subscription and a one-time lifetime unlock, both sold
-          through Google Play. Purchases are handled by Google Play: Migraine Guard never sees your
-          payment details, which Google processes under its own
-          <a href="https://policies.google.com/privacy">privacy policy</a>.
+          Migraine Guard offers a weekly subscription and a one-time lifetime unlock, sold through
+          Google Play on Android and the App Store on iPhone. Purchases are handled by Google Play
+          or by Apple: Migraine Guard never sees your payment details, which Google and Apple
+          process under their own privacy policies
+          (<a href="https://policies.google.com/privacy">Google</a>,
+          <a href="https://www.apple.com/legal/privacy/">Apple</a>).
         </p>
       </div>
     </section>
@@ -197,8 +216,9 @@
       <div class="block">
         <p class="prose">
           Uninstalling Migraine Guard, or clearing its data in Android's settings, deletes
-          everything the app keeps on your phone. If Android's backup is on, the copy in your device
-          backup is kept by Android in your Google account, where you can delete it. The forecast
+          everything the app keeps on your phone; on iPhone, deleting the app does the same. If
+          your phone's backup is on, the copy in it is kept by Android in your Google account, or
+          by iOS in your iCloud Backup or computer backup, where you can delete it. The forecast
           server stores nothing about you, so there is nothing to delete there.
         </p>
       </div>
@@ -209,7 +229,7 @@
       <div class="block">
         <ul class="list prose">
           <li>No accounts, no sign-up, no login.</li>
-          <li>No analytics, crash reporting, advertising or tracking SDKs. The only third-party SDK is Google Play Billing.</li>
+          <li>No analytics, crash reporting, advertising or tracking SDKs. The only third-party SDK is Google Play Billing on Android; on iPhone, purchases use Apple's own StoreKit.</li>
           <li>No ads and no advertising identifier.</li>
           <li>No precise location, and no location read in the background.</li>
           <li>No data sold to anyone.</li>
