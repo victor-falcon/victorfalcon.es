@@ -13,7 +13,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://victorfalcon.es/migraine-guard/privacy/">
   <meta property="og:title" content="Privacy Policy — Migraine Guard">
-  <meta property="og:description" content="No accounts, no analytics, no ads: your attack log stays on your phone, and the app sends only an approximate area of about 10 km, to get the pressure forecast.">
+  <meta property="og:description" content="No accounts, no analytics, no ads: the app sends only an approximate area of about 10 km, to get the pressure forecast, and the developer never sees your attack log.">
 
   <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
@@ -50,7 +50,9 @@
       <div class="block">
         <p class="prose">
           Migraine Guard has no accounts, no analytics and no ads. Your attack log, your pressure
-          readings and your settings stay on your phone and are never sent anywhere.
+          readings and your settings are kept on your phone, and the app never sends them to its
+          server or to anyone else. If you use Android's backup, Android can keep an encrypted copy
+          in your own Google account (see <a href="#backups">backups</a>).
         </p>
         <p class="prose">
           The only thing Migraine Guard sends from your phone is your approximate area. If you
@@ -120,7 +122,7 @@
     <section>
       <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat stored-data.txt</h2>
       <div class="block">
-        <p class="prose">What Migraine Guard stores, <strong>on your device only</strong>:</p>
+        <p class="prose">What Migraine Guard stores, <strong>on your device</strong>:</p>
         <ul class="list loose prose">
           <li><strong>Attack log</strong>: the start time and intensity of each attack you log, and the medication and notes you choose to add.</li>
           <li><strong>Barometer readings</strong>: the air pressure measured by your phone's own barometer, on phones that have one.</li>
@@ -130,8 +132,25 @@
           <li><strong>Purchase status</strong>: whether you have the weekly subscription or the lifetime unlock, as Google Play confirmed it. No payment details.</li>
         </ul>
         <p class="prose">
-          All of it lives in the app's private storage. Apart from the location cell, none of it is
-          ever sent anywhere.
+          All of it lives in the app's private storage. Apart from the location cell, the app
+          never sends any of it anywhere. Android's backup can include it, as described in
+          <a href="#backups">backups</a>.
+        </p>
+      </div>
+    </section>
+
+    <section id="backups">
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat backups.txt</h2>
+      <div class="block">
+        <p class="prose">
+          If you have Android's backup turned on, Android may include Migraine Guard's data, such as
+          your attack log, your settings and the last location cell, in the device backup it keeps
+          in your own Google account. The backup is encrypted, and Android restores it when you set
+          up a new phone, so you keep your attack log. Migraine Guard's developer never has access
+          to it.
+        </p>
+        <p class="prose">
+          You can turn backup off at any time in Android's settings.
         </p>
       </div>
     </section>
@@ -178,8 +197,9 @@
       <div class="block">
         <p class="prose">
           Uninstalling Migraine Guard, or clearing its data in Android's settings, deletes
-          everything the app keeps. The forecast server stores nothing about you, so there is
-          nothing to delete there.
+          everything the app keeps on your phone. If Android's backup is on, the copy in your device
+          backup is kept by Android in your Google account, where you can delete it. The forecast
+          server stores nothing about you, so there is nothing to delete there.
         </p>
       </div>
     </section>
