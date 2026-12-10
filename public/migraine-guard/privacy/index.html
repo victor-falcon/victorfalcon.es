@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Privacy Policy — Migraine Guard</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Víctor Falcón Ruíz">
+  <meta name="description" content="Privacy policy for Migraine Guard, the Android app with barometric pressure alerts for migraine: no accounts, no analytics, no ads. Only an approximate area of about 10 km leaves your phone, to get the pressure forecast.">
+  <meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e0f11" media="(prefers-color-scheme: dark)">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://victorfalcon.es/migraine-guard/privacy/">
+  <meta property="og:title" content="Privacy Policy — Migraine Guard">
+  <meta property="og:description" content="No accounts, no analytics, no ads: your attack log stays on your phone, and only an approximate area of about 10 km is sent, to get the pressure forecast.">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+  <link rel="manifest" href="/favicon/site.webmanifest">
+
+  <script src="/theme.js"></script>
+  <link rel="stylesheet" href="/terminal.css">
+</head>
+<body>
+  <div class="session">
+
+    <p class="prompt">
+      <span class="sigil" aria-hidden="true">$</span>
+      <a href="/">cd ..</a>
+      <span class="comment">&#35; back to victorfalcon.es</span>
+    </p>
+
+    <section>
+      <p class="prompt"><span class="sigil" aria-hidden="true">$</span> cat migraine-guard/PRIVACY</p>
+      <div class="block">
+        <h1 class="name">privacy policy</h1>
+        <p class="role">Last updated: 10 December 2026</p>
+        <p class="prose">
+          Migraine Guard is an Android app for people with migraine. It shows the air-pressure
+          forecast for your area, alerts you when the pressure is about to change and lets you log
+          an attack in one tap. This policy explains what it does with your information.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat short-version.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Migraine Guard has no accounts, no analytics and no ads. Your attack log, your pressure
+          readings and your settings stay on your phone and are never sent anywhere.
+        </p>
+        <p class="prose">
+          The only thing that leaves your phone is your approximate area. If you allow location,
+          the app rounds it on the phone to a cell about 10 km across and sends only that cell to
+          Migraine Guard's forecast server, to get the air-pressure forecast for it. The server
+          keeps nothing about you.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat location.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Migraine Guard asks for approximate location only (<code>ACCESS_COARSE_LOCATION</code>).
+          It does not ask for precise location or for location in the background. Location is
+          optional: you can say no, and you can revoke it at any time in Android's settings.
+        </p>
+        <p class="prose">
+          If you allow it, the app reads your approximate location <strong>only while it is
+          open</strong>, never in the background. On the phone, it rounds the location to a 0.1°
+          grid cell (about 10 km across) and sends only that cell, over HTTPS, to Migraine Guard's
+          forecast server. Your exact location never leaves the phone.
+        </p>
+        <p class="prose">
+          The app keeps the last cell on the phone and uses it to refresh the forecast in the
+          background, so alerts stay up to date while the app is closed. To do that it sends the
+          stored cell again: it does not read your location in the background. The stored cell
+          changes only when the app reads your location again, while it is open.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat forecast-server.txt</h2>
+      <div class="block">
+        <p class="prose">
+          The forecast server, <code>migraine-guard-forecast.147.93.126.54.sslip.io</code>, is run by
+          Migraine Guard's developer. It gets the air-pressure forecast for a cell from MET Norway and
+          passes it on to the app, so phones in the same cell share one forecast. It stores nothing
+          about you:
+        </p>
+        <ul class="list loose prose">
+          <li><strong>No database</strong>, and no logs of requests, coordinates or IP addresses.</li>
+          <li><strong>Forecasts only</strong>: it keeps the forecast for each cell in memory until it expires, a few hours at most. A forecast holds times and air pressures, nothing about who asked for it.</li>
+          <li><strong>Your IP address</strong>, which every internet connection carries, is held in memory only, for 10 minutes, to limit how many requests one address can make. It is never written down.</li>
+          <li><strong>In transit</strong>: the connection from your phone to the server, and from the server to MET Norway, uses HTTPS (TLS), so the data is encrypted.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat weather-data.txt</h2>
+      <div class="block">
+        <p class="prose">
+          The forecast server passes only the cell to MET Norway, the Norwegian Meteorological
+          Institute (<a href="https://api.met.no">api.met.no</a>), to get its air-pressure forecast.
+          The request comes from the server, not from your phone, so MET Norway never sees your IP
+          address or anything else about you.
+        </p>
+        <p class="prose">
+          Weather data from <a href="https://api.met.no">MET Norway</a>, licensed under
+          <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat stored-data.txt</h2>
+      <div class="block">
+        <p class="prose">What Migraine Guard stores, <strong>on your device only</strong>, never sent anywhere:</p>
+        <ul class="list loose prose">
+          <li><strong>Attack log</strong>: the start time and intensity of each attack you log, and the medication and notes you choose to add.</li>
+          <li><strong>Barometer readings</strong>: the air pressure measured by your phone's own barometer, on phones that have one.</li>
+          <li><strong>Pressure history</strong>: the past air-pressure values the app has kept.</li>
+          <li><strong>Last location cell</strong>: the rounded cell described above, used to refresh the forecast in the background. Never your exact location.</li>
+          <li><strong>Settings</strong>: the alert threshold, when alerts arrive, units and theme.</li>
+          <li><strong>Purchase status</strong>: whether you have the weekly subscription or the lifetime unlock, as Google Play confirmed it. No payment details.</li>
+        </ul>
+        <p class="prose">
+          All of it lives in the app's private storage.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat notifications.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Alerts are scheduled and shown by the app on your phone. There is no push server: no
+          notification goes through Migraine Guard's server or any other service. You can turn
+          notifications off at any time in Android's settings.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat purchases.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Migraine Guard offers a weekly subscription and a one-time lifetime unlock, both sold
+          through Google Play. Purchases are handled by Google Play: Migraine Guard never sees your
+          payment details, which Google processes under its own
+          <a href="https://policies.google.com/privacy">privacy policy</a>.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat deleting-data.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Uninstalling Migraine Guard, or clearing its data in Android's settings, deletes
+          everything the app keeps. The forecast server keeps nothing about you, so there is
+          nothing to delete there.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat not-doing.txt</h2>
+      <div class="block">
+        <ul class="list prose">
+          <li>No accounts, no sign-up, no login.</li>
+          <li>No analytics, crash reporting, advertising or tracking SDKs. The only third-party SDK is Google Play Billing.</li>
+          <li>No ads and no advertising identifier.</li>
+          <li>No precise location, and no location read in the background.</li>
+          <li>No data sold to anyone, and none shared with any third party apart from the location cell passed to MET Norway for the forecast.</li>
+          <li>No health data used for advertising or credit decisions.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat not-medical-advice.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Migraine Guard is not a medical device and does not give medical advice. It shows weather
+          information and your own log. It does not predict, prevent, diagnose or treat migraines.
+          If you have concerns about your health, talk to a doctor.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat children.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Migraine Guard is intended for adults (18+) and is not directed at children.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat changes.txt</h2>
+      <div class="block">
+        <p class="prose">
+          If this policy changes, the updated version will be published at this same address with a
+          new date.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat contact.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Questions about privacy: <a href="mailto:hi@victorfalcon.es">hi@victorfalcon.es</a>
+        </p>
+        <p class="prose">
+          Migraine Guard is made by one developer, Víctor Falcón.
+        </p>
+      </div>
+    </section>
+
+    <p class="prompt"><span class="sigil" aria-hidden="true">$</span> <span class="caret" aria-hidden="true"></span></p>
+
+  </div>
+</body>
+</html>
