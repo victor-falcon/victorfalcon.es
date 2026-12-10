@@ -6,14 +6,14 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="author" content="Víctor Falcón Ruíz">
-  <meta name="description" content="Privacy policy for Migraine Guard, the Android app with barometric pressure alerts for migraine: no accounts, no analytics, no ads. Only an approximate area of about 10 km leaves your phone, to get the pressure forecast.">
+  <meta name="description" content="Privacy policy for Migraine Guard, the Android pressure-alert app for migraine: no accounts, no analytics, no ads. The app sends only an approximate 10 km area, for the forecast.">
   <meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0e0f11" media="(prefers-color-scheme: dark)">
 
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://victorfalcon.es/migraine-guard/privacy/">
   <meta property="og:title" content="Privacy Policy — Migraine Guard">
-  <meta property="og:description" content="No accounts, no analytics, no ads: your attack log stays on your phone, and only an approximate area of about 10 km is sent, to get the pressure forecast.">
+  <meta property="og:description" content="No accounts, no analytics, no ads: your attack log stays on your phone, and the app sends only an approximate area of about 10 km, to get the pressure forecast.">
 
   <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
@@ -53,10 +53,10 @@
           readings and your settings stay on your phone and are never sent anywhere.
         </p>
         <p class="prose">
-          The only thing that leaves your phone is your approximate area. If you allow location,
-          the app rounds it on the phone to a cell about 10 km across and sends only that cell to
-          Migraine Guard's forecast server, to get the air-pressure forecast for it. The server
-          keeps nothing about you.
+          The only thing Migraine Guard sends from your phone is your approximate area. If you
+          allow location, the app rounds it on the phone to a cell about 10 km across and sends
+          only that cell to Migraine Guard's forecast server, to get the air-pressure forecast for
+          it. The server stores nothing about you.
         </p>
       </div>
     </section>
@@ -95,7 +95,7 @@
         </p>
         <ul class="list loose prose">
           <li><strong>No database</strong>, and no logs of requests, coordinates or IP addresses.</li>
-          <li><strong>Forecasts only</strong>: it keeps the forecast for each cell in memory until it expires, a few hours at most. A forecast holds times and air pressures, nothing about who asked for it.</li>
+          <li><strong>Forecasts only</strong>: it keeps the forecast for each cell in memory until it expires, a few hours later. A forecast holds times and air pressures, nothing about who asked for it.</li>
           <li><strong>Your IP address</strong>, which every internet connection carries, is held in memory only, for 10 minutes, to limit how many requests one address can make. It is never written down.</li>
           <li><strong>In transit</strong>: the connection from your phone to the server, and from the server to MET Norway, uses HTTPS (TLS), so the data is encrypted.</li>
         </ul>
@@ -107,9 +107,8 @@
       <div class="block">
         <p class="prose">
           The forecast server passes only the cell to MET Norway, the Norwegian Meteorological
-          Institute (<a href="https://api.met.no">api.met.no</a>), to get its air-pressure forecast.
-          The request comes from the server, not from your phone, so MET Norway never sees your IP
-          address or anything else about you.
+          Institute, to get its air-pressure forecast. The request comes from the server, not from
+          your phone, so MET Norway does not receive your phone's IP address.
         </p>
         <p class="prose">
           Weather data from <a href="https://api.met.no">MET Norway</a>, licensed under
@@ -121,17 +120,18 @@
     <section>
       <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat stored-data.txt</h2>
       <div class="block">
-        <p class="prose">What Migraine Guard stores, <strong>on your device only</strong>, never sent anywhere:</p>
+        <p class="prose">What Migraine Guard stores, <strong>on your device only</strong>:</p>
         <ul class="list loose prose">
           <li><strong>Attack log</strong>: the start time and intensity of each attack you log, and the medication and notes you choose to add.</li>
           <li><strong>Barometer readings</strong>: the air pressure measured by your phone's own barometer, on phones that have one.</li>
-          <li><strong>Pressure history</strong>: the past air-pressure values the app has kept.</li>
-          <li><strong>Last location cell</strong>: the rounded cell described above, used to refresh the forecast in the background. Never your exact location.</li>
+          <li><strong>Pressure history</strong>: past air-pressure values for your area.</li>
+          <li><strong>Last location cell</strong>: the rounded cell described above, which the app sends again to refresh the forecast in the background. Never your exact location.</li>
           <li><strong>Settings</strong>: the alert threshold, when alerts arrive, units and theme.</li>
           <li><strong>Purchase status</strong>: whether you have the weekly subscription or the lifetime unlock, as Google Play confirmed it. No payment details.</li>
         </ul>
         <p class="prose">
-          All of it lives in the app's private storage.
+          All of it lives in the app's private storage. Apart from the location cell, none of it is
+          ever sent anywhere.
         </p>
       </div>
     </section>
@@ -143,6 +143,20 @@
           Alerts are scheduled and shown by the app on your phone. There is no push server: no
           notification goes through Migraine Guard's server or any other service. You can turn
           notifications off at any time in Android's settings.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat permissions.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Besides approximate location (<code>ACCESS_COARSE_LOCATION</code>, see above), Migraine
+          Guard asks for <code>POST_NOTIFICATIONS</code>, to show alerts, and holds
+          <code>INTERNET</code>, to reach its forecast server. Google Play Billing and Android's
+          background-work library add the system permissions they need, such as
+          <code>BILLING</code> and <code>ACCESS_NETWORK_STATE</code>. The app has no access to your
+          precise location, contacts, files, photos, camera or microphone.
         </p>
       </div>
     </section>
@@ -164,7 +178,7 @@
       <div class="block">
         <p class="prose">
           Uninstalling Migraine Guard, or clearing its data in Android's settings, deletes
-          everything the app keeps. The forecast server keeps nothing about you, so there is
+          everything the app keeps. The forecast server stores nothing about you, so there is
           nothing to delete there.
         </p>
       </div>
@@ -178,8 +192,8 @@
           <li>No analytics, crash reporting, advertising or tracking SDKs. The only third-party SDK is Google Play Billing.</li>
           <li>No ads and no advertising identifier.</li>
           <li>No precise location, and no location read in the background.</li>
-          <li>No data sold to anyone, and none shared with any third party apart from the location cell passed to MET Norway for the forecast.</li>
-          <li>No health data used for advertising or credit decisions.</li>
+          <li>No data sold to anyone.</li>
+          <li>Nothing passed on to others, apart from the location cell, which the forecast server sends to MET Norway only to get the forecast.</li>
         </ul>
       </div>
     </section>
