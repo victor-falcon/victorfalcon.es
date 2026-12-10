@@ -81,10 +81,9 @@
           The data is used for one purpose only: calculating and showing your recovery score and
           the factors behind it, on your device. Heart rate variability, resting heart rate and
           sleep are compared with your own baseline; heart rate, exercise sessions, steps and active
-          calories measure how hard you have trained. The data is read from Health Connect each
-          time it is needed, and no readings are copied into Heartwood's own storage: only the
-          daily heart rate zone totals described below are kept. Heartwood never writes to Health
-          Connect.
+          calories measure how hard you have trained. Health Connect is read again each time the
+          app opens. Heart rate samples are never copied into Heartwood's own storage: only the
+          daily summaries described below are kept. Heartwood never writes to Health Connect.
         </p>
         <p class="prose">
           You can review or revoke Heartwood's access from Health Connect's own settings at any
@@ -109,6 +108,7 @@
           <li><strong>Purchase status</strong>: whether you have the weekly plan or the one-time purchase, as Google Play confirmed it, kept so the premium features work offline. No payment details.</li>
           <li><strong>Last score</strong>: the latest recovery score and its verdict, shown by the home screen widget and the morning notification.</li>
           <li><strong>Daily heart rate zone totals</strong>: for each day of the last four months, the minutes your heart rate spent in each of the five heart rate zones (five numbers a day, no individual readings), so opening the app doesn't read months of heart rate again. Kept out of device backups, and deleted the next time Heartwood runs after you revoke its access, stop sharing heart rate or remove your year of birth.</li>
+          <li><strong>Copy of the last read</strong>: the daily summaries of the last read, for about four months (one heart rate variability and one resting heart rate value per night, sleep sessions with their stages, workouts with their titles, daily steps, active calories and heart rate zone minutes; no heart rate samples), so the app shows your score as soon as it opens, without waiting to read Health Connect again. Every read replaces it. Kept out of device backups, and deleted the next time Heartwood runs after you revoke its access, or when your permissions or year of birth change.</li>
         </ul>
         <p class="prose">
           All of it lives in the app's private storage. Uninstalling Heartwood deletes it.
