@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Privacy Policy — Next Shot</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Víctor Falcón Ruíz">
+  <meta name="description" content="Privacy policy for Next Shot, the espresso and pour-over coach: no accounts, no analytics, no ads. Your shots stay on your phone, and Bluetooth is used only to talk to your scale.">
+  <meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e0f11" media="(prefers-color-scheme: dark)">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://victorfalcon.es/next-shot/privacy/">
+  <meta property="og:title" content="Privacy Policy — Next Shot">
+  <meta property="og:description" content="No accounts, no analytics, no ads: your shots, bags and curves stay on your phone, and the app sends nothing anywhere itself.">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+  <link rel="manifest" href="/favicon/site.webmanifest">
+
+  <script src="/theme.js"></script>
+  <link rel="stylesheet" href="/terminal.css">
+</head>
+<body>
+  <div class="session">
+
+    <p class="prompt">
+      <span class="sigil" aria-hidden="true">$</span>
+      <a href="/">cd ..</a>
+      <span class="comment">&#35; back to victorfalcon.es</span>
+    </p>
+
+    <section>
+      <p class="prompt"><span class="sigil" aria-hidden="true">$</span> cat next-shot/PRIVACY</p>
+      <div class="block">
+        <h1 class="name">privacy policy</h1>
+        <p class="role">Last updated: 12 December 2026</p>
+        <p class="prose">
+          Next Shot is an espresso and pour-over coach. It reads your shot from a Bluetooth coffee
+          scale, or from the dose, yield and time you type in, asks how it tasted and tells you the
+          one change to make for the next shot. This policy explains what it does with your
+          information.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat short-version.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Next Shot has no accounts, no analytics and no ads. Your shots, their curves, your bags
+          and your settings are kept on your phone, and the app never sends them to a server or to
+          anyone else: there is no Next Shot server. Bluetooth is used only to talk to your scale.
+          Purchases are handled by Google Play. If you use your phone's backup, Android can keep an
+          encrypted copy of the app's data in your own Google account (see
+          <a href="#backups">backups</a>).
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat platforms.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Next Shot is available for Android. An iPhone version is in development. It will follow
+          the same rules (no accounts, no analytics, no ads, your shots kept on your phone), and
+          this policy will be updated with what is specific to the iPhone, such as its backups and
+          the App Store, before it is released.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat stored-data.txt</h2>
+      <div class="block">
+        <p class="prose">What Next Shot stores, <strong>on your device</strong>:</p>
+        <ul class="list loose prose">
+          <li><strong>Shots</strong>: when each shot was pulled, the method, dose, yield, time and target ratio, the grind setting, and how it tasted and felt, if you said.</li>
+          <li><strong>Curves</strong>: the weight and flow the scale reported throughout a shot. Shots typed in by hand have no curve.</li>
+          <li><strong>Suggestions</strong>: the change the app suggested for each shot, and which shots used one of the free diagnoses. That record stays even if you delete the shot, so a free diagnosis is not given back.</li>
+          <li><strong>Bags</strong>: the roaster, the coffee and the roast date you entered for each bag.</li>
+          <li><strong>Methods</strong>: the brewing methods and targets you set or added.</li>
+          <li><strong>Your scale</strong>: the Bluetooth address, name and model of the scale you paired, so the app can find it again. You can forget it in the app.</li>
+          <li><strong>Settings</strong>: your grinder's name and step, units, theme and the other options in Settings.</li>
+          <li><strong>Purchase status</strong>: which plan you have, if any, as Google Play last confirmed it, so the app works offline. No payment details.</li>
+        </ul>
+        <p class="prose">
+          All of it lives in the app's private storage on your phone. The app never sends any of
+          it anywhere. Your phone's backup can include it, as described in
+          <a href="#backups">backups</a>.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat bluetooth.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Next Shot uses Bluetooth Low Energy only to find your coffee scale and read it while you
+          brew: weight, flow, timer and battery. It asks for Android's
+          <code>BLUETOOTH_SCAN</code> and <code>BLUETOOTH_CONNECT</code> permissions for that.
+          The scan permission is declared so that it is never used to work out where you are, and
+          the app does not ask for location at all.
+        </p>
+        <p class="prose">
+          While a shot is recording, the app keeps the scale connected with a foreground service,
+          so the shot is not lost if the screen turns off. That is why it asks for
+          <code>POST_NOTIFICATIONS</code>: the notification that shows while a shot is running.
+        </p>
+        <p class="prose">
+          Bluetooth is optional. Everything works with the dose, yield and time typed in, minus the
+          curve, and you can revoke the permissions at any time in Android's settings.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat permissions.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Besides the Bluetooth and notification permissions above, Next Shot holds
+          <code>FOREGROUND_SERVICE</code> and <code>FOREGROUND_SERVICE_CONNECTED_DEVICE</code>, for
+          the recording service. Google Play Billing adds the permissions it needs to reach Google
+          Play: <code>BILLING</code>, <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code>.
+          Only Google Play's own library uses them; the app itself sends nothing over the internet.
+          Next Shot has no access to your location, contacts, photos, camera or microphone, or to
+          any of your files other than the one you choose for an export.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat export-and-sharing.txt</h2>
+      <div class="block">
+        <p class="prose">
+          You can export your history, or one bag's, as a CSV or JSON file whenever you like. The
+          export happens only when you ask for it: Android asks you where to save the file, and the
+          app writes only to that file. It needs no storage permission.
+        </p>
+        <p class="prose">
+          You can also share a picture of a shot. The app draws it on your phone and hands it to
+          Android's share sheet, and you choose the app it goes to. What happens to an exported
+          file or a shared picture after that is up to you and the app you send it to.
+        </p>
+      </div>
+    </section>
+
+    <section id="backups">
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat backups.txt</h2>
+      <div class="block">
+        <p class="prose">
+          If you have backup turned on, Android may include Next Shot's data, such as your shots,
+          bags, settings and purchase status, in the device backup it keeps in your own Google
+          account, or copy it when you move to a new phone. Android encrypts the backup, and it
+          restores it when you set up a new phone, so you keep your history. Next Shot's developer
+          never has access to it.
+        </p>
+        <p class="prose">
+          You can turn backup off at any time in Android's settings.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat purchases.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Logging, curves, manual entry, history and export are free. The suggestions need a plan
+          after the first free ones: a weekly or monthly subscription, or a one-time lifetime
+          purchase, sold through Google Play. Purchases are handled by Google: Next Shot never sees
+          your payment details, which Google processes under its own
+          <a href="https://policies.google.com/privacy">privacy policy</a>. The app keeps only
+          which plan you have, on your phone, as described above.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat deleting-data.txt</h2>
+      <div class="block">
+        <p class="prose">
+          You can delete a shot, a bag or a method you added from inside the app, and forget your
+          scale. Uninstalling Next Shot, or clearing its data in Android's settings,
+          deletes everything the app keeps on your phone. If your phone's backup is on, the copy
+          in it is kept by Android in your Google account, where you can delete it. There is no
+          Next Shot server, so there is nothing to delete anywhere else.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat not-doing.txt</h2>
+      <div class="block">
+        <ul class="list prose">
+          <li>No accounts, no sign-up, no login.</li>
+          <li>No analytics, crash reporting, advertising or tracking SDKs. The only third-party SDK is Google Play Billing.</li>
+          <li>No ads and no advertising identifier.</li>
+          <li>No location, precise or approximate.</li>
+          <li>No server: the app sends nothing anywhere itself.</li>
+          <li>No data sold to anyone, and nothing passed on to others.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat children.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Next Shot is intended for adults (18+) and is not directed at children.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat changes.txt</h2>
+      <div class="block">
+        <p class="prose">
+          If this policy changes, the updated version will be published at this same address with a
+          new date.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat contact.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Questions about privacy: <a href="mailto:hi@victorfalcon.es">hi@victorfalcon.es</a>
+        </p>
+        <p class="prose">
+          Next Shot is made by one developer, Víctor Falcón.
+        </p>
+      </div>
+    </section>
+
+    <p class="prompt"><span class="sigil" aria-hidden="true">$</span> <span class="caret" aria-hidden="true"></span></p>
+
+  </div>
+</body>
+</html>
