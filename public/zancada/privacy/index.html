@@ -36,7 +36,7 @@
       <p class="prompt"><span class="sigil" aria-hidden="true">$</span> cat zancada/PRIVACY</p>
       <div class="block">
         <h1 class="name">privacy policy</h1>
-        <p class="role">Last updated: 3 December 2026</p>
+        <p class="role">Last updated: 14 December 2026</p>
         <p class="prose">
           Zancada is an app for Android and iPhone that connects to a walking pad over Bluetooth and records your walks. This policy explains what it does with your information.
         </p>
@@ -173,9 +173,9 @@
           <li>The day it happened (the UTC date, no time of day).</li>
           <li>Which of Zancada's Bluetooth protocols it used for the treadmill.</li>
           <li>The treadmill's advertised name, and the manufacturer and model it reports over Bluetooth (and, as below, its firmware and hardware versions), each with anything that looks like a serial number or an address stripped out, and with words such as "Ana's" or an email address dropped, in case someone renamed the treadmill after themselves. This is done by rule, so it cannot catch every name someone could type into a treadmill.</li>
-          <li>If Zancada could not drive the treadmill (it did not recognise it, or did not understand what it said), what we need to add support for it without asking you for anything:
+          <li>The list of Bluetooth services the treadmill offers, and the list of its Bluetooth characteristics (the channels inside each service) with what each one allows (read, write, notify…), never what is in them. Sent on every connection, so a treadmill that works today keeps working as the app changes.</li>
+          <li>If Zancada could not drive the treadmill (it did not recognise it, or did not understand what it said), what else we need to add support for it without asking you for anything:
             <ul class="list loose prose" style="margin-top: 0.9rem">
-              <li>the list of Bluetooth services it offers, and the list of its Bluetooth characteristics (the channels inside each service) with what each one allows (read, write, notify…), never what is in them;</li>
               <li>what the treadmill publishes about itself over Bluetooth (its "Device Information"): manufacturer, model, firmware version and hardware version, cleaned up as the name is. Never its serial number or its system ID: Zancada does not read them. These are read only while "Share anonymous treadmill data" is on, without pairing with the treadmill, and take at most two seconds, during which the app is still connecting, before it tells you it cannot drive the treadmill;</li>
               <li>the manufacturer IDs in the treadmill's Bluetooth advertisement: the first two bytes of each block of manufacturer data, which the Bluetooth standard reserves for a number from its public list of companies (the maker of the Bluetooth chip or firmware), though a cheap treadmill can put another value there. Never the rest of that data, which can hold the treadmill's address or serial number.</li>
             </ul>
