@@ -6,14 +6,14 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="author" content="Víctor Falcón Ruíz">
-  <meta name="description" content="Privacy policy for Zancada, the walking pad app for Android and iPhone: no accounts, no ads, no tracking. Your walks stay on your phone; only anonymous treadmill data, which you can turn off, reaches a server of ours.">
+  <meta name="description" content="Privacy policy for Zancada, the walking pad app for Android and iPhone: no accounts, no ads, no tracking. Your walks stay on your phone; what reaches a server of ours is anonymous treadmill data and, on iPhone, purchase attribution, which hold nothing that says who you are.">
   <meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0e0f11" media="(prefers-color-scheme: dark)">
 
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://victorfalcon.es/zancada/privacy/">
   <meta property="og:title" content="Privacy Policy — Zancada">
-  <meta property="og:description" content="No accounts, no ads, no tracking: your walks stay on your device unless you send them to Google Health. The only thing sent to a server of ours is anonymous treadmill data, and you can turn it off.">
+  <meta property="og:description" content="No accounts, no ads, no tracking: your walks stay on your device unless you send them to Google Health. What reaches a server of ours is anonymous treadmill data and, on iPhone, purchase attribution: nothing that says who you are.">
 
   <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
@@ -47,10 +47,13 @@
       <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat short-version.txt</h2>
       <div class="block">
         <p class="prose">
-          Zancada does not collect, transmit or sell any personal data. Your walks stay on your device unless you choose to send them to Google Health, which the app then does directly, and a purchase is handled by Google Play or the App Store.
+          Zancada does not collect anything that says who you are, and sells nothing. Your walks stay on your device unless you choose to send them to Google Health, which the app then does directly, and a purchase is handled by Google Play or the App Store.
         </p>
         <p class="prose">
           The one thing Zancada sends to a server of its own is anonymous data about your treadmill: which model you connect and whether the app works well with it, never who you are or anything about your walks. It is on by default, and you can turn it off in Settings ("Share anonymous treadmill data"). See <a href="#anonymous-treadmill-data">Anonymous treadmill data</a>.
+        </p>
+        <p class="prose">
+          On iPhone, Apple tells our server about each purchase made in the app (which product, at what price), never who made it. While that same setting is on, the app also tells our server whether an Apple Ads campaign led to the install, and puts a random install number on its purchases, so the two can be matched. Nothing in it says who you are. See <a href="#purchase-attribution-iphone">Purchase attribution (iPhone)</a>.
         </p>
       </div>
     </section>
@@ -64,6 +67,7 @@
           <li><strong>Your treadmill's Bluetooth address</strong> (on iPhone, the identifier iOS gives it) — so the app can reconnect to the same pad.</li>
           <li><strong>App preferences</strong> — such as whether dynamic colour is enabled.</li>
           <li><strong>Whether you have paid</strong> — a copy of what Google Play or the App Store reports, so the app still opens without a connection.</li>
+          <li><strong>On iPhone, a random install number</strong> — only while "Share anonymous treadmill data" is on. See <a href="#purchase-attribution-iphone">Purchase attribution (iPhone)</a>.</li>
         </ul>
         <p class="prose">
           All of it lives in the app's private storage. Uninstalling Zancada deletes it.
@@ -132,10 +136,10 @@
           Your walks and your health data are sensitive, so Zancada protects them wherever they are:
         </p>
         <ul class="list loose prose">
-          <li><strong>No copy on our side.</strong> Zancada has no accounts, and your walks, your health data and your Google sign-in never reach us, so nobody at Zancada can see them. The only thing that reaches a server of ours is the anonymous treadmill data above, which holds none of them.</li>
+          <li><strong>No copy on our side.</strong> Zancada has no accounts, and your walks, your health data and your Google sign-in never reach us, so nobody at Zancada can see them. What reaches a server of ours is the anonymous treadmill data and, on iPhone, the purchase attribution below, which hold none of them.</li>
           <li><strong>On your device.</strong> Your walk history and settings live in the app's private storage, which no other app can open, and which iOS and Android encrypt on the device.</li>
           <li><strong>Your Google sign-in.</strong> You sign in on Google's own page, so Zancada never sees your Google password. The sign-in uses OAuth with PKCE, and the tokens it returns are stored in the iOS keychain, encrypted by the system, readable only by Zancada, on that device only: they are never synced to iCloud or included in backups to another device. Signing out in Settings deletes them and asks Google to revoke them; if you are offline, that request can't reach Google, so remove Zancada at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
-          <li><strong>In transit.</strong> Every internet connection Zancada makes, to Google for signing in and for sending a walk, and to our server for the anonymous treadmill data, uses HTTPS (TLS), with no exceptions.</li>
+          <li><strong>In transit.</strong> Every internet connection Zancada makes, to Google for signing in and for sending a walk, to Apple for the install's ad attribution, and to our server for the anonymous treadmill data and that attribution, uses HTTPS (TLS), with no exceptions.</li>
           <li><strong>Only what is needed.</strong> Zancada asks Google only for permission to add activity and fitness data, plus your email address, so it cannot read your Google Health data, and it sends nothing but the walk itself. Its own logs, which stay on your device, never contain your tokens.</li>
         </ul>
       </div>
@@ -151,7 +155,7 @@
           Zancada only asks Google Play whether you have an active purchase, to unlock the app. It never sees your payment details and does not send your purchase anywhere. The app holds the <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> permissions because the Google Play Billing Library requires them; the only other use of the network on Android is the anonymous treadmill data, if you leave it on.
         </p>
         <p class="prose">
-          On iPhone, the same purchases are sold by Apple through the App Store, under Apple's terms and privacy policy. Zancada asks the App Store whether you have an active purchase, and never sees your payment details.
+          On iPhone, the same purchases are sold by Apple through the App Store, under Apple's terms and privacy policy. Zancada asks the App Store whether you have an active purchase, and never sees your payment details. Apple also tells our server about each purchase made in the app, and about its renewals, refunds, cancellations and expiry: which product, at what price and in what currency, and the day. Never your name, your Apple Account, your payment details or where you are. While "Share anonymous treadmill data" is on, the purchase carries the app's random install number, so we can tell whether installs that came from our ads go on to pay; with it off, it carries none, and Apple's note about it is kept on its own, tied to nothing. See <a href="#purchase-attribution-iphone">Purchase attribution (iPhone)</a>.
         </p>
         <p class="prose">
           Now and then, after a walk, Zancada asks Google Play or the App Store to show its rating card, and the store decides whether it appears. A rating or review you leave there goes to the store like any other, under its terms; the app itself never sees it.
@@ -189,7 +193,7 @@
           <strong>What is never sent:</strong>
         </p>
         <ul class="list loose prose">
-          <li>No identifier: no install, user, device or account id, and no advertising identifier.</li>
+          <li>No identifier: no install, user, device or account id, and no advertising identifier. (The random install number of <a href="#purchase-attribution-iphone">Purchase attribution</a> is never in these notes.)</li>
           <li>Not your treadmill's Bluetooth address or iOS's identifier for it, and nothing that looks like its serial number: its serial number and system ID are never read, and the data in its advertisement is never sent, only the manufacturer IDs at its start.</li>
           <li>No walk's distance, duration, speed or steps (only how many walks), and no time of day.</li>
           <li>Nothing from Health Connect, Apple Health or Google Health.</li>
@@ -206,6 +210,29 @@
         </p>
         <p class="prose">
           <strong>Turning it off.</strong> It is on by default. Turn off "Share anonymous treadmill data" in Settings ("Compartir datos anónimos de la cinta" in Spanish) and Zancada sends nothing more and deletes the notes still waiting on your phone. Turning it back on starts with the next connection. Because nothing sent carries an identifier, we cannot find or delete the notes already sent from your phone.
+        </p>
+      </div>
+    </section>
+
+    <section id="purchase-attribution-iphone">
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat purchase-attribution.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Zancada advertises on the App Store through Apple Ads. To know whether that is worth it, whether the people an ad brought in end up paying, the iPhone app does this, and only while "Share anonymous treadmill data" is on:
+        </p>
+        <ul class="list loose prose">
+          <li><strong>A random install number.</strong> The app makes up a random number (a UUID) the first time it needs one, and keeps it in its private storage. It is not derived from your device, your Apple Account or the advertising identifier, and it is never in the anonymous treadmill notes. Turning the setting off deletes it; turning it back on makes a new one. Uninstalling the app deletes it too.</li>
+          <li><strong>Which ad, if any.</strong> On a new install only, the first time it is opened, the app gets a one-off token from iOS (AdServices, Apple Ads' attribution service) and sends it to Apple, which answers with the campaign, ad group and keyword that led to the install, and whether it was a first download or a redownload, or that no ad did. The app sends that answer to our server with the install number, once. Apple's answer also names the ad, the time of the tap and the country: the app drops those and never sends them. If Apple has not answered within a day of the first try, nothing is sent. An install that already had Zancada before this, or that turns the setting back on later, is never asked about.</li>
+          <li><strong>Purchases.</strong> Each purchase made in the app carries the install number. Apple tells our server about every purchase, and later about its renewals, refunds, cancellations and expiry: what happened, the product, its price and currency, any introductory offer or free trial, whether it was a test purchase, and the day. With the number on it, we can count which campaigns' installs paid. Apple keeps the number on a subscription for as long as it lasts, so a subscription bought while the setting was on keeps it in Apple's notes even after you turn the setting off.</li>
+        </ul>
+        <p class="prose">
+          <strong>What it is not.</strong> Nothing in it identifies you: no name, no email, no Apple Account, no device identifier, no advertising identifier, and our server keeps no IP address or anything else about the request, as for the treadmill notes. None of it is combined with data from other companies' apps or websites, and it goes to no data broker, advertising network or other third party, so it is not tracking, and the app never asks for permission to track you. It is used for one thing: adding up how many installs each campaign brought in and how many of them paid.
+        </p>
+        <p class="prose">
+          <strong>How long it is kept.</strong> The install's attribution and Apple's purchase notes are deleted after 24 months. Totals made from them (such as how many installs a campaign brought in) may be kept.
+        </p>
+        <p class="prose">
+          <strong>Turning it off.</strong> Turn off "Share anonymous treadmill data" in Settings and the app deletes the install number, sends nothing more about the install, and puts no number on new purchases. Apple still tells our server about those purchases, without a number, tied to nothing; and a subscription bought while the setting was on keeps its number, as above. What was already sent stays on our server until its 24 months are up: once the number is deleted from your phone, nothing ties it to you, so we cannot find it to delete it sooner.
         </p>
       </div>
     </section>
@@ -228,8 +255,8 @@
         <ul class="list loose prose">
           <li>No accounts, no sign-up. The only sign-in is the optional Google one, and it exists only to send walks to Google Health.</li>
           <li>No analytics, crash reporting, advertising or tracking SDKs. The anonymous treadmill data goes to a server of ours, through no third-party code.</li>
-          <li>No advertising identifier, and no tracking.</li>
-          <li>No other use of the network: apart from Google Play Billing, the App Store, the anonymous treadmill data and, if you turn it on, Google Health, the app does not go online.</li>
+          <li>No advertising identifier, and no tracking. The one identifier is the random install number of <a href="#purchase-attribution-iphone">Purchase attribution</a>, on iPhone, only while "Share anonymous treadmill data" is on.</li>
+          <li>No other use of the network: apart from Google Play Billing, the App Store, Apple's Apple Ads attribution service on iPhone, the anonymous treadmill data (and, on iPhone, the purchase attribution) and, if you turn it on, Google Health, the app does not go online.</li>
           <li>No data shared with any third party, other than the walks you choose to send to Google Health.</li>
         </ul>
       </div>
@@ -260,7 +287,7 @@
           Questions about privacy: <a href="mailto:hi@victorfalcon.es">hi@victorfalcon.es</a>
         </p>
         <p class="prose">
-          Zancada is an independent app. It is not made by, affiliated with or endorsed by KingSmith, Xiaomi or Google. WalkingPad and Xiaomi are trademarks of their respective owners. Apple Health is a trademark of Apple Inc. Google Health is a trademark of Google LLC.
+          Zancada is an independent app. It is not made by, affiliated with or endorsed by KingSmith, Xiaomi or Google. WalkingPad and Xiaomi are trademarks of their respective owners. Apple Health and Apple Ads are trademarks of Apple Inc. Google Health is a trademark of Google LLC.
         </p>
       </div>
     </section>
