@@ -41,7 +41,7 @@
           Rex Companion is an app for Android, iPhone and iPad that connects to your own computers over SSH to watch, start and talk to the coding agents that run in Rex there. This policy explains what it does with your information.
         </p>
         <p class="prose">
-          Rex Companion is an independent, unofficial app. It is not made by, affiliated with or endorsed by the makers of Rex.
+          Rex Companion is an independent, unofficial app made by Víctor Falcón. It is not made by, affiliated with or endorsed by Superlogical, the makers of Rex.
         </p>
       </div>
     </section>
@@ -62,8 +62,8 @@
           <li><strong>Your machines</strong> — the name, host, port and user name you enter for each.</li>
           <li><strong>The phone's SSH key</strong> — an Ed25519 key the app makes on your phone or tablet. Its private half never leaves the device; you copy the public half to your machines yourself. The public half ends with a comment that names the app and your device's model, such as <code>rex-companion@Pixel-9</code>.</li>
           <li><strong>Pinned host keys</strong> — the key each machine presented the first time, so the app can warn you if it ever changes.</li>
-          <li><strong>App preferences</strong> — text size, the key bar, the order of your spaces, dynamic colour and similar settings.</li>
-          <li><strong>Unsent messages</strong> — on Android, a message you have written but not sent is saved until you send it, delete it or its session ends. On iPhone and iPad it is only kept in memory.</li>
+          <li><strong>App preferences</strong> — text size, the key bar, the order of your spaces, your custom keys (with the text you gave them) and similar settings.</li>
+          <li><strong>Unsent messages</strong> — on Android, a message you have written but not sent is saved until you send it, delete it or the app sees that its session is gone. On iPhone and iPad it is only kept in memory.</li>
           <li><strong>Whether you have paid</strong> — a copy of what Google Play or the App Store reports, so the app still opens without a connection.</li>
         </ul>
         <p class="prose">
@@ -71,6 +71,9 @@
         </p>
         <p class="prose">
           On iPhone and iPad, your machines, pinned host keys and preferences live in the app's sandbox and are deleted with the app. The phone's private SSH key is kept in the iOS Keychain, on this device only. Keychain items can survive deleting an app, so the key may remain on the device until the device is erased; if you reinstall Rex Companion, the app reuses it.
+        </p>
+        <p class="prose">
+          Removing a machine from the app takes it off your list, but its pinned host key and any unsent messages for it can stay on the device until you uninstall the app. To end the app's access to a machine, delete its line from <code>~/.ssh/authorized_keys</code> there: it ends with <code>rex-companion@</code> and your device's model. A key left on the device then opens nothing on that machine.
         </p>
         <p class="prose">
           If your device's own backup is on (Google's on Android, iCloud or a computer on iPhone and iPad), it may include your machines, pinned host keys, preferences and whether you have paid. That backup is yours, under your Google or Apple account. The private SSH key cannot be restored from it onto another device, and on Android neither the key nor your unsent messages are ever in it.
@@ -85,7 +88,10 @@
           Rex Companion connects to each machine you add over SSH, with the phone's own key, and runs <code>rex __internal dial-stdio</code> there to reach the Rex server on that machine and see your sessions and agents. It tells that server the app's name and version and whether it runs on Android or iOS. The first time a machine answers, the app pins its host key for that address and port; if the key ever changes, it refuses to connect until you choose to trust the new one.
         </p>
         <p class="prose">
-          What your terminals show — agent output, file names, anything on screen — and what you type or paste into them travels only between your phone and your own machines, over that encrypted connection. The app never sends it anywhere else and never writes it or your keys to its logs, and it does not keep what your terminals show after you close it, beyond what you choose to copy.
+          What your terminals show — agent output, file names, anything on screen — and what you type or paste into them travels only between your phone and your own machines, over that encrypted connection. The app never sends it to anyone else and never writes it or your keys to its logs, and it does not save what your terminals show.
+        </p>
+        <p class="prose">
+          Some of it can reach other parts of your device: what you copy, or what a program in the terminal copies, goes to the system clipboard; a link you tap opens in your browser or another app; and notifications show what the next section describes.
         </p>
         <p class="prose">
           The machines are yours: what Rex and your agents do with the data on them is up to you and to them, not to this app. Anything Rex itself collects is under its own terms, not this policy.
@@ -97,7 +103,7 @@
       <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat notifications.txt</h2>
       <div class="block">
         <p class="prose">
-          If you turn on the live notification (Android) or the Live Activity (iPhone and iPad), your device shows how many agents are working or waiting for you, with the name and the question of those that need you. This can appear on the lock screen. The app makes it on the device from what your machines report: there is no push server.
+          If you turn on the live notification (Android) or the Live Activity (iPhone and iPad), your device shows how many agents are working or waiting for you, with details such as the names of the machine, the project and the agent, and the question it is asking, which may quote your code or file names. Anyone who can see your lock screen may read it, and so may other apps or devices you have given access to your notifications. A reply you type in an Android notification goes to your machine like any other message. The app makes all of this on the device from what your machines report: there is no push server. Both are off until you turn them on, and you can turn them off at any time in Settings.
         </p>
       </div>
     </section>
@@ -106,10 +112,10 @@
       <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat purchases.txt</h2>
       <div class="block">
         <p class="prose">
-          The free plan connects one machine and opens its first three tabs. Rex Pro is sold as a weekly or monthly subscription or a one-time purchase, through Google Play Billing on Android and through the App Store (Apple's In-App Purchase) on iPhone and iPad. You pay Google Play or Apple, not the developer: your payment details and the record of the purchase are handled by Google under the Google Play Terms of Service and Google's Privacy Policy, or by Apple under Apple's terms and Privacy Policy.
+          The free plan connects one machine and opens its first three tabs. Rex Pro, this app's paid plan (not a plan of Rex itself), is sold as a weekly or monthly subscription or a one-time purchase, through Google Play Billing on Android and through the App Store (Apple's In-App Purchase) on iPhone and iPad. Google Play or Apple takes the payment: your payment details and the record of the purchase are handled by Google under the Google Play Terms of Service and <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>, or by Apple under Apple's terms and <a href="https://www.apple.com/legal/privacy/">Privacy Policy</a>.
         </p>
         <p class="prose">
-          The app only asks Google Play, or on iPhone and iPad the App Store, whether you have an active purchase (on iOS, which verified transactions your Apple Account has), and keeps the answer on your device. It never sees your payment details, and sends nothing about your purchase to the developer or anyone else; Google and Apple may process purchase and device data under their own policies. Restoring purchases and managing a subscription go through Google Play or Apple.
+          The app asks Google Play, or on iPhone and iPad the App Store, for the plans and their prices, to make a purchase, and whether you have an active one, and keeps that last answer on your device. It never sees your payment details, and sends nothing about your purchase to anyone but the store. The Google Play Billing Library, included in the Android app, may also send Google technical data about your device and how the library works. Google and Apple process purchase and device data under their own policies. Restoring purchases and managing a subscription go through Google Play or Apple.
         </p>
       </div>
     </section>
@@ -127,13 +133,13 @@
       <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat permissions.txt</h2>
       <div class="block">
         <p class="prose">
-          On Android, the app uses <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> to reach your machines and notice when the connection changes. For the live notification it uses <code>POST_NOTIFICATIONS</code>, which Android asks you about, <code>POST_PROMOTED_NOTIFICATIONS</code>, and <code>FOREGROUND_SERVICE</code> with <code>FOREGROUND_SERVICE_SPECIAL_USE</code>, which keep the connections open while the app is in the background. The Google Play Billing Library adds <code>BILLING</code>.
+          On Android, while the live notification is on, the app stays connected to your machines in the background. The app uses <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> to reach your machines and notice when the connection changes. For the live notification it uses <code>POST_NOTIFICATIONS</code>, which Android asks you about, <code>POST_PROMOTED_NOTIFICATIONS</code>, and <code>FOREGROUND_SERVICE</code> with <code>FOREGROUND_SERVICE_SPECIAL_USE</code>, which keep those connections open. The Google Play Billing Library adds <code>BILLING</code>.
         </p>
         <p class="prose">
           On iPhone and iPad, the app requests no permissions at install. It uses the network to reach your machines, and iOS may show a Local Network prompt when a machine is on your local network. iOS may also ask you to allow pasting.
         </p>
         <p class="prose">
-          On both, the app reads the clipboard only when you paste. To attach a photo or a file, you choose it in the system's own picker: the app sees only what you choose, and what you choose or paste goes to your own machine and nowhere else. The app has no access to the rest of your photos and files, or to your location, contacts, camera or microphone.
+          On both, the app reads the clipboard only when you paste. To attach a photo or a file, you choose it in the system's own picker: the app sees only what you choose, and what you choose or paste can only go to your own machine. The app has no access to the rest of your photos and files, or to your location, contacts, camera or microphone.
         </p>
       </div>
     </section>
@@ -143,10 +149,10 @@
       <div class="block">
         <ul class="list loose prose">
           <li>No accounts, no sign-up.</li>
-          <li>No analytics, crash reporting, advertising or tracking SDKs.</li>
+          <li>No analytics, crash reporting, advertising or tracking SDKs. The one exception is outside the developer's control: the technical data Google's billing library may send Google on Android, described under purchases.</li>
           <li>No advertising identifier, and no tracking.</li>
           <li>No servers of its own: apart from Google Play and the App Store, the app connects only to the machines you add.</li>
-          <li>No data shared by the app with any third party.</li>
+          <li>No data shared with anyone else, beyond what the stores need for purchases and reviews.</li>
         </ul>
       </div>
     </section>
