@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rex Companion — your Rex agents, in your pocket</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Víctor Falcón Ruíz">
+  <meta name="description" content="See what the coding agents in your Rex sessions are doing, answer them and start new sessions from your iPhone, iPad or Android phone. Straight over SSH: no server, no relay, no account. An independent app, not made by Superlogical.">
+  <meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e0f11" media="(prefers-color-scheme: dark)">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://victorfalcon.es/rex/">
+  <meta property="og:title" content="Rex Companion — your Rex agents, in your pocket">
+  <meta property="og:description" content="Watch, answer and start the coding agents in your Rex sessions from your iPhone, iPad or Android phone. Straight over SSH: no server, no relay, no account.">
+  <meta property="og:image" content="https://victorfalcon.es/rex/logo-128.png">
+  <meta property="og:image:width" content="128">
+  <meta property="og:image:height" content="128">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+  <link rel="manifest" href="/favicon/site.webmanifest">
+
+  <script src="/theme.js"></script>
+  <link rel="stylesheet" href="/terminal.css">
+</head>
+<body>
+  <div class="session">
+
+    <p class="prompt">
+      <span class="sigil" aria-hidden="true">$</span>
+      <a href="/">cd ..</a>
+      <span class="comment">&#35; back to victorfalcon.es</span>
+    </p>
+
+    <section>
+      <p class="prompt"><span class="sigil" aria-hidden="true">$</span> cat rex/README</p>
+      <div class="block">
+        <div class="head">
+          <img class="logo" src="/rex/logo-128.png" alt="" width="128" height="128">
+          <h1 class="name">rex companion</h1>
+        </div>
+        <p class="role">Your Rex agents, in your pocket</p>
+        <p class="prose">
+          You left Claude Code refactoring in a Rex session on your desktop and Codex writing tests
+          in another, and now you are away from the keyboard. Rex Companion shows you what every
+          agent is doing, tells you which one needs you, and lets you answer it, type into its
+          terminal or start a new session, from your phone.
+        </p>
+        <p class="prose">
+          It works with Rex, the terminal workspace by Superlogical, already running on your machines.
+          The app connects to each of them over SSH and talks to Rex there, live. There is no server,
+          no relay and no account in between: just your phone and your machines.
+        </p>
+        <p class="requires">Coming soon to the App Store and Google Play &#183; iPhone and iPad with iOS 26 or newer &#183; Android 15 or newer</p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat features.txt</h2>
+      <div class="block">
+        <ul class="rows">
+          <li><span class="k">spaces</span><span class="leader" aria-hidden="true"></span><span class="v">every rex session, window and pane, as on your desktop</span></li>
+          <li><span class="k">inbox</span><span class="leader" aria-hidden="true"></span><span class="v">the agents that need you, first</span></li>
+          <li><span class="k">live status</span><span class="leader" aria-hidden="true"></span><span class="v">needs you, working, done or idle</span></li>
+          <li><span class="k">terminal</span><span class="leader" aria-hidden="true"></span><span class="v">the real terminal, with colours and scrollback</span></li>
+          <li><span class="k">key bar</span><span class="leader" aria-hidden="true"></span><span class="v">esc, tab, ctrl, arrows and your own keys</span></li>
+          <li><span class="k">new sessions</span><span class="leader" aria-hidden="true"></span><span class="v">a new session, to start any agent</span></li>
+          <li><span class="k">messages</span><span class="leader" aria-hidden="true"></span><span class="v">write or paste text straight into the agent</span></li>
+          <li><span class="k">many machines</span><span class="leader" aria-hidden="true"></span><span class="v">desktop, laptop and servers in one list</span></li>
+          <li><span class="k">ssh</span><span class="leader" aria-hidden="true"></span><span class="v">its own ed25519 key, host keys pinned</span></li>
+          <li><span class="k">large screens</span><span class="leader" aria-hidden="true"></span><span class="v">sidebar and two panes on tablets</span></li>
+          <li><span class="k">native</span><span class="leader" aria-hidden="true"></span><span class="v">liquid glass on ios, material 3 on android</span></li>
+          <li><span class="k">languages</span><span class="leader" aria-hidden="true"></span><span class="v">english and spanish</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> ls screenshots/iphone/</h2>
+      <div class="block">
+        <div class="shots">
+          <figure>
+            <a href="/rex/iphone-1.png">
+              <img src="/rex/iphone-1.png"
+                 alt="Your Rex agents, in your pocket: an agent asking to allow an edit to FtmsProtocol.kt over the companion-app space, above the terminal key bar"
+                 width="720" height="1564" loading="lazy"></a>
+            <figcaption>works with claude code, codex and more</figcaption>
+          </figure>
+          <figure>
+            <a href="/rex/iphone-2.png">
+              <img src="/rex/iphone-2.png"
+                 alt="Answer the moment it asks: a permission prompt and a question from two agents, over the inbox on an iPhone"
+                 width="720" height="1564" loading="lazy"></a>
+            <figcaption>answer the moment it asks</figcaption>
+          </figure>
+          <figure>
+            <a href="/rex/iphone-3.png">
+              <img src="/rex/iphone-3.png"
+                 alt="Every agent on every machine, at a glance: the machines mini and studio, and the companion-app and zancada spaces with their tabs and agents"
+                 width="720" height="1564" loading="lazy"></a>
+            <figcaption>every agent on every machine</figcaption>
+          </figure>
+          <figure>
+            <a href="/rex/iphone-4.png">
+              <img src="/rex/iphone-4.png"
+                 alt="A real terminal, keys included: Claude Code running the tests, with the esc, tab, ctrl and arrow keys below"
+                 width="720" height="1564" loading="lazy"></a>
+            <figcaption>a real terminal, keys included</figcaption>
+          </figure>
+          <figure>
+            <a href="/rex/iphone-5.png">
+              <img src="/rex/iphone-5.png"
+                 alt="Your machines, your key, no middleman: the machines mini and studio, the phone's SSH public key, and no server, no account, no tracking, the key stays on the device"
+                 width="720" height="1564" loading="lazy"></a>
+            <figcaption>private by design</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> ls screenshots/ipad/</h2>
+      <div class="block">
+        <div class="shots">
+          <figure>
+            <a href="/rex/ipad-1.png">
+              <img src="/rex/ipad-1.png"
+                 alt="Two agents, side by side: two terminals next to each other above the key bar, and the spaces sidebar"
+                 width="720" height="960" loading="lazy"></a>
+            <figcaption>two agents, side by side</figcaption>
+          </figure>
+          <figure>
+            <a href="/rex/ipad-2.png">
+              <img src="/rex/ipad-2.png"
+                 alt="Split it your way: the layout menu with one pane, side by side and top and bottom"
+                 width="720" height="960" loading="lazy"></a>
+            <figcaption>split it your way</figcaption>
+          </figure>
+          <figure>
+            <a href="/rex/ipad-3.png">
+              <img src="/rex/ipad-3.png"
+                 alt="Answer the moment it asks: a permission prompt and a question over the spaces sidebar on iPad"
+                 width="720" height="960" loading="lazy"></a>
+            <figcaption>answer the moment it asks</figcaption>
+          </figure>
+          <figure>
+            <a href="/rex/ipad-4.png">
+              <img src="/rex/ipad-4.png"
+                 alt="A real terminal, keys included: Claude Code and pnpm test --watch in two terminals above the key bar"
+                 width="720" height="960" loading="lazy"></a>
+            <figcaption>a real terminal, keys included</figcaption>
+          </figure>
+          <figure>
+            <a href="/rex/ipad-5.png">
+              <img src="/rex/ipad-5.png"
+                 alt="Your machines, your key, no middleman: the machines, the iPad's SSH public key, and no server, no account, no tracking"
+                 width="720" height="960" loading="lazy"></a>
+            <figcaption>private by design</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat setup.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Each machine needs Rex running and an SSH server your phone can reach. On a home network
+          that is enough; from anywhere else, a VPN such as Tailscale does the job. Then:
+        </p>
+        <ol class="prose">
+          <li>Open the app. It makes an SSH key on your phone and shows you its public half.</li>
+          <li>Add that line to <code>~/.ssh/authorized_keys</code> on the machine, or paste the
+            command the app gives you into a terminal there.</li>
+          <li>Type the machine's address and user name, and you are in: your Rex sessions show up
+            in Spaces and Inbox.</li>
+        </ol>
+        <p class="prose">
+          The first connection takes about two minutes. If it doesn't work, write to
+          <a href="mailto:hi@victorfalcon.es">hi@victorfalcon.es</a> and I'll help you.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat support.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Questions, bugs or ideas about Rex Companion: write to
+          <a href="mailto:hi@victorfalcon.es">hi@victorfalcon.es</a>. I read every message and
+          usually answer within a couple of days. Tell me your phone or tablet, the app's version
+          (Settings) and what you expected to happen. Purchases, refunds and subscriptions are
+          handled by the App Store or Google Play: manage or cancel a subscription there.
+        </p>
+        <p class="prose">
+          For Rex itself (installing it, its sessions, its own plans) ask Superlogical, its makers:
+          this app only connects to it.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat security.txt</h2>
+      <div class="block">
+        <p class="prose">
+          The app makes its own Ed25519 key on your phone and never lets the private half leave it.
+          The first time a machine answers, the app remembers its host key; if that key ever
+          changes, it refuses to connect until you decide to trust the new one. On each machine it
+          runs <code>rex __internal dial-stdio</code> over that SSH connection to reach the Rex server
+          there, so your terminals travel only between your phone and your machines, and the app
+          never logs what they show or your keys.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat privacy.txt</h2>
+      <div class="block">
+        <p class="prose">
+          No account, no ads, no analytics, no crash reporting. Rex Companion has no servers of
+          its own: it connects only to the machines you add, and the only other thing that goes
+          online is a purchase, handled by the App Store or Google Play. The app keeps your machine
+          list, its SSH key, the pinned host keys and your preferences on your phone, and nothing
+          else. The <a href="/rex/privacy/">privacy policy</a> has the details.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat price.txt</h2>
+      <div class="block">
+        <p class="prose">
+          Rex Companion will be free to download. The free plan connects one machine and opens
+          its first three tabs; you still see every other tab and its status, so you know when one
+          needs you. Rex Pro, this app's plan (not a plan of Rex itself), opens every tab on every
+          machine you add. Subscribe weekly or monthly, renewing until you cancel it in the App Store
+          or Google Play, or pay once and keep Pro for good.
+        </p>
+        <p class="prose">
+          It is made by one developer, me, with no company, investors, ads or servers behind it, so
+          Pro is how the app pays for itself.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="prompt"><span class="sigil" aria-hidden="true">$</span> cat NOTICE</h2>
+      <div class="block">
+        <p class="prose">
+          Rex Companion is an independent, unofficial app made by Víctor Falcón. It is not an
+          official Rex product, and it is not made by, affiliated with or endorsed by Superlogical,
+          the makers of Rex, or by Anthropic, OpenAI, Tailscale or any other company named here.
+          Rex is a product of Superlogical and its name belongs to its owner. Claude Code is a
+          trademark of Anthropic PBC. Android and Google Play are trademarks of Google LLC. App Store
+          and iPhone are trademarks of Apple Inc. Other names are trademarks of their respective
+          owners.
+        </p>
+      </div>
+    </section>
+
+    <p class="prompt"><span class="sigil" aria-hidden="true">$</span> <span class="caret" aria-hidden="true"></span></p>
+
+  </div>
+</body>
+</html>
